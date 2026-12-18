@@ -15,6 +15,26 @@
     "./line": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./two-tone": {
+      "types": "./dist/two-tone.d.ts",
+      "import": "./dist/two-tone.js"
+    },
+    "./duotone-line": {
+      "types": "./dist/duotone-line.d.ts",
+      "import": "./dist/duotone-line.js"
+    },
+    "./solid": {
+      "types": "./dist/solid.d.ts",
+      "import": "./dist/solid.js"
+    },
+    "./duotone-solid": {
+      "types": "./dist/duotone-solid.d.ts",
+      "import": "./dist/duotone-solid.js"
+    },
+    "./duotone": {
+      "types": "./dist/duotone-line.d.ts",
+      "import": "./dist/duotone-line.js"
     }
   },
   "peerDependencies": {

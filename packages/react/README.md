@@ -15,3 +15,5 @@ export function HomeLink() {
 ```
 
 The default and /line entry points export the same components. Use size, strokeWidth, color, className, native SVG props and SVG refs. Defaults are 24, 1.5 and currentColor. Icons are decorative unless labelled.
+
+Use the same HomeIcon, BellIcon, CameraIcon or BagIcon name with /two-tone, /duotone-line, /solid or /duotone-solid.

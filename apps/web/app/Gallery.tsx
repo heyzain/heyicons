@@ -2,13 +2,21 @@
 import {useState} from 'react'
 import {zipSync,strToU8} from 'fflate'
 import * as icons from '@heyicons/react'
-import data from '@heyicons/core'
+import * as twoTone from '@heyicons/react/two-tone'
+import * as duo from '@heyicons/react/duotone-line'
+import * as solid from '@heyicons/react/solid'
+import * as duoSolid from '@heyicons/react/duotone-solid'
+import catalog from '@heyicons/core'
 
-type Item = (typeof data)[number]
-const component = (item:Item) => icons[item.name as keyof typeof icons]
+const families: Record<string, Record<string, typeof icons.HomeIcon>> = {
+  line: icons, 'two-tone': twoTone, 'duotone-line': duo, solid, 'duotone-solid': duoSolid
+}
+
+type Item = (typeof catalog)[number]
+const component = (item:Item) => families[item.style][item.name]
 const label = (s:string) => s.replace(/-/g,' ').replace(/^./, c=>c.toUpperCase())
 const tags:Record<string,string> = {home:'house dashboard',user:'profile account',bell:'notification alert',clock:'time history',plus:'add new',settings:'gear preferences',edit:'pencil write',search:'find zoom',folder:'files directory','arrow-right':'next forward'}
-const categories = [...new Set(data.map(i=>i.category))]
+const categories = [...new Set(catalog.map(i=>i.category))]
 function save(url:string,name:string){
   const link=document.createElement('a')
   link.download=name
@@ -23,7 +31,10 @@ export default function Gallery(){
   const [size,resize]=useState(32)
   const [weight,stroke]=useState(1.5)
   const [custom,paint]=useState('')
-  const [active,pick]=useState(data.find(i=>i.slug==='home') || data[0])
+  const [style,setStyle]=useState('line')
+  const data=catalog.filter(i=>i.style===style)
+  const [slug,setSlug]=useState('home')
+  const active=data.find(i=>i.slug===slug) || data[0]
   const [batch,select]=useState<string[]|null>(null)
   const [message,notify]=useState('')
   const [page,open]=useState('Icons')
@@ -32,9 +43,9 @@ export default function Gallery(){
     [i.slug,label(i.slug),i.name,tags[i.slug]].join(' ').toLowerCase().includes(q.toLowerCase().trim()))
   const Icon=component(active)
   const props={size,color,strokeWidth:weight}
-  const code=`import { ${active.name} } from '@heyicons/react'\n\n<${active.name} size={${size}} strokeWidth={${weight}} color="${color}" />`
+  const code=`import { ${active.name} } from '@heyicons/react${style==='line'?'':'/'+style}'\n\n<${active.name} size={${size}} strokeWidth={${weight}} color="${color}" />`
   function svg(item:Item){
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="${size}" height="${size}" stroke="${color}" stroke-width="${weight}" stroke-linecap="round" stroke-linejoin="round" fill="none">${item.geometry}</svg>`
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="${size}" height="${size}" color="${color}" stroke="currentColor" stroke-width="${weight}" stroke-linecap="round" stroke-linejoin="round" fill="none">${item.geometry}</svg>`
   }
   async function copy(text:string){
     try {await navigator.clipboard.writeText(text);notify('Copied to clipboard')}
@@ -57,7 +68,7 @@ export default function Gallery(){
   function bundle(){
     const entries=data.filter(i=>batch?.includes(i.slug)).map(i=>[i.slug+'.svg',strToU8(svg(i))])
     const bytes=zipSync(Object.fromEntries(entries))
-    save(URL.createObjectURL(new Blob([new Uint8Array(bytes)],{type:'application/zip'})),'heyicons-line.zip')
+    save(URL.createObjectURL(new Blob([new Uint8Array(bytes)],{type:'application/zip'})),'heyicons-'+style+'.zip')
   }
   return <main className={dark?'dark':''}>
     <header><div className="bar">
@@ -72,7 +83,12 @@ export default function Gallery(){
       <div className="layout"><div>
         <div className="tools"><label className="search"><icons.SearchIcon size={21}/><input type="search" aria-label="Search icons" value={q} onChange={e=>search(e.target.value)} placeholder="Search by name or keyword"/></label>
         <select aria-label="Category" value={category} onChange={e=>filter(e.target.value)}><option value="">All categories</option>{categories.map(c=><option key={c} value={c}>{label(c)}</option>)}</select>
-        <select aria-label="Style" defaultValue="line"><option value="line">Line</option>{['Two tone','Duotone line','Solid','Duotone solid'].map(s=><option disabled key={s}>{s} · planned</option>)}</select></div>
+        <select aria-label="Style" value={style} onChange={e=>{
+          setStyle(e.target.value)
+          select(null)
+          filter('')
+          search('')
+        }}>{Object.keys(families).map(s=><option key={s} value={s}>{label(s)}</option>)}</select></div>
         <div className="row count"><b>{results.length} {results.length===1?'icon':'icons'}</b>
         {batch && <button disabled={!batch.length} onClick={bundle}>Download ZIP ({batch.length})</button>}
         <button onClick={()=>select(batch?null:[])}>{batch?'Done':'Select multiple'}</button></div>
@@ -80,7 +96,7 @@ export default function Gallery(){
           const Shape=component(i)
           const marked=batch?batch.includes(i.slug):active.slug===i.slug
           return <button className="tile" key={i.slug} aria-pressed={marked} onClick={()=>{
-            pick(i)
+            setSlug(i.slug)
             if(batch)select(marked?batch.filter(x=>x!==i.slug):[...batch,i.slug])
           }}><Shape {...props}/>{label(i.slug)}{marked&&<em>✓</em>}</button>
         })}</section>
@@ -101,7 +117,7 @@ export default function Gallery(){
       <p>From your app, install the archive using its actual path.</p>
       <pre>npm install /path/to/heyicons-react-0.1.0.tgz</pre>
       <h2>Use {active.name}</h2><pre>{code}</pre><button className="install" onClick={()=>copy(code)}>Copy example</button>
-      <p>Line is the default. Icons inherit color and start at 24px with a 1.5 stroke. Add aria-label for standalone graphics or label the enclosing button for decorative icons.</p></>:<><h1>Changelog</h1><h2>0.1.0 · Local preview</h2><p>Ten original line icons, typed React components and SVG, PNG and ZIP exports. Two tone, duotone line, solid and duotone solid are planned.</p></>}
+      <p>Line is the default. Icons inherit color and start at 24px with a 1.5 stroke. Add aria-label for standalone graphics or label the enclosing button for decorative icons.</p></>:<><h1>Changelog</h1><h2>0.1.0 · Local preview</h2><p>Twelve line icons. Home, Bell, Camera and Bag also come in two tone, duotone line, solid and duotone solid.</p></>}
       </article>}
     <footer>heyicons &nbsp; / &nbsp; v0.1.0 &nbsp; · &nbsp; Local preview</footer>
     </div>{message&&<div role="status">{message}</div>}

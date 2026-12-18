@@ -6,7 +6,7 @@ Follow this blueprint across the monorepo. Heyicons is a free, open-source React
 
 1. Preserve the visual language of the ten Golden Set icons — `home`, `search`, `user`, `settings`, `folder`, `bell`, `plus`, `arrow-right`, `edit`, `clock`. Use them to check straight lines, curves, diagonals and organic forms.
 2. Keep the shared wrapper, generator and preview website aligned with the same ten masters.
-3. Add masters under `packages/icons/raw/<variant>/<category>/`. Currently only `line` is generated. Run `npm run build:icons` to regenerate typed components, exports and metadata. Run `npm run build` to refresh the website and offline preview. Edit masters and generators directly and leave generated files to the build.
+3. Add masters under `packages/icons/raw/<variant>/<category>/`. Line is primary. Study 02 also provides two-tone, duotone-line, solid and duotone-solid for home, bell, camera and bag. Run `npm run build:icons` to regenerate typed components, exports and metadata. Run `npm run build` to refresh the website and offline preview. Edit masters and generators directly and leave generated files to the build.
 
 ## 2. Package and imports
 
@@ -18,7 +18,7 @@ Each line below is an independent usage example.
 import { HomeIcon, SearchIcon } from '@heyicons/react'
 import { HomeIcon } from '@heyicons/react/line'
 
-// Planned variant entry points
+// Variant entry points
 import { HomeIcon } from '@heyicons/react/duotone'
 import { HomeIcon } from '@heyicons/react/solid'
 ```

@@ -44,11 +44,11 @@ The default and /line entry points export the same components. Use size, strokeW
 
 ## Workspace map
 
-- packages/icons holds SVG masters. Only line ships now. Reserved style folders are two-tone, duotone-line, solid and duotone-solid. Future styles need independent subpath exports and a style-aware generator before use.
+- packages/icons holds SVG masters. Line contains 12 icons. Home, Bell, Camera and Bag also support two-tone, duotone-line, solid and duotone-solid. Use the same component name with the matching subpath. The duotone alias selects duotone-line.
 - packages/core holds shared geometry and metadata. The gallery derives category names from folder names.
 - packages/react contains the typed factory and individually importable named exports.
 - apps/web uses Next.js, React, TypeScript and Tailwind utilities with custom CSS. Gallery.tsx is shared with the offline build.
-- scripts contains the generator and offline builder. studies contains historical design work including the archived design preview. inspirations contains local references.
+- scripts contains the generator and offline builder.
 
 ## Release checklist
 
