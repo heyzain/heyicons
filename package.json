@@ -1,0 +1,23 @@
+{
+  "name": "heyicons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:icons": "node scripts/build-icons.mjs && tsc -p packages/react",
+    "build": "npm run build:icons && node scripts/preview.mjs && npm run build -w @heyicons/web",
+    "dev": "npm run build:icons && npm run dev -w @heyicons/web"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9",
+    "esbuild": "^0.25.0",
+    "@xmldom/xmldom": "^0.9.8",
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

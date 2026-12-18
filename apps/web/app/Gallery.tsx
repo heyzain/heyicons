@@ -1,0 +1,109 @@
+'use client'
+import {useState} from 'react'
+import {zipSync,strToU8} from 'fflate'
+import * as icons from '@heyicons/react'
+import data from '@heyicons/core'
+
+type Item = (typeof data)[number]
+const component = (item:Item) => icons[item.name as keyof typeof icons]
+const label = (s:string) => s.replace(/-/g,' ').replace(/^./, c=>c.toUpperCase())
+const tags:Record<string,string> = {home:'house dashboard',user:'profile account',bell:'notification alert',clock:'time history',plus:'add new',settings:'gear preferences',edit:'pencil write',search:'find zoom',folder:'files directory','arrow-right':'next forward'}
+const categories = [...new Set(data.map(i=>i.category))]
+function save(url:string,name:string){
+  const link=document.createElement('a')
+  link.download=name
+  link.href=url
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+export default function Gallery(){
+  const [q,search]=useState('')
+  const [category,filter]=useState('')
+  const [dark,theme]=useState(false)
+  const [size,resize]=useState(32)
+  const [weight,stroke]=useState(1.5)
+  const [custom,paint]=useState('')
+  const [active,pick]=useState(data.find(i=>i.slug==='home') || data[0])
+  const [batch,select]=useState<string[]|null>(null)
+  const [message,notify]=useState('')
+  const [page,open]=useState('Icons')
+  const color=custom || (dark?'#f5f4ff':'#232133')
+  const results=data.filter(i=>(!category||category===i.category)&&
+    [i.slug,label(i.slug),i.name,tags[i.slug]].join(' ').toLowerCase().includes(q.toLowerCase().trim()))
+  const Icon=component(active)
+  const props={size,color,strokeWidth:weight}
+  const code=`import { ${active.name} } from '@heyicons/react'\n\n<${active.name} size={${size}} strokeWidth={${weight}} color="${color}" />`
+  function svg(item:Item){
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="${size}" height="${size}" stroke="${color}" stroke-width="${weight}" stroke-linecap="round" stroke-linejoin="round" fill="none">${item.geometry}</svg>`
+  }
+  async function copy(text:string){
+    try {await navigator.clipboard.writeText(text);notify('Copied to clipboard')}
+    catch {window.prompt('Copy this text',text)}
+    setTimeout(()=>notify(''),2000)
+  }
+  function download(format:'svg'|'png'){
+    const url=URL.createObjectURL(new Blob([svg(active)],{type:'image/svg+xml'}))
+    if(format==='svg')return save(url,active.slug+'.svg')
+    const img=new Image()
+    img.onload=()=>{
+      const canvas=document.createElement('canvas')
+      canvas.width=canvas.height=size
+      canvas.getContext('2d')!.drawImage(img,0,0)
+      URL.revokeObjectURL(url)
+      save(canvas.toDataURL(),active.slug+'.png')
+    }
+    img.src=url
+  }
+  function bundle(){
+    const entries=data.filter(i=>batch?.includes(i.slug)).map(i=>[i.slug+'.svg',strToU8(svg(i))])
+    const bytes=zipSync(Object.fromEntries(entries))
+    save(URL.createObjectURL(new Blob([new Uint8Array(bytes)],{type:'application/zip'})),'heyicons-line.zip')
+  }
+  return <main className={dark?'dark':''}>
+    <header><div className="bar">
+      <button className="brand" onClick={()=>open('Icons')}><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">{[0,90,180,270].map(a=><path key={a} transform={'rotate('+a+' 18 18)'} fill="currentColor" d="M18 16C4 16 1 12 4 6S18 2 18 16Z"/>)}</svg>heyicons</button>
+      <nav>{['Icons','Docs','Changelog'].map(p=><button key={p} aria-current={page===p} onClick={()=>open(p)}>{p}</button>)}</nav>
+      <button className="theme" onClick={()=>theme(!dark)} aria-label="Toggle dark mode">{dark?'☀':'☾'}</button>
+    </div></header>
+    <div className="wrap">
+    {page==='Icons'?<>
+      <div className="intro"><div><small>HEYICONS &nbsp; / &nbsp; 01</small><h1>Icon library<span>.</span></h1></div>
+      <button className="install" onClick={()=>open('Docs')}>Install for React <icons.ArrowRightIcon size={17}/></button></div>
+      <div className="layout"><div>
+        <div className="tools"><label className="search"><icons.SearchIcon size={21}/><input type="search" aria-label="Search icons" value={q} onChange={e=>search(e.target.value)} placeholder="Search by name or keyword"/></label>
+        <select aria-label="Category" value={category} onChange={e=>filter(e.target.value)}><option value="">All categories</option>{categories.map(c=><option key={c} value={c}>{label(c)}</option>)}</select>
+        <select aria-label="Style" defaultValue="line"><option value="line">Line</option>{['Two tone','Duotone line','Solid','Duotone solid'].map(s=><option disabled key={s}>{s} · planned</option>)}</select></div>
+        <div className="row count"><b>{results.length} {results.length===1?'icon':'icons'}</b>
+        {batch && <button disabled={!batch.length} onClick={bundle}>Download ZIP ({batch.length})</button>}
+        <button onClick={()=>select(batch?null:[])}>{batch?'Done':'Select multiple'}</button></div>
+        <section>{results.map(i=>{
+          const Shape=component(i)
+          const marked=batch?batch.includes(i.slug):active.slug===i.slug
+          return <button className="tile" key={i.slug} aria-pressed={marked} onClick={()=>{
+            pick(i)
+            if(batch)select(marked?batch.filter(x=>x!==i.slug):[...batch,i.slug])
+          }}><Shape {...props}/>{label(i.slug)}{marked&&<em>✓</em>}</button>
+        })}</section>
+        {!results.length&&<p>No matching icons. <button onClick={()=>{search('');filter('')}}>Clear filters</button></p>}
+      </div>
+      <aside><div className="row"><strong>{label(active.slug)}</strong><button onClick={()=>{resize(32);stroke(1.5);paint('')}}>Reset</button></div>
+        <div className="canvas"><Icon {...props} size={88}/></div>
+        <label className="control">Size<input type="range" min="16" max="64" value={size} onChange={e=>resize(+e.target.value)}/><output>{size}px</output></label>
+        <label className="control">Stroke<input type="range" min=".75" max="3" step=".25" value={weight} onChange={e=>stroke(+e.target.value)}/><output>{weight}</output></label>
+        <label className="control">Color<input type="color" value={color} onChange={e=>paint(e.target.value)}/><output>{color}</output></label>
+        <button className="primary" onClick={()=>copy(svg(active))}>Copy SVG</button>
+        <button className="secondary" onClick={()=>copy(code)}>Copy React code</button>
+        <div className="downloads"><button onClick={()=>download('svg')}>↓ SVG</button><button onClick={()=>download('png')}>↓ PNG</button></div>
+      </aside></div></>:<article>
+      <small>HEYICONS / {page.toUpperCase()}</small>
+      {page==='Docs'?<><h1>React setup</h1><p>heyicons is a local package. Use Node 24 and React 18 or later. From the monorepo root, build and pack the library.</p>
+      <pre>{'npm ci\nnpm run build:icons\nnpm pack -w @heyicons/react'}</pre>
+      <p>From your app, install the archive using its actual path.</p>
+      <pre>npm install /path/to/heyicons-react-0.1.0.tgz</pre>
+      <h2>Use {active.name}</h2><pre>{code}</pre><button className="install" onClick={()=>copy(code)}>Copy example</button>
+      <p>Line is the default. Icons inherit color and start at 24px with a 1.5 stroke. Add aria-label for standalone graphics or label the enclosing button for decorative icons.</p></>:<><h1>Changelog</h1><h2>0.1.0 · Local preview</h2><p>Ten original line icons, typed React components and SVG, PNG and ZIP exports. Two tone, duotone line, solid and duotone solid are planned.</p></>}
+      </article>}
+    <footer>heyicons &nbsp; / &nbsp; v0.1.0 &nbsp; · &nbsp; Local preview</footer>
+    </div>{message&&<div role="status">{message}</div>}
+  </main>
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@heyicons/core",
+  "version": "0.1.0",
+  "private": true,
+  "exports": "./catalog.json"
+}
