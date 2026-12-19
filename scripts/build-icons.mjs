@@ -28,11 +28,11 @@ function generate(style) {
     const shapes = Array.from(root.childNodes).filter(n => n.nodeType === 1).map(node => {
       const attrs = Object.hasOwn(allowed, node.tagName) && allowed[node.tagName]
       if (!attrs || node.childNodes.length || Array.from(node.attributes).some(a =>
-        ![...attrs, 'fill', 'stroke', 'fill-rule', 'fill-opacity', 'opacity'].includes(a.name) || !/^[a-zA-Z0-9., +-]+$/.test(a.value))) throw Error('Unsupported geometry: ' + file)
+        ![...attrs, 'fill', 'stroke', 'fill-rule', 'fill-opacity', 'stroke-width', 'opacity'].includes(a.name) || !/^[a-zA-Z0-9., +-]+$/.test(a.value))) throw Error('Unsupported geometry: ' + file)
       return node.toString().replace(/ xmlns="[^"]+"/g, '')
     })
     const scale = 16
-    const { pixels, width } = new Resvg(svg, { fitTo: { mode: 'zoom', value: scale } }).render()
+    const { pixels, width } = new Resvg(svg, { font: { loadSystemFonts: false }, fitTo: { mode: 'zoom', value: scale } }).render()
     let ink = false
     for (let i = 0; i < pixels.length / 4; i++) {
       if (pixels[4*i+3] < 16) continue
@@ -47,7 +47,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ${name} = /* @__PURE__ */ createIcon('${name}', (
   <>
-    ${shapes.join('\n    ').replaceAll('fill-rule=', 'fillRule=').replaceAll('fill-opacity=', 'fillOpacity=')}
+    ${shapes.join('\n    ').replaceAll('stroke-width=', 'strokeWidth=').replaceAll('fill-rule=', 'fillRule=').replaceAll('fill-opacity=', 'fillOpacity=')}
   </>
 ))
 `)

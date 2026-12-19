@@ -11,7 +11,7 @@ export function createIcon(name: string, shapes: ReactElement) {
     const labelled = props['aria-label'] || props['aria-labelledby']
     return (
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-        width={size} height={size} fill="none" stroke={color}
+        width={size} height={size} fill="none" color={color} stroke="currentColor"
         strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round"
         role={labelled ? 'img' : undefined} aria-hidden={labelled ? undefined : true}
         {...props} ref={ref}>

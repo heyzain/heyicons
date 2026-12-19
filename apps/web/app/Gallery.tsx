@@ -117,7 +117,7 @@ export default function Gallery(){
       <p>From your app, install the archive using its actual path.</p>
       <pre>npm install /path/to/heyicons-react-0.1.0.tgz</pre>
       <h2>Use {active.name}</h2><pre>{code}</pre><button className="install" onClick={()=>copy(code)}>Copy example</button>
-      <p>Line is the default. Icons inherit color and start at 24px with a 1.5 stroke. Add aria-label for standalone graphics or label the enclosing button for decorative icons.</p></>:<><h1>Changelog</h1><h2>0.1.0 · Local preview</h2><p>Twelve line icons. Home, Bell, Camera and Bag also come in two tone, duotone line, solid and duotone solid.</p></>}
+      <p>Line is the default. Icons inherit color and start at 24px with a 1.5 stroke. Add aria-label for standalone graphics or label the enclosing button for decorative icons.</p></>:<><h1>Changelog</h1><h2>0.1.0 · Local preview</h2><p>All 18 icons are available in five styles.</p></>}
       </article>}
     <footer>heyicons &nbsp; / &nbsp; v0.1.0 &nbsp; · &nbsp; Local preview</footer>
     </div>{message&&<div role="status">{message}</div>}

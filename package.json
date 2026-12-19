@@ -8,6 +8,7 @@
     "apps/*"
   ],
   "scripts": {
+    "check:families": "npm run build:icons && node scripts/check-families.mjs",
     "build:icons": "node scripts/build-icons.mjs && tsc -p packages/react",
     "build": "npm run build:icons && node scripts/preview.mjs && npm run build -w @heyicons/web",
     "dev": "npm run build:icons && npm run dev -w @heyicons/web"

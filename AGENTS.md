@@ -6,7 +6,7 @@ Follow this blueprint across the monorepo. Heyicons is a free, open-source React
 
 1. Preserve the visual language of the ten Golden Set icons — `home`, `search`, `user`, `settings`, `folder`, `bell`, `plus`, `arrow-right`, `edit`, `clock`. Use them to check straight lines, curves, diagonals and organic forms.
 2. Keep the shared wrapper, generator and preview website aligned with the same ten masters.
-3. Add masters under `packages/icons/raw/<variant>/<category>/`. Line is primary. Study 02 also provides two-tone, duotone-line, solid and duotone-solid for home, bell, camera and bag. Run `npm run build:icons` to regenerate typed components, exports and metadata. Run `npm run build` to refresh the website and offline preview. Edit masters and generators directly and leave generated files to the build.
+3. Add masters under `packages/icons/raw/<variant>/<category>/`. Line is primary. After line approval, finish two-tone, duotone-line, solid and duotone-solid for every slug. Verify all five families with npm run check:families before release. Run `npm run build:icons` to regenerate typed components, exports and metadata. Run `npm run build` to refresh the website and offline preview. Edit masters and generators directly and leave generated files to the build.
 
 ## 2. Package and imports
 
@@ -47,3 +47,10 @@ import { HomeIcon } from '@heyicons/react/solid'
 ## 6. Repository and licensing
 
 Target a public GitHub repository and the MIT License for free personal and commercial use. Include the MIT copyright and permission notices with distributions. If brand logos are added, include a separate README section explaining that trademarks remain with their respective owners.
+## 7. Git commit rules
+
+- Use Conventional Commits in English. Keep the imperative subject within 72 characters. Use feat(icons) for new families or styles, fix(icons) for refinements, docs for guidelines and chore for maintenance. Flag breaking changes with ! and explain migration in the body.
+- For icon batches, include counts in the subject, e.g. `feat(icons): add 6 icons and 62 variants across 5 styles`. For fixes, use the count of affected variants, e.g. `fix(icons): refine 5 duotone variants`. Omit icon counts for unrelated work.
+- Compare HEAD with the staged catalog using `git show HEAD:packages/core/catalog.json` and `git show :packages/core/catalog.json`. Count distinct slugs as icons and distinct (slug, style) pairs as variants, including line. Count new pairs once, even if refined during the batch. Report modified existing pairs, removals and renames separately. Exclude generated component counts and import aliases.
+- In the body list new slugs, the variant breakdown, before/after totals, relevant fixes and tests actually run. For large batches group names by category.
+- Run `npm run check:families`, review the staged diff and run `git diff --cached --check`. Stage SVG masters, matching generated sources, catalog and relevant scripts/docs together. Keep previews, QA reports, temporary backups and build artifacts local. Push only after review and approval.

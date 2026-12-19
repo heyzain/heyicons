@@ -4,7 +4,7 @@ dist/
 out/
 next-env.d.ts
 *.tsbuildinfo
-preview/index.html
+/preview/
 *.tgz
 
 # Local references and environment
@@ -15,3 +15,4 @@ preview/index.html
 *.log
 .vercel/
 /apps/web/AGENTS.md
+coverage/

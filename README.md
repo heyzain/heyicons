@@ -44,7 +44,7 @@ The default and /line entry points export the same components. Use size, strokeW
 
 ## Workspace map
 
-- packages/icons holds SVG masters. Line contains 12 icons. Home, Bell, Camera and Bag also support two-tone, duotone-line, solid and duotone-solid. Use the same component name with the matching subpath. The duotone alias selects duotone-line.
+- packages/icons holds SVG masters. Line contains 18 icons. All 18 icons also support two-tone, duotone-line, solid and duotone-solid. Use the same component name with the matching subpath. The duotone alias selects duotone-line.
 - packages/core holds shared geometry and metadata. The gallery derives category names from folder names.
 - packages/react contains the typed factory and individually importable named exports.
 - apps/web uses Next.js, React, TypeScript and Tailwind utilities with custom CSS. Gallery.tsx is shared with the offline build.
@@ -53,3 +53,4 @@ The default and /line entry points export the same components. Use size, strokeW
 ## Release checklist
 
 Keep the workspace private until name rights, npm organization access and licensing are confirmed. Review the React tarball contents and test it in a clean app. Only the React package is intended for the first public release. Update the version, installation examples and changelog before release. Publish and deploy separately with owner approval.
+Run `npm run check:families` before release to check matching exports and generate `preview/families.html` for side-by-side review.
