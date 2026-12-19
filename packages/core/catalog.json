@@ -1,5 +1,12 @@
 [
   {
+    "slug": "arrow-left",
+    "name": "ArrowLeftIcon",
+    "geometry": "<path d=\"M21 12 H3 M10.5 4.8 Q5.5 8.7 3.4 11.3 Q2.8 12 3.4 12.7 Q5.5 15.3 10.5 19.2\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
     "slug": "arrow-right",
     "name": "ArrowRightIcon",
     "geometry": "<path d=\"M3 12 H21 M13.5 4.8 Q18.5 8.7 20.6 11.3 Q21.2 12 20.6 12.7 Q18.5 15.3 13.5 19.2\"/>",
@@ -42,6 +49,13 @@
     "style": "line"
   },
   {
+    "slug": "chevron-down",
+    "name": "ChevronDownIcon",
+    "geometry": "<path d=\"M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
     "slug": "clock",
     "name": "ClockIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9.2\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
@@ -52,6 +66,20 @@
     "slug": "close",
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
+    "slug": "copy",
+    "name": "CopyIcon",
+    "geometry": "<path d=\"M7.5 7.5 V7 Q7.5 3 11.5 3 H17 Q21 3 21 7 V12.5 Q21 16.5 17 16.5 H16.5 M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
+    "slug": "download",
+    "name": "DownloadIcon",
+    "geometry": "<path d=\"M12 3 V15 M7.5 11 Q9.4 13.3 11.4 14.8 Q12 15.3 12.6 14.8 Q14.6 13.3 16.5 11 M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\"/>",
     "category": "core",
     "style": "line"
   },
@@ -161,11 +189,32 @@
     "style": "line"
   },
   {
+    "slug": "trash",
+    "name": "TrashIcon",
+    "geometry": "<path d=\"M3 6.5 H21 M8.5 6.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 6.5 M5 6.5 L5.7 17 Q6 21 10 21 H14 Q18 21 18.3 17 L19 6.5 M10 11 V16.5 M14 11 V16.5\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
+    "slug": "upload",
+    "name": "UploadIcon",
+    "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2 M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\"/>",
+    "category": "core",
+    "style": "line"
+  },
+  {
     "slug": "user",
     "name": "UserIcon",
     "geometry": "<circle cx=\"12\" cy=\"7\" r=\"4.15\"/><path d=\"M12 13.8 C7.6 13.8 4 16.5 4 18.4 C4 20.8 7 21.2 12 21.2 C17 21.2 20 20.8 20 18.4 C20 16.5 16.4 13.8 12 13.8 Z\"/>",
     "category": "core",
     "style": "line"
+  },
+  {
+    "slug": "arrow-left",
+    "name": "ArrowLeftIcon",
+    "geometry": "<path d=\"M21 12 H3.8\" opacity=\".4\"/><path d=\"M10.5 4.8 Q5.5 8.7 3.4 11.3 Q2.8 12 3.4 12.7 Q5.5 15.3 10.5 19.2\"/>",
+    "category": "core",
+    "style": "two-tone"
   },
   {
     "slug": "arrow-right",
@@ -210,6 +259,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "chevron-down",
+    "name": "ChevronDownIcon",
+    "geometry": "<path d=\"M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9\"/>",
+    "category": "core",
+    "style": "two-tone"
+  },
+  {
     "slug": "clock",
     "name": "ClockIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9.2\" opacity=\".4\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
@@ -220,6 +276,20 @@
     "slug": "close",
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25\" opacity=\".4\"/><path d=\"M18.25 5.75 L5.75 18.25\"/>",
+    "category": "core",
+    "style": "two-tone"
+  },
+  {
+    "slug": "copy",
+    "name": "CopyIcon",
+    "geometry": "<path d=\"M7.5 7.5 V7 Q7.5 3 11.5 3 H17 Q21 3 21 7 V12.5 Q21 16.5 17 16.5 H16.5\" opacity=\".4\"/><path d=\"M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z\"/>",
+    "category": "core",
+    "style": "two-tone"
+  },
+  {
+    "slug": "download",
+    "name": "DownloadIcon",
+    "geometry": "<path d=\"M12 3 V15 M7.5 11 Q9.4 13.3 11.4 14.8 Q12 15.3 12.6 14.8 Q14.6 13.3 16.5 11\"/><path d=\"M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\" opacity=\".4\"/>",
     "category": "core",
     "style": "two-tone"
   },
@@ -329,11 +399,32 @@
     "style": "two-tone"
   },
   {
+    "slug": "trash",
+    "name": "TrashIcon",
+    "geometry": "<path d=\"M10 11 V16.5 M14 11 V16.5\" opacity=\".4\"/><path d=\"M3 6.5 H21 M8.5 6.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 6.5 M5 6.5 L5.7 17 Q6 21 10 21 H14 Q18 21 18.3 17 L19 6.5\"/>",
+    "category": "core",
+    "style": "two-tone"
+  },
+  {
+    "slug": "upload",
+    "name": "UploadIcon",
+    "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2\"/><path d=\"M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\" opacity=\".4\"/>",
+    "category": "core",
+    "style": "two-tone"
+  },
+  {
     "slug": "user",
     "name": "UserIcon",
     "geometry": "<path d=\"M12 13.8 C7.6 13.8 4 16.5 4 18.4 C4 20.8 7 21.2 12 21.2 C17 21.2 20 20.8 20 18.4 C20 16.5 16.4 13.8 12 13.8 Z\" opacity=\".4\"/><circle cx=\"12\" cy=\"7\" r=\"4.15\"/>",
     "category": "core",
     "style": "two-tone"
+  },
+  {
+    "slug": "arrow-left",
+    "name": "ArrowLeftIcon",
+    "geometry": "<path d=\"M21 12 H3 M10.5 4.8 Q5.5 8.7 3.4 11.3 Q2.8 12 3.4 12.7 Q5.5 15.3 10.5 19.2\"/>",
+    "category": "core",
+    "style": "duotone-line"
   },
   {
     "slug": "arrow-right",
@@ -378,6 +469,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "chevron-down",
+    "name": "ChevronDownIcon",
+    "geometry": "<path d=\"M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9\"/>",
+    "category": "core",
+    "style": "duotone-line"
+  },
+  {
     "slug": "clock",
     "name": "ClockIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9.2\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
@@ -388,6 +486,20 @@
     "slug": "close",
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\"/>",
+    "category": "core",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "copy",
+    "name": "CopyIcon",
+    "geometry": "<path d=\"M7.5 7.5 V7 Q7.5 3 11.5 3 H17 Q21 3 21 7 V12.5 Q21 16.5 17 16.5 H16.5\"/><path d=\"M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z\" fill=\"currentColor\" fill-opacity=\".4\"/>",
+    "category": "core",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "download",
+    "name": "DownloadIcon",
+    "geometry": "<path d=\"M12 3 V15 M7.5 11 Q9.4 13.3 11.4 14.8 Q12 15.3 12.6 14.8 Q14.6 13.3 16.5 11\"/><path d=\"M3 17 V17.5 Q3 21 7 21 H17 Q21 21 21 17.5 V17\" fill=\"currentColor\" fill-opacity=\".4\"/>",
     "category": "core",
     "style": "duotone-line"
   },
@@ -497,11 +609,32 @@
     "style": "duotone-line"
   },
   {
+    "slug": "trash",
+    "name": "TrashIcon",
+    "geometry": "<path d=\"M5 6.5 L5.7 17 Q6 21 10 21 H14 Q18 21 18.3 17 L19 6.5Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M3 6.5 H21 M8.5 6.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 6.5 M5 6.5 L5.7 17 Q6 21 10 21 H14 Q18 21 18.3 17 L19 6.5 M10 11 V16.5 M14 11 V16.5\"/>",
+    "category": "core",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "upload",
+    "name": "UploadIcon",
+    "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2\"/><path d=\"M3 17 V17.5 Q3 21 7 21 H17 Q21 21 21 17.5 V17\" fill=\"currentColor\" fill-opacity=\".4\"/>",
+    "category": "core",
+    "style": "duotone-line"
+  },
+  {
     "slug": "user",
     "name": "UserIcon",
     "geometry": "<path d=\"M12 13.8 C7.6 13.8 4 16.5 4 18.4 C4 20.8 7 21.2 12 21.2 C17 21.2 20 20.8 20 18.4 C20 16.5 16.4 13.8 12 13.8 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><circle cx=\"12\" cy=\"7\" r=\"4.15\"/>",
     "category": "core",
     "style": "duotone-line"
+  },
+  {
+    "slug": "arrow-left",
+    "name": "ArrowLeftIcon",
+    "geometry": "<path d=\"M20 12 H5 M11 5 Q6.5 8.7 4.25 11.3 Q3.65 12 4.25 12.7 Q6.5 15.3 11 19\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "solid"
   },
   {
     "slug": "arrow-right",
@@ -546,6 +679,13 @@
     "style": "solid"
   },
   {
+    "slug": "chevron-down",
+    "name": "ChevronDownIcon",
+    "geometry": "<path d=\"M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "solid"
+  },
+  {
     "slug": "clock",
     "name": "ClockIcon",
     "geometry": "<path d=\"M12 2.8 A9.2 9.2 0 1 1 12 21.2 A9.2 9.2 0 1 1 12 2.8 Z M11.1 6.8 A.9 .9 0 0 1 12.9 6.8 V11.5 L16 13.65 A.9 .9 0 0 1 15 15.15 L11.6 12.8 Q11.1 12.45 11.1 11.8 Z\" fill-rule=\"evenodd\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12 2.8 A9.2 9.2 0 1 1 12 21.2 A9.2 9.2 0 1 1 12 2.8 Z\"/>",
@@ -556,6 +696,20 @@
     "slug": "close",
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "solid"
+  },
+  {
+    "slug": "copy",
+    "name": "CopyIcon",
+    "geometry": "<path d=\"M7 6 Q7 2.5 11 2.5 H17 Q21.5 2.5 21.5 7 V13 Q21.5 17 18 17 V11.5 Q18 6 12.5 6 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "core",
+    "style": "solid"
+  },
+  {
+    "slug": "download",
+    "name": "DownloadIcon",
+    "geometry": "<path d=\"M12 4 V14 M7.6 10.3 Q10 13 12 14.3 Q14 13 16.4 10.3\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\"/>",
     "category": "core",
     "style": "solid"
   },
@@ -665,11 +819,32 @@
     "style": "solid"
   },
   {
+    "slug": "trash",
+    "name": "TrashIcon",
+    "geometry": "<path d=\"M3.5 5.5 H20.5 M8.5 5.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 5.5\" stroke-width=\"2\"/><path d=\"M4.7 8 H19.3 L18.6 17 Q18.3 21.5 14 21.5 H10 Q5.7 21.5 5.4 17 Z M9.15 11.5 a.85 .85 0 0 1 1.7 0 v5 a.85 .85 0 0 1 -1.7 0 Z M13.15 11.5 a.85 .85 0 0 1 1.7 0 v5 a.85 .85 0 0 1 -1.7 0 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "core",
+    "style": "solid"
+  },
+  {
+    "slug": "upload",
+    "name": "UploadIcon",
+    "geometry": "<path d=\"M12 14.3 V4 M7.6 8 Q10 5.3 12 4 Q14 5.3 16.4 8\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "core",
+    "style": "solid"
+  },
+  {
     "slug": "user",
     "name": "UserIcon",
     "geometry": "<circle cx=\"12\" cy=\"7\" r=\"4.15\" fill=\"currentColor\"/><path d=\"M12 13.8 C7.6 13.8 4 16.5 4 18.4 C4 20.8 7 21.2 12 21.2 C17 21.2 20 20.8 20 18.4 C20 16.5 16.4 13.8 12 13.8 Z\" fill=\"currentColor\"/>",
     "category": "core",
     "style": "solid"
+  },
+  {
+    "slug": "arrow-left",
+    "name": "ArrowLeftIcon",
+    "geometry": "<path d=\"M20 12 H5.75\" stroke-width=\"3\" opacity=\".4\"/><path d=\"M10.75 5 Q6.9 8.1 4.45 11.05 Q3.65 12 4.45 12.95 Q6.9 15.9 10.75 19\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "duotone-solid"
   },
   {
     "slug": "arrow-right",
@@ -714,6 +889,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "chevron-down",
+    "name": "ChevronDownIcon",
+    "geometry": "<path d=\"M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "clock",
     "name": "ClockIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9.2\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\" stroke-width=\"2\"/>",
@@ -724,6 +906,20 @@
     "slug": "close",
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25\" stroke-width=\"3\" opacity=\".4\"/><path d=\"M18.25 5.75 L5.75 18.25\" stroke-width=\"3\"/>",
+    "category": "core",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "copy",
+    "name": "CopyIcon",
+    "geometry": "<path d=\"M7 6 Q7 2.5 11 2.5 H17 Q21.5 2.5 21.5 7 V13 Q21.5 17 18 17 V11.5 Q18 6 12.5 6 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "core",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "download",
+    "name": "DownloadIcon",
+    "geometry": "<path d=\"M12 4 V14 M7.6 10.3 Q10 13 12 14.3 Q14 13 16.4 10.3\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/>",
     "category": "core",
     "style": "duotone-solid"
   },
@@ -829,6 +1025,20 @@
     "slug": "star",
     "name": "StarIcon",
     "geometry": "<path d=\"M12 3 C13.5 3 14.1 6.6 15.35 7.55 C16.6 8.5 20.65 7.95 21.1 9.5 C21.55 11.05 18.15 12.9 17.7 14.35 C17.25 15.8 18.95 19.35 17.65 20.3 C16.35 21.25 13.55 18.65 12 18.65 C10.45 18.65 7.65 21.25 6.35 20.3 C5.05 19.35 6.75 15.8 6.3 14.35 C5.85 12.9 2.45 11.05 2.9 9.5 C3.35 7.95 7.4 8.5 8.65 7.55 C9.9 6.6 10.5 3 12 3 Z\" fill=\"currentColor\" opacity=\".4\"/>",
+    "category": "core",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "trash",
+    "name": "TrashIcon",
+    "geometry": "<path d=\"M3.5 5.5 H20.5 M8.5 5.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 5.5\" stroke-width=\"2\"/><path d=\"M4.7 8 H19.3 L18.6 17 Q18.3 21.5 14 21.5 H10 Q5.7 21.5 5.4 17 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M10 11 V16.5 M14 11 V16.5\"/>",
+    "category": "core",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "upload",
+    "name": "UploadIcon",
+    "geometry": "<path d=\"M12 14.3 V4 M7.6 8 Q10 5.3 12 4 Q14 5.3 16.4 8\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/>",
     "category": "core",
     "style": "duotone-solid"
   },
