@@ -8,6 +8,14 @@ Follow this blueprint across the monorepo. Heyicons is a free, open-source React
 2. Keep the shared wrapper, generator and preview website aligned with the same ten masters.
 3. Add masters under `packages/icons/raw/<variant>/<category>/`. Line is primary. After line approval, finish two-tone, duotone-line, solid and duotone-solid for every slug. Verify all five families with npm run check:families before release. Run `npm run build:icons` to regenerate typed components, exports and metadata. Run `npm run build` to refresh the website and offline preview. Edit masters and generators directly and leave generated files to the build.
 
+### Maintain functional categories
+
+- Prioritize everyday application icons. Give each slug one primary category based on its main use. Reuse an existing folder first.
+- Use `interface` for UI controls, `actions` for commands, `arrows` for directions, `files` for storage and transfers, `communication` for alerts and messages, `users` for accounts, `media` for imagery, `security` for privacy and visibility, `favorites` for saved items and ratings, `time` for dates and clocks and `commerce` for shopping.
+- Add a new lowercase kebab-case category with its first icon only when a distinct reusable group is needed. Document its scope here. Avoid catch-all folders such as core or misc and avoid nested categories.
+- Start with `packages/icons/raw/line/<category>/<slug>.svg`. Mirror that category and slug across all approved styles. Move all styles together on reclassification. Preserve names, imports and geometry.
+- Add search synonyms once per slug in `apps/web/app/Gallery.tsx`. Use tags for secondary meanings instead of duplicating files. Regenerate the catalog, check the gallery filter and run `npm run check:families` before committing.
+
 ## 2. Package and imports
 
 Use one tree-shakable install, `@heyicons/react`. The unscoped fallback is `heyicons-react`. Keep line as the default. Use separate subpath exports so consumers can avoid unused styles. Keep component names identical across variants. Switching styles should require changing only the import path.

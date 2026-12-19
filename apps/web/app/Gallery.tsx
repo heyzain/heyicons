@@ -15,7 +15,14 @@ const families: Record<string, Record<string, typeof icons.HomeIcon>> = {
 type Item = (typeof catalog)[number]
 const component = (item:Item) => families[item.style][item.name]
 const label = (s:string) => s.replace(/-/g,' ').replace(/^./, c=>c.toUpperCase())
-const tags:Record<string,string> = {home:'house dashboard',user:'profile account',bell:'notification alert',clock:'time history',plus:'add new',settings:'gear preferences',edit:'pencil write',search:'find zoom',folder:'files directory','arrow-right':'next forward'}
+const tags:Record<string,string> = {home:'house dashboard',user:'profile account',bell:'notification alert',clock:'time history',plus:'add new',settings:'gear preferences',edit:'pencil write',search:'find zoom',folder:'files directory','arrow-right':'next forward',
+  'arrow-left':'back previous', 'chevron-down':'dropdown expand', menu:'hamburger navigation',
+  'more-horizontal':'ellipsis options', 'more-vertical':'kebab options', filter:'refine funnel',
+  minus:'subtract remove', check:'confirm done', close:'cancel dismiss', copy:'duplicate clipboard',
+  trash:'delete remove bin discard', upload:'send import', download:'save export',
+  camera:'photo capture', eye:'show visible', 'eye-off':'hide hidden password',
+  heart:'love like', star:'rating favorite', bookmark:'save favorite', bag:'shopping checkout'
+}
 const categories = [...new Set(catalog.map(i=>i.category))]
 function save(url:string,name:string){
   const link=document.createElement('a')

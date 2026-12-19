@@ -17,7 +17,7 @@ Open the Local URL printed by Next.js (usually http://localhost:3000). Keep the 
 ## Read the code
 
 1. Start with `apps/web/app/page.tsx` and `Gallery.tsx` for the Next.js interface.
-2. Follow `packages/icons/raw/line/core/home.svg` through `scripts/build-icons.mjs` to `packages/react/src/components/HomeIcon.tsx`.
+2. Follow `packages/icons/raw/line/interface/home.svg` through `scripts/build-icons.mjs` to `packages/react/src/components/HomeIcon.tsx`.
 3. Read `packages/react/src/createIcon.tsx` for shared props and `packages/react/src/index.ts` for public exports.
 4. Run `npm run build` for the production site and the offline React bundle. The HTML preview is generated and does not update live.
 
