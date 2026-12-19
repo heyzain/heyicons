@@ -3,6 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const MinusIcon = /* @__PURE__ */ createIcon('MinusIcon', (
   <>
-    <path d="M4 12 H20" strokeWidth="3" opacity=".4"/>
+    <path d="M4 12 H20" strokeWidth="3"/>
   </>
 ))

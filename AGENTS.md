@@ -54,3 +54,5 @@ Target a public GitHub repository and the MIT License for free personal and comm
 - Compare HEAD with the staged catalog using `git show HEAD:packages/core/catalog.json` and `git show :packages/core/catalog.json`. Count distinct slugs as icons and distinct (slug, style) pairs as variants, including line. Count new pairs once, even if refined during the batch. Report modified existing pairs, removals and renames separately. Exclude generated component counts and import aliases.
 - In the body list new slugs, the variant breakdown, before/after totals, relevant fixes and tests actually run. For large batches group names by category.
 - Run `npm run check:families`, review the staged diff and run `git diff --cached --check`. Stage SVG masters, matching generated sources, catalog and relevant scripts/docs together. Keep previews, QA reports, temporary backups and build artifacts local. Push only after review and approval.
+
+Follow the Small-size optical review in [the style guide](specs/style-guide.md) for each batch. Compare all five variants at 16, 24 and 32px on light and dark backgrounds before approval.
