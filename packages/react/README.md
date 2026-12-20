@@ -1,19 +1,49 @@
-# heyicons
+# Heyicons
 
-A private line icon library for React 18+ with a local Next.js catalog. The package name is provisional until the npm scope is secured.
+80 icons in five matching styles, with 400 SVG components for React 18 and 19. Each style uses the same component names, so you can switch styles by changing the import path.
 
-## Install locally
+## Install
 
-Run `npm pack -w @heyicons/react` from this root. From a separate React project run `npm install /path/to/heyicons-react-0.1.0.tgz` using the generated file's full path.
+```sh
+npm install @heyicons/react
+```
+
+Use named imports in an ESM project. TypeScript declarations are included.
 
 ```tsx
-import { HomeIcon } from '@heyicons/react'
+import { HomeIcon, SearchIcon } from '@heyicons/react'
+import { HomeIcon as ActiveHomeIcon } from '@heyicons/react/solid'
 
-export function HomeLink() {
-  return <a href="/" aria-label="Home"><HomeIcon size={24} /></a>
+export function Toolbar({ active }: { active: boolean }) {
+  const Home = active ? ActiveHomeIcon : HomeIcon
+  return (
+    <nav>
+      <a href="/" aria-current={active ? 'page' : undefined}>
+        <Home size={20} /> Home
+      </a>
+      <button type="button" aria-label="Search">
+        <SearchIcon size={20} strokeWidth={1.75} />
+      </button>
+    </nav>
+  )
 }
 ```
 
-The default and /line entry points export the same components. Use size, strokeWidth, color, className, native SVG props and SVG refs. Defaults are 24, 1.5 and currentColor. Icons are decorative unless labelled.
+## Styles
 
-Use any of the 24 component names with /two-tone, /duotone-line, /solid or /duotone-solid.
+| Style | Import path |
+| --- | --- |
+| Line | `@heyicons/react` or `@heyicons/react/line` |
+| Two Tone | `@heyicons/react/two-tone` |
+| Duotone Line | `@heyicons/react/duotone-line` or `@heyicons/react/duotone` |
+| Solid | `@heyicons/react/solid` |
+| Duotone Solid | `@heyicons/react/duotone-solid` |
+
+## Props and accessibility
+
+- `size` sets width and height. It defaults to 24 and accepts numbers or CSS lengths such as `"1em"`.
+- `color` defaults to `currentColor`, so icons follow the surrounding text color. The default `strokeWidth` is 1.5 for stroked paths.
+- Pass SVG props such as `className`, `style` and a forwarded `ref` to the SVG element. Import `IconProps` as a type from `@heyicons/react`.
+- Decorative icons are hidden from screen readers by default. Label the button when using an icon as its only content. For a standalone image, use `<HomeIcon aria-label="Home" />`.
+
+[Source and contributor guide](https://github.com/heyzain/heyicons) | [Changelog](https://github.com/heyzain/heyicons/blob/main/packages/react/CHANGELOG.md) | [MIT license](https://github.com/heyzain/heyicons/blob/main/LICENSE)

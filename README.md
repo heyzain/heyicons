@@ -1,56 +1,77 @@
-# heyicons
+# Heyicons
 
-A private line icon library for React 18+ with a local Next.js catalog. The package name is provisional until the npm scope is secured.
+80 icons in five matching styles, with 400 SVG components for React 18 and 19. Each style uses the same component names, so you can switch styles by changing the import path.
 
-[Project blueprint and contributor guidelines](AGENTS.md)
-
-## Run the React app
-
-Open the repository root in VS Code. Use Node 24 and npm. For a fresh checkout run `npm ci` once, then start development from the root.
+## Install
 
 ```sh
-npm run dev
+npm install @heyicons/react
 ```
 
-Open the Local URL printed by Next.js (usually http://localhost:3000). Keep the terminal open. Press Ctrl+C to stop.
-
-## Read the code
-
-1. Start with `apps/web/app/page.tsx` and `Gallery.tsx` for the Next.js interface.
-2. Follow `packages/icons/raw/line/interface/home.svg` through `scripts/build-icons.mjs` to `packages/react/src/components/HomeIcon.tsx`.
-3. Read `packages/react/src/createIcon.tsx` for shared props and `packages/react/src/index.ts` for public exports.
-4. Run `npm run build` for the production site and the offline React bundle. The HTML preview is generated and does not update live.
-
-## Install locally
-
-Run `npm pack -w @heyicons/react` from this root. From a separate React project run `npm install /path/to/heyicons-react-0.1.0.tgz` using the generated file's full path.
+Use named imports in an ESM project. TypeScript declarations are included.
 
 ```tsx
-import { HomeIcon } from '@heyicons/react'
+import { HomeIcon, SearchIcon } from '@heyicons/react'
+import { HomeIcon as ActiveHomeIcon } from '@heyicons/react/solid'
 
-export function HomeLink() {
-  return <a href="/" aria-label="Home"><HomeIcon size={24} /></a>
+export function Toolbar({ active }: { active: boolean }) {
+  const Home = active ? ActiveHomeIcon : HomeIcon
+  return (
+    <nav>
+      <a href="/" aria-current={active ? 'page' : undefined}>
+        <Home size={20} /> Home
+      </a>
+      <button type="button" aria-label="Search">
+        <SearchIcon size={20} strokeWidth={1.75} />
+      </button>
+    </nav>
+  )
 }
 ```
 
-The default and /line entry points export the same components. Use size, strokeWidth, color, className, native SVG props and SVG refs. Defaults are 24, 1.5 and currentColor. Icons are decorative unless labelled.
+## Styles
 
-## Authoring
+| Style | Import path |
+| --- | --- |
+| Line | `@heyicons/react` or `@heyicons/react/line` |
+| Two Tone | `@heyicons/react/two-tone` |
+| Duotone Line | `@heyicons/react/duotone-line` or `@heyicons/react/duotone` |
+| Solid | `@heyicons/react/solid` |
+| Duotone Solid | `@heyicons/react/duotone-solid` |
 
-1. Read [the style guide](specs/style-guide.md). Add a lowercase kebab-case master to packages/icons/raw/line/<category>/. Use a unique slug across all line categories.
-2. Run `npm run build:icons` to regenerate packages/core/catalog.json, packages/react/src/components, the barrel and compiled package. Never edit generated files by hand.
-3. Run `npm run build` to refresh apps/web and the standalone preview. Check 16, 24 and 48 px in both themes. Check the downloaded SVG against the master.
-4. Commit the master, generated source and catalog together. Repack before testing in another app.
+## Props and accessibility
 
-## Workspace map
+- `size` sets width and height. It defaults to 24 and accepts numbers or CSS lengths such as `"1em"`.
+- `color` defaults to `currentColor`, so icons follow the surrounding text color. The default `strokeWidth` is 1.5 for stroked paths.
+- Pass SVG props such as `className`, `style` and a forwarded `ref` to the SVG element. Import `IconProps` as a type from `@heyicons/react`.
+- Decorative icons are hidden from screen readers by default. Label the button when using an icon as its only content. For a standalone image, use `<HomeIcon aria-label="Home" />`.
 
-- packages/icons holds SVG masters. Line contains 24 icons. All 24 icons also support two-tone, duotone-line, solid and duotone-solid. Use the same component name with the matching subpath. The duotone alias selects duotone-line.
-- packages/core holds shared geometry and metadata. The gallery derives category names from folder names.
-- packages/react contains the typed factory and individually importable named exports.
-- apps/web uses Next.js, React, TypeScript and Tailwind utilities with custom CSS. Gallery.tsx is shared with the offline build.
-- scripts contains the generator and offline builder.
+## Develop locally
 
-## Release checklist
+Use Node.js 24 and npm from the repository root.
 
-Keep the workspace private until name rights, npm organization access and licensing are confirmed. Review the React tarball contents and test it in a clean app. Only the React package is intended for the first public release. Update the version, installation examples and changelog before release. Publish and deploy separately with owner approval.
-Run `npm run check:families` before release to check matching exports and generate `preview/families.html` for side-by-side review.
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Next.js, usually http://localhost:3000. The React gallery lives in [apps/web](apps/web/app). Run `npm run build` to build the production site and refresh the offline preview.
+
+## Add an icon
+
+1. Read the [contributor rules](AGENTS.md) and [style guide](specs/style-guide.md). Start with a unique kebab-case SVG in `packages/icons/raw/line/<category>/`.
+2. After line approval, add the same filename and category to the other four styles. Add search synonyms in `apps/web/app/Gallery.tsx`.
+3. Run `npm run check:families` to generate the catalog, components and declarations, check matching exports and render the families. Review `preview/families.html` at small and large sizes in both themes.
+4. Commit masters, generated sources and catalog together. Keep generated previews and tarballs local.
+
+See the [generator](scripts/build-icons.mjs) and [shared SVG wrapper](packages/react/src/createIcon.tsx) for implementation details.
+
+## Releases
+
+Only `@heyicons/react` is distributed. Run `npm run changeset` for each user-facing change. Choose patch for visual fixes, minor for new icons and major for breaking changes. Commit the generated changeset with the change.
+
+When preparing a release, run `npm run version-packages` once to consume pending changesets. Review the [changelog](packages/react/CHANGELOG.md), manifest and lockfile. Run `npm run build`, then `npm pack -w @heyicons/react`. Install the resulting tarball in a clean React app and verify imports. Check `npm publish -w @heyicons/react --dry-run --access public` before requesting owner approval for publication.
+
+## License
+
+[MIT](LICENSE) for personal and commercial use. Include the license notice with distributions.

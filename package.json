@@ -11,14 +11,17 @@
     "check:families": "npm run build:icons && node scripts/check-families.mjs",
     "build:icons": "node scripts/build-icons.mjs && tsc -p packages/react",
     "build": "npm run build:icons && node scripts/preview.mjs && npm run build -w @heyicons/web",
-    "dev": "npm run build:icons && npm run dev -w @heyicons/web"
+    "dev": "npm run build:icons && npm run dev -w @heyicons/web",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts"
   },
   "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@resvg/resvg-js": "^2.6.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "^5.9",
-    "esbuild": "^0.25.0",
     "@xmldom/xmldom": "^0.9.8",
-    "@resvg/resvg-js": "^2.6.2"
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9"
   }
 }

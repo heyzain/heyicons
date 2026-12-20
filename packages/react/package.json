@@ -1,7 +1,6 @@
 {
   "name": "@heyicons/react",
-  "version": "0.1.0",
-  "private": true,
+  "version": "1.0.0",
   "type": "module",
   "sideEffects": false,
   "files": [
@@ -38,6 +37,38 @@
     }
   },
   "peerDependencies": {
-    "react": ">=18"
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "description": "80 React icons in five matching SVG styles, with TypeScript declarations.",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "icons",
+    "svg",
+    "typescript",
+    "heyicons"
+  ],
+  "homepage": "https://github.com/heyzain/heyicons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heyzain/heyicons.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/heyzain/heyicons/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepack": "npm --prefix ../.. run check:families"
+  },
+  "peerDependenciesMeta": {
+    "react-dom": {
+      "optional": true
+    }
   }
 }
