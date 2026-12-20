@@ -31,3 +31,7 @@ For Arrow Right, Check, Close, Menu, Minus and Plus, Duotone shares the single S
 - Make meaning legible from the silhouette. Keep the friendly curves of Home through a smooth roof-to-wall transition, upright walls, a closed base and a shallow smile.
 - For slashed icons, keep an iris arc only if it clears the slash. In general, interrupt surrounding contours and remove small internal details if they touch the slash. Aim for at least 1.5 grid units of clear separation at default weight in filled variants. Never simulate gaps with background-colored strokes.
 - Compare all five styles side by side at 16, 24 and 32px on both light and dark backgrounds. Check silhouette recognition, gaps, primary contrast and relative weight, especially at 16px. Regenerate the family preview and inspect the rendered components before approval.
+
+## Normal and active states
+
+Keep the silhouette, optical center and detail positions stable when switching styles. Use matching body contours, clip gaps, panel insets and detail paths for Solid and Bulk. A transparent cutout in Solid can become a primary detail on a 40% body in Bulk. Toggle both styles at the same size on light and dark surfaces to check for movement.

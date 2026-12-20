@@ -16,6 +16,10 @@ type Item = (typeof catalog)[number]
 const component = (item:Item) => families[item.style][item.name]
 const label = (s:string) => s.replace(/-/g,' ').replace(/^./, c=>c.toUpperCase())
 const tags:Record<string,string> = {home:'house dashboard',user:'profile account',bell:'notification alert',clock:'time history',plus:'add new',settings:'gear preferences',edit:'pencil write',search:'find zoom',folder:'files directory','arrow-right':'next forward',
+  'external-link':'open new tab launch', maximize:'expand fullscreen full screen',
+  save:'disk store floppy', share:'send distribute', link:'chain url hyperlink', paste:'clipboard insert',
+  undo:'revert back', redo:'repeat forward', info:'information details', warning:'alert caution error',
+  file:'document page', 'file-text':'text document notes',
   'arrow-up':'top ascending', 'arrow-down':'bottom descending', refresh:'reload sync retry',
   'chevron-left':'back previous', 'chevron-right':'next forward', 'chevron-up':'collapse less',
   'arrow-left':'back previous', 'chevron-down':'dropdown expand', menu:'hamburger navigation',

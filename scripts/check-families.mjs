@@ -26,7 +26,8 @@ const rows = names.map(name => {
   const monochrome = ['MinusIcon', 'ChevronDownIcon', 'ChevronUpIcon', 'ChevronLeftIcon', 'ChevronRightIcon'].includes(name)
   const singleStroke = monochrome || [
     'ArrowLeftIcon', 'ArrowRightIcon', 'ArrowUpIcon', 'ArrowDownIcon',
-    'CheckIcon', 'CloseIcon', 'MenuIcon', 'PlusIcon', 'RefreshIcon'
+    'CheckIcon', 'CloseIcon', 'MenuIcon', 'PlusIcon', 'RefreshIcon',
+    'ExternalLinkIcon', 'MaximizeIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon'
   ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
   if (monochrome) {
