@@ -11,7 +11,7 @@ Follow this blueprint across the monorepo. Heyicons is a free, open-source React
 ### Maintain functional categories
 
 - Prioritize everyday application icons. Give each slug one primary category based on its main use. Reuse an existing folder first.
-- Use `interface` for UI controls, `actions` for commands, `arrows` for directions, `files` for storage and transfers, `communication` for alerts and messages, `users` for accounts, `media` for imagery, `security` for privacy and visibility, `favorites` for saved items and ratings, `time` for dates and clocks and `commerce` for shopping.
+- Use `interface` for UI controls, `actions` for commands, `arrows` for directions, `files` for storage and transfers, `communication` for alerts and messages, `users` for accounts, `media` for imagery, `security` for privacy and visibility, `favorites` for saved items and ratings, `time` for dates and clocks, `maps` for places and positioning and `commerce` for shopping.
 - Add a new lowercase kebab-case category with its first icon only when a distinct reusable group is needed. Document its scope here. Avoid catch-all folders such as core or misc and avoid nested categories.
 - Start with `packages/icons/raw/line/<category>/<slug>.svg`. Mirror that category and slug across all approved styles. Move all styles together on reclassification. Preserve names, imports and geometry.
 - Add search synonyms once per slug in `apps/web/app/Gallery.tsx`. Use tags for secondary meanings instead of duplicating files. Regenerate the catalog, check the gallery filter and run `npm run check:families` before committing.

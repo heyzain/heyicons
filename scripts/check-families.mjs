@@ -30,11 +30,13 @@ const rows = names.map(name => {
     'ExternalLinkIcon', 'MaximizeIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
   ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
-  if (monochrome) {
-    assert.equal(cells[0], cells[styles.indexOf('two-tone')])
-    assert.equal(cells[styles.indexOf('solid')], cells[styles.indexOf('duotone-solid')])
+  const singleShape = ['MoonIcon', 'PlayIcon'].includes(name)
+  const sharedTones = monochrome || singleShape
+  if (sharedTones) {
+    assert.equal(cells[0], cells[styles.indexOf('two-tone')], name)
+    assert.equal(cells[styles.indexOf('solid')], cells[styles.indexOf('duotone-solid')], name)
   }
-  const expected = monochrome ? 2 : styles.length - Number(singleStroke)
+  const expected = styles.length - Number(singleStroke) - (sharedTones ? 2 : 0)
   assert.equal(new Set(cells).size, expected, name)
   return '<tr><th>' + name.slice(0,-4) + '</th>' + cells.join('') + '</tr>'
 })
