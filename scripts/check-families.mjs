@@ -23,13 +23,17 @@ const rows = names.map(name => {
     return '<td>' + icon + '</td>'
   })
   // Open symbols intentionally share one stroke with Duotone.
-  const singleStroke = ['ArrowLeftIcon', 'ChevronDownIcon', 'ArrowRightIcon', 'CheckIcon', 'CloseIcon', 'MinusIcon', 'MenuIcon', 'PlusIcon'].includes(name)
+  const monochrome = ['MinusIcon', 'ChevronDownIcon', 'ChevronUpIcon', 'ChevronLeftIcon', 'ChevronRightIcon'].includes(name)
+  const singleStroke = monochrome || [
+    'ArrowLeftIcon', 'ArrowRightIcon', 'ArrowUpIcon', 'ArrowDownIcon',
+    'CheckIcon', 'CloseIcon', 'MenuIcon', 'PlusIcon', 'RefreshIcon'
+  ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
-  if (['MinusIcon', 'ChevronDownIcon'].includes(name)) {
+  if (monochrome) {
     assert.equal(cells[0], cells[styles.indexOf('two-tone')])
     assert.equal(cells[styles.indexOf('solid')], cells[styles.indexOf('duotone-solid')])
   }
-  const expected = ['MinusIcon', 'ChevronDownIcon'].includes(name) ? 2 : styles.length - Number(singleStroke)
+  const expected = monochrome ? 2 : styles.length - Number(singleStroke)
   assert.equal(new Set(cells).size, expected, name)
   return '<tr><th>' + name.slice(0,-4) + '</th>' + cells.join('') + '</tr>'
 })
