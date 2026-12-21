@@ -1,0 +1,25 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<style>.hand{transform-origin:105px 145px;animation:wave 3s ease-in-out infinite}
+.eyes{transform-origin:105px 130px;animation:blink 3s infinite}
+.rays{transform-origin:145px 60px;animation:pulse 3s infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}15%,40%{transform:rotate(9deg)}27%{transform:rotate(-8deg)}}
+@keyframes blink{0%,45%,55%,100%{transform:scaleY(1)}50%{transform:scaleY(.15)}}
+@keyframes pulse{0%,60%,100%{opacity:1;transform:scale(1)}25%{opacity:.55;transform:scale(1.13)}}
+@media (prefers-reduced-motion: reduce){.hand,.eyes,.rays{animation:none}}</style>
+<defs>
+<linearGradient id="pink" x2=".3" y2="1">
+<stop stop-color="#ffc2df"/>
+<stop offset="1" stop-color="#f94b9c"/>
+</linearGradient>
+</defs>
+<rect width="200" height="200" rx="55" fill="url(#pink)"/>
+<g class="hand">
+<path fill="#fff9fd" d="M42 105 Q39 89 51 86 Q64 82 69 100 L86 57 Q91 43 103 47 Q116 51 110 66 L100 91 L119 63 Q126 51 137 57 Q148 64 140 78 L128 103 L145 86 Q154 76 165 84 Q175 93 165 111 L149 145 Q132 176 98 176 Q48 174 42 105Z"/>
+<g class="eyes" fill="none" stroke="#620c62" stroke-width="7" stroke-linecap="round">
+<path d="M82 128 Q90 113 98 128 M109 128 Q117 113 125 128"/>
+</g>
+</g>
+<g class="rays" stroke="#620c62" stroke-width="11" stroke-linecap="round">
+<path d="M140 43l6-15 M157 52l12-12 M168 67l15-5"/>
+</g>
+</svg>

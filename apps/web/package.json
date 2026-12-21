@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "build": "next build --webpack",
-    "dev": "next dev --webpack"
+    "dev": "next dev --webpack",
+    "postbuild": "node ../../scripts/normalize-web-export.mjs"
   },
   "dependencies": {
     "@heyicons/react": "^1.0.0",
