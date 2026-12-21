@@ -5,6 +5,9 @@ import { ArrowRightIcon } from '@heyicons/react'
 import Gallery from '../Gallery'
 export default function Browser() {
   const category = useSearchParams().get('category') || ''
+  return <IconGrid category={category} />
+}
+export function IconGrid({ category }: { category: string }) {
   return (
     <Gallery
       setupLink={

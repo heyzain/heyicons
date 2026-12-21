@@ -1,6 +1,7 @@
 import { families, label } from '../../families'
 import { Snippet } from '../../Copy'
-export const metadata = { title: 'Icon styles' }
+import { pageMetadata } from '../../seo'
+export const metadata = pageMetadata('/docs/styles')
 export default function Styles() {
   return (
     <>

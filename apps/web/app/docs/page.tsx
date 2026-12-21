@@ -1,6 +1,7 @@
 import Link from '../SiteLink'
 import { Install, Snippet } from '../Copy'
-export const metadata = { title: 'Getting started' }
+import { pageMetadata } from '../seo'
+export const metadata = pageMetadata('/docs')
 export default function Docs() {
   return (
     <>

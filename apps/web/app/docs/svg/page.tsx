@@ -1,5 +1,6 @@
 import Link from '../../SiteLink'
-export const metadata = { title: 'SVG and downloads' }
+import { pageMetadata } from '../../seo'
+export const metadata = pageMetadata('/docs/svg')
 export default function Svg() {
   return (
     <>
