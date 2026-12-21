@@ -1,5 +1,6 @@
 import { Snippet } from '../../Copy'
-export const metadata = { title: 'Props and accessibility' }
+import { pageMetadata } from '../../seo'
+export const metadata = pageMetadata('/docs/customization')
 export default function Props() {
   return (
     <>

@@ -49,7 +49,7 @@
     "typescript",
     "heyicons"
   ],
-  "homepage": "https://github.com/heyzain/heyicons#readme",
+  "homepage": "https://heyicons.vercel.app/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/heyzain/heyicons.git",

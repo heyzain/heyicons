@@ -13,9 +13,24 @@ import { Install, Snippet } from './Copy'
 import Examples from './Examples'
 import { Explore, Questions } from './Explore'
 import Showcase from './Showcase'
+import { pageMetadata, site } from './seo'
+export const metadata = pageMetadata('/')
 export default function Home() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            name: 'Heyicons',
+            url: site + '/',
+            inLanguage: 'en',
+            description: metadata.description,
+          }),
+        }}
+      />
       <div className="hero">
         <div className="frame">
           <div aria-hidden="true" className="floaters">

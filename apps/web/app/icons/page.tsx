@@ -1,10 +1,10 @@
-import Loading from '../loading'
 import { Suspense } from 'react'
-import Browser from './Browser'
-export const metadata = { title: 'Icon library' }
+import Browser, { IconGrid } from './Browser'
+import { pageMetadata } from '../seo'
+export const metadata = pageMetadata('/icons')
 export default function Icons() {
   return (
-    <Suspense fallback={<Loading />}>
+    <Suspense fallback={<IconGrid category="" />}>
       <Browser />
     </Suspense>
   )
