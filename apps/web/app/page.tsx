@@ -1,1 +1,77 @@
-export {default} from './Gallery'
+import Link from './SiteLink'
+import {
+  ArrowRightIcon,
+  ArrowDownIcon,
+  StarIcon,
+  HeartIcon,
+  SendIcon,
+  CameraIcon,
+  BellIcon,
+  BookmarkIcon,
+} from '@heyicons/react'
+import { Install, Snippet } from './Copy'
+import Examples from './Examples'
+import { Explore, Questions } from './Explore'
+import Showcase from './Showcase'
+export default function Home() {
+  return (
+    <main>
+      <div className="hero">
+        <div className="frame">
+          <div aria-hidden="true" className="floaters">
+            {[StarIcon, CameraIcon, HeartIcon, SendIcon, BellIcon, BookmarkIcon].map((Icon, i) => (
+              <div key={i}>
+                <Icon size="51%" strokeWidth={1.65} />
+              </div>
+            ))}
+          </div>
+          <a className="release" href="https://github.com/heyzain/heyicons/releases/tag/v1.0.0">
+            <i />
+            v1.0.0 <span /> MIT licensed <ArrowRightIcon size={14} />
+          </a>
+          <h1>
+            Icons with character<em>.</em>
+          </h1>
+          <p>
+            80 rounded icons in five matching styles.
+            <br />
+            Made for React. Ready to use as SVG.
+          </p>
+          <div className="actions">
+            <Install />
+            <Link className="cta" href="/icons">
+              Browse icons <ArrowRightIcon size={18} />
+            </Link>
+          </div>
+        </div>
+      </div>
+      <Showcase />
+      <Examples />
+      <Explore />
+      <div className="frame example">
+        <div>
+          <h2>From icon to interface.</h2>
+          <p>Import a single component. It inherits your text color and accepts standard SVG props.</p>
+          <Link href="/docs">
+            Read the docs <ArrowRightIcon size={17} />
+          </Link>
+        </div>
+        <div className="sample">
+          <div>
+            <span>
+              <ArrowDownIcon size={19} /> Download
+            </span>
+          </div>
+          <Snippet
+            text={`import { ArrowDownIcon } from '@heyicons/react'
+
+<button>
+  <ArrowDownIcon size={19} /> Download
+</button>`}
+          />
+        </div>
+      </div>
+      <Questions />
+    </main>
+  )
+}
