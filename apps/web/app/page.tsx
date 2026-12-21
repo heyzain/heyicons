@@ -14,7 +14,10 @@ import Examples from './Examples'
 import { Explore, Questions } from './Explore'
 import Showcase from './Showcase'
 import { pageMetadata, site } from './seo'
-export const metadata = pageMetadata('/')
+export const metadata = {
+  ...pageMetadata('/'),
+  verification: { google: 'PGAK_ncQ7EvPBszqYD5YNNVVLRr4uRnqMaJ30gUU0gc' },
+}
 export default function Home() {
   return (
     <main>
