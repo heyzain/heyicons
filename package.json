@@ -13,7 +13,8 @@
     "build": "npm run build:icons && node scripts/preview.mjs && npm run build -w @heyicons/web",
     "dev": "npm run build:icons && npm run dev -w @heyicons/web",
     "changeset": "changeset",
-    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts"
+    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts",
+    "check:package": "node scripts/check-package.mjs"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",

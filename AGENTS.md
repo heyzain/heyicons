@@ -2,6 +2,10 @@
 
 Follow this blueprint across the monorepo. Heyicons is a free, open-source React + TypeScript icon library inspired by Hugeicons. Create original artwork and use automated SVG-to-component generation. Focus on line icons first.
 
+## Before editing
+
+Read the [maintenance guide](CONTRIBUTING.md) and check the [roadmap](specs/roadmap.md) for scope. Follow the [release checklist](specs/release-process.md) for package releases. Report checks run, skipped checks and outstanding approvals. Keep changes local until authorized to push or publish.
+
 ## 1. Golden Set and pipeline
 
 1. Preserve the visual language of the ten Golden Set icons — `home`, `search`, `user`, `settings`, `folder`, `bell`, `plus`, `arrow-right`, `edit`, `clock`. Use them to check straight lines, curves, diagonals and organic forms.
@@ -18,7 +22,7 @@ Follow this blueprint across the monorepo. Heyicons is a free, open-source React
 
 ## 2. Package and imports
 
-Use one tree-shakable install, `@heyicons/react`. The unscoped fallback is `heyicons-react`. Keep line as the default. Use separate subpath exports so consumers can avoid unused styles. Keep component names identical across variants. Switching styles should require changing only the import path.
+Use one tree-shakable install, `@heyicons/react`. Keep line as the default. Use separate subpath exports so consumers can avoid unused styles. Keep component names identical across variants. Switching styles should require changing only the import path.
 
 Each line below is an independent usage example.
 
@@ -46,7 +50,7 @@ import { HomeIcon } from '@heyicons/react/solid'
 
 ## 5. Versioning and maintenance
 
-- `0.1.0` is for internal seed testing. Target `1.0.0` for the first public release once 80–120 core UI icons are complete.
+- React 1.0.0 shipped with 80 families and 400 variants. Preserve public imports and document migrations.
 - Patch (`1.0.x`) for visual refinements, stroke corrections and bug fixes.
 - Minor (`1.x.0`) for new icons and other backward-compatible additions.
 - Major (`x.0.0`) for icon renames, removals and breaking prop changes.
@@ -58,7 +62,7 @@ Target a public GitHub repository and the MIT License for free personal and comm
 ## 7. Git commit rules
 
 - Use Conventional Commits in English. Keep the imperative subject within 72 characters. Use feat(icons) for new families or styles, fix(icons) for refinements, docs for guidelines and chore for maintenance. Flag breaking changes with ! and explain migration in the body.
-- For icon batches, include counts in the subject, e.g. `feat(icons): add 6 icons and 62 variants across 5 styles`. For fixes, use the count of affected variants, e.g. `fix(icons): refine 5 duotone variants`. Omit icon counts for unrelated work.
+- For icon batches, include counts in the subject, e.g. `feat(icons): add 6 icons and 30 variants across 5 styles`. For fixes, use the count of affected variants, e.g. `fix(icons): refine 5 duotone variants`. Omit icon counts for unrelated work.
 - Compare HEAD with the staged catalog using `git show HEAD:packages/core/catalog.json` and `git show :packages/core/catalog.json`. Count distinct slugs as icons and distinct (slug, style) pairs as variants, including line. Count new pairs once, even if refined during the batch. Report modified existing pairs, removals and renames separately. Exclude generated component counts and import aliases.
 - In the body list new slugs, the variant breakdown, before/after totals, relevant fixes and tests actually run. For large batches group names by category.
 - Run `npm run check:families`, review the staged diff and run `git diff --cached --check`. Stage SVG masters, matching generated sources, catalog and relevant scripts/docs together. Keep previews, QA reports, temporary backups and build artifacts local. Push only after review and approval.

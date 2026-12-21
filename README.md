@@ -46,6 +46,10 @@ export function Toolbar({ active }: { active: boolean }) {
 - Pass SVG props such as `className`, `style` and a forwarded `ref` to the SVG element. Import `IconProps` as a type from `@heyicons/react`.
 - Decorative icons are hidden from screen readers by default. Label the button when using an icon as its only content. For a standalone image, use `<HomeIcon aria-label="Home" />`.
 
+## Project guides
+
+[Roadmap](specs/roadmap.md) | [Contributing](CONTRIBUTING.md) | [Release checklist](specs/release-process.md)
+
 ## Develop locally
 
 Use Node.js 24 and npm from the repository root.
@@ -68,9 +72,7 @@ See the [generator](scripts/build-icons.mjs) and [shared SVG wrapper](packages/r
 
 ## Releases
 
-Only `@heyicons/react` is distributed. Run `npm run changeset` for each user-facing change. Choose patch for visual fixes, minor for new icons and major for breaking changes. Commit the generated changeset with the change.
-
-When preparing a release, run `npm run version-packages` once to consume pending changesets. Review the [changelog](packages/react/CHANGELOG.md), manifest and lockfile. Run `npm run build`, then `npm pack -w @heyicons/react`. Install the resulting tarball in a clean React app and verify imports. Check `npm publish -w @heyicons/react --dry-run --access public` before requesting owner approval for publication.
+See the [release checklist](specs/release-process.md) and [React changelog](packages/react/CHANGELOG.md).
 
 ## License
 
