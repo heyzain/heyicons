@@ -29,7 +29,7 @@ jobs:
       - run: npm run check:families
       - name: Check generated sources
         run: |
-          git diff --exit-code -- packages/react/src packages/core/catalog.json
-          test -z "$(git ls-files --others --exclude-standard -- packages/react/src packages/core/catalog.json)"
+          git diff --exit-code -- packages/react/src packages/core/catalog.json apps/web/public
+          test -z "$(git ls-files --others --exclude-standard -- packages/react/src packages/core/catalog.json apps/web/public)"
       - run: npm run build
       - run: npm run check:package
