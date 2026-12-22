@@ -1,0 +1,857 @@
+{
+  "package": "@heyicons/react",
+  "version": "1.0.0",
+  "imports": {
+    "line": "@heyicons/react/line",
+    "two-tone": "@heyicons/react/two-tone",
+    "duotone-line": "@heyicons/react/duotone-line",
+    "solid": "@heyicons/react/solid",
+    "duotone-solid": "@heyicons/react/duotone-solid"
+  },
+  "icons": [
+    {
+      "slug": "arrow-down",
+      "name": "ArrowDownIcon",
+      "category": "arrows",
+      "keywords": [
+        "bottom",
+        "descending"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "arrow-left",
+      "name": "ArrowLeftIcon",
+      "category": "arrows",
+      "keywords": [
+        "back",
+        "previous"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "arrow-right",
+      "name": "ArrowRightIcon",
+      "category": "arrows",
+      "keywords": [
+        "next",
+        "forward"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "arrow-up",
+      "name": "ArrowUpIcon",
+      "category": "arrows",
+      "keywords": [
+        "top",
+        "ascending"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "attachment",
+      "name": "AttachmentIcon",
+      "category": "files",
+      "keywords": [
+        "paperclip",
+        "attach",
+        "file"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "bag",
+      "name": "BagIcon",
+      "category": "commerce",
+      "keywords": [
+        "shopping",
+        "checkout"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "bell-off",
+      "name": "BellOffIcon",
+      "category": "communication",
+      "keywords": [
+        "mute",
+        "silent",
+        "notifications",
+        "disabled"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "bell",
+      "name": "BellIcon",
+      "category": "communication",
+      "keywords": [
+        "notification",
+        "alert"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "bookmark",
+      "name": "BookmarkIcon",
+      "category": "favorites",
+      "keywords": [
+        "save",
+        "favorite"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "calendar-plus",
+      "name": "CalendarPlusIcon",
+      "category": "time",
+      "keywords": [
+        "add",
+        "event",
+        "schedule"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "calendar",
+      "name": "CalendarIcon",
+      "category": "time",
+      "keywords": [
+        "date",
+        "schedule"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "camera",
+      "name": "CameraIcon",
+      "category": "media",
+      "keywords": [
+        "photo",
+        "capture"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "check",
+      "name": "CheckIcon",
+      "category": "actions",
+      "keywords": [
+        "confirm",
+        "done"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "chevron-down",
+      "name": "ChevronDownIcon",
+      "category": "arrows",
+      "keywords": [
+        "dropdown",
+        "expand"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "chevron-left",
+      "name": "ChevronLeftIcon",
+      "category": "arrows",
+      "keywords": [
+        "back",
+        "previous"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "chevron-right",
+      "name": "ChevronRightIcon",
+      "category": "arrows",
+      "keywords": [
+        "next",
+        "forward"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "chevron-up",
+      "name": "ChevronUpIcon",
+      "category": "arrows",
+      "keywords": [
+        "collapse",
+        "less"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "clock",
+      "name": "ClockIcon",
+      "category": "time",
+      "keywords": [
+        "time",
+        "history"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "close",
+      "name": "CloseIcon",
+      "category": "actions",
+      "keywords": [
+        "cancel",
+        "dismiss"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "copy",
+      "name": "CopyIcon",
+      "category": "actions",
+      "keywords": [
+        "duplicate",
+        "clipboard"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "credit-card",
+      "name": "CreditCardIcon",
+      "category": "commerce",
+      "keywords": [
+        "debit",
+        "payment",
+        "bank"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "download",
+      "name": "DownloadIcon",
+      "category": "files",
+      "keywords": [
+        "save",
+        "export"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "edit",
+      "name": "EditIcon",
+      "category": "actions",
+      "keywords": [
+        "pencil",
+        "write"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "external-link",
+      "name": "ExternalLinkIcon",
+      "category": "interface",
+      "keywords": [
+        "open",
+        "new",
+        "tab",
+        "launch"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "eye-off",
+      "name": "EyeOffIcon",
+      "category": "security",
+      "keywords": [
+        "hide",
+        "hidden",
+        "password"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "eye",
+      "name": "EyeIcon",
+      "category": "security",
+      "keywords": [
+        "show",
+        "visible"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "file-text",
+      "name": "FileTextIcon",
+      "category": "files",
+      "keywords": [
+        "text",
+        "document",
+        "notes"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "file",
+      "name": "FileIcon",
+      "category": "files",
+      "keywords": [
+        "document",
+        "page"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "filter",
+      "name": "FilterIcon",
+      "category": "interface",
+      "keywords": [
+        "refine",
+        "funnel"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "folder-plus",
+      "name": "FolderPlusIcon",
+      "category": "files",
+      "keywords": [
+        "new",
+        "folder",
+        "create",
+        "directory"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "folder",
+      "name": "FolderIcon",
+      "category": "files",
+      "keywords": [
+        "files",
+        "directory"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "grid",
+      "name": "GridIcon",
+      "category": "interface",
+      "keywords": [
+        "tiles",
+        "layout",
+        "gallery"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "heart",
+      "name": "HeartIcon",
+      "category": "favorites",
+      "keywords": [
+        "love",
+        "like"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "home",
+      "name": "HomeIcon",
+      "category": "interface",
+      "keywords": [
+        "house",
+        "dashboard"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "image",
+      "name": "ImageIcon",
+      "category": "media",
+      "keywords": [
+        "photo",
+        "picture",
+        "landscape"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "info",
+      "name": "InfoIcon",
+      "category": "interface",
+      "keywords": [
+        "information",
+        "details"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "link",
+      "name": "LinkIcon",
+      "category": "actions",
+      "keywords": [
+        "chain",
+        "url",
+        "hyperlink"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "list",
+      "name": "ListIcon",
+      "category": "interface",
+      "keywords": [
+        "rows",
+        "bullets"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "location",
+      "name": "LocationIcon",
+      "category": "maps",
+      "keywords": [
+        "gps",
+        "current",
+        "position",
+        "target"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "lock",
+      "name": "LockIcon",
+      "category": "security",
+      "keywords": [
+        "secure",
+        "private",
+        "password"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "log-in",
+      "name": "LogInIcon",
+      "category": "security",
+      "keywords": [
+        "login",
+        "sign",
+        "in",
+        "enter"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "log-out",
+      "name": "LogOutIcon",
+      "category": "security",
+      "keywords": [
+        "logout",
+        "sign",
+        "out",
+        "exit"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "mail",
+      "name": "MailIcon",
+      "category": "communication",
+      "keywords": [
+        "email",
+        "envelope",
+        "inbox"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "map-pin",
+      "name": "MapPinIcon",
+      "category": "maps",
+      "keywords": [
+        "marker",
+        "address",
+        "place"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "maximize",
+      "name": "MaximizeIcon",
+      "category": "interface",
+      "keywords": [
+        "expand",
+        "fullscreen",
+        "full",
+        "screen"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "menu",
+      "name": "MenuIcon",
+      "category": "interface",
+      "keywords": [
+        "hamburger",
+        "navigation"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "message",
+      "name": "MessageIcon",
+      "category": "communication",
+      "keywords": [
+        "chat",
+        "bubble",
+        "conversation"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "microphone",
+      "name": "MicrophoneIcon",
+      "category": "media",
+      "keywords": [
+        "mic",
+        "audio",
+        "voice",
+        "record"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "minus",
+      "name": "MinusIcon",
+      "category": "actions",
+      "keywords": [
+        "subtract",
+        "remove"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "moon",
+      "name": "MoonIcon",
+      "category": "interface",
+      "keywords": [
+        "dark",
+        "mode",
+        "night"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "more-horizontal",
+      "name": "MoreHorizontalIcon",
+      "category": "interface",
+      "keywords": [
+        "ellipsis",
+        "options"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "more-vertical",
+      "name": "MoreVerticalIcon",
+      "category": "interface",
+      "keywords": [
+        "kebab",
+        "options"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "paste",
+      "name": "PasteIcon",
+      "category": "actions",
+      "keywords": [
+        "clipboard",
+        "insert"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "pause",
+      "name": "PauseIcon",
+      "category": "media",
+      "keywords": [
+        "stop",
+        "playback"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "phone",
+      "name": "PhoneIcon",
+      "category": "communication",
+      "keywords": [
+        "call",
+        "dial",
+        "telephone"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "play",
+      "name": "PlayIcon",
+      "category": "media",
+      "keywords": [
+        "start",
+        "resume"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "plus",
+      "name": "PlusIcon",
+      "category": "actions",
+      "keywords": [
+        "add",
+        "new"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "receipt",
+      "name": "ReceiptIcon",
+      "category": "commerce",
+      "keywords": [
+        "invoice",
+        "bill",
+        "order"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "redo",
+      "name": "RedoIcon",
+      "category": "actions",
+      "keywords": [
+        "repeat",
+        "forward"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "refresh",
+      "name": "RefreshIcon",
+      "category": "actions",
+      "keywords": [
+        "reload",
+        "sync",
+        "retry"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "save",
+      "name": "SaveIcon",
+      "category": "actions",
+      "keywords": [
+        "disk",
+        "store",
+        "floppy"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "search",
+      "name": "SearchIcon",
+      "category": "interface",
+      "keywords": [
+        "find",
+        "zoom"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "send",
+      "name": "SendIcon",
+      "category": "communication",
+      "keywords": [
+        "submit",
+        "paper",
+        "plane"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "settings",
+      "name": "SettingsIcon",
+      "category": "interface",
+      "keywords": [
+        "gear",
+        "preferences"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "share",
+      "name": "ShareIcon",
+      "category": "actions",
+      "keywords": [
+        "send",
+        "distribute"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "shopping-cart",
+      "name": "ShoppingCartIcon",
+      "category": "commerce",
+      "keywords": [
+        "basket",
+        "checkout"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "star",
+      "name": "StarIcon",
+      "category": "favorites",
+      "keywords": [
+        "rating",
+        "favorite"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "sun",
+      "name": "SunIcon",
+      "category": "interface",
+      "keywords": [
+        "light",
+        "mode",
+        "brightness"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "tag",
+      "name": "TagIcon",
+      "category": "commerce",
+      "keywords": [
+        "label",
+        "price",
+        "discount"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "trash",
+      "name": "TrashIcon",
+      "category": "actions",
+      "keywords": [
+        "delete",
+        "remove",
+        "bin",
+        "discard"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "undo",
+      "name": "UndoIcon",
+      "category": "actions",
+      "keywords": [
+        "revert",
+        "back"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "unlock",
+      "name": "UnlockIcon",
+      "category": "security",
+      "keywords": [
+        "open",
+        "access"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "upload",
+      "name": "UploadIcon",
+      "category": "files",
+      "keywords": [
+        "send",
+        "import"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "user-plus",
+      "name": "UserPlusIcon",
+      "category": "users",
+      "keywords": [
+        "invite",
+        "add",
+        "member"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "user",
+      "name": "UserIcon",
+      "category": "users",
+      "keywords": [
+        "profile",
+        "account"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "users",
+      "name": "UsersIcon",
+      "category": "users",
+      "keywords": [
+        "team",
+        "people",
+        "group"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "video",
+      "name": "VideoIcon",
+      "category": "media",
+      "keywords": [
+        "camera",
+        "recording",
+        "meeting"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "volume-off",
+      "name": "VolumeOffIcon",
+      "category": "media",
+      "keywords": [
+        "mute",
+        "silent",
+        "speaker"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "volume",
+      "name": "VolumeIcon",
+      "category": "media",
+      "keywords": [
+        "audio",
+        "speaker",
+        "sound"
+      ],
+      "since": "1.0.0"
+    },
+    {
+      "slug": "warning",
+      "name": "WarningIcon",
+      "category": "interface",
+      "keywords": [
+        "alert",
+        "caution",
+        "error"
+      ],
+      "since": "1.0.0"
+    }
+  ]
+}

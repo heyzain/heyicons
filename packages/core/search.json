@@ -1,0 +1,322 @@
+{
+  "home": {
+    "keywords": "house dashboard",
+    "since": "1.0.0"
+  },
+  "user": {
+    "keywords": "profile account",
+    "since": "1.0.0"
+  },
+  "bell": {
+    "keywords": "notification alert",
+    "since": "1.0.0"
+  },
+  "clock": {
+    "keywords": "time history",
+    "since": "1.0.0"
+  },
+  "plus": {
+    "keywords": "add new",
+    "since": "1.0.0"
+  },
+  "settings": {
+    "keywords": "gear preferences",
+    "since": "1.0.0"
+  },
+  "edit": {
+    "keywords": "pencil write",
+    "since": "1.0.0"
+  },
+  "search": {
+    "keywords": "find zoom",
+    "since": "1.0.0"
+  },
+  "folder": {
+    "keywords": "files directory",
+    "since": "1.0.0"
+  },
+  "arrow-right": {
+    "keywords": "next forward",
+    "since": "1.0.0"
+  },
+  "log-in": {
+    "keywords": "login sign in enter",
+    "since": "1.0.0"
+  },
+  "log-out": {
+    "keywords": "logout sign out exit",
+    "since": "1.0.0"
+  },
+  "users": {
+    "keywords": "team people group",
+    "since": "1.0.0"
+  },
+  "user-plus": {
+    "keywords": "invite add member",
+    "since": "1.0.0"
+  },
+  "lock": {
+    "keywords": "secure private password",
+    "since": "1.0.0"
+  },
+  "unlock": {
+    "keywords": "open access",
+    "since": "1.0.0"
+  },
+  "play": {
+    "keywords": "start resume",
+    "since": "1.0.0"
+  },
+  "pause": {
+    "keywords": "stop playback",
+    "since": "1.0.0"
+  },
+  "volume": {
+    "keywords": "audio speaker sound",
+    "since": "1.0.0"
+  },
+  "volume-off": {
+    "keywords": "mute silent speaker",
+    "since": "1.0.0"
+  },
+  "sun": {
+    "keywords": "light mode brightness",
+    "since": "1.0.0"
+  },
+  "moon": {
+    "keywords": "dark mode night",
+    "since": "1.0.0"
+  },
+  "calendar": {
+    "keywords": "date schedule",
+    "since": "1.0.0"
+  },
+  "calendar-plus": {
+    "keywords": "add event schedule",
+    "since": "1.0.0"
+  },
+  "map-pin": {
+    "keywords": "marker address place",
+    "since": "1.0.0"
+  },
+  "location": {
+    "keywords": "gps current position target",
+    "since": "1.0.0"
+  },
+  "shopping-cart": {
+    "keywords": "basket checkout",
+    "since": "1.0.0"
+  },
+  "credit-card": {
+    "keywords": "debit payment bank",
+    "since": "1.0.0"
+  },
+  "receipt": {
+    "keywords": "invoice bill order",
+    "since": "1.0.0"
+  },
+  "tag": {
+    "keywords": "label price discount",
+    "since": "1.0.0"
+  },
+  "image": {
+    "keywords": "photo picture landscape",
+    "since": "1.0.0"
+  },
+  "attachment": {
+    "keywords": "paperclip attach file",
+    "since": "1.0.0"
+  },
+  "folder-plus": {
+    "keywords": "new folder create directory",
+    "since": "1.0.0"
+  },
+  "list": {
+    "keywords": "rows bullets",
+    "since": "1.0.0"
+  },
+  "grid": {
+    "keywords": "tiles layout gallery",
+    "since": "1.0.0"
+  },
+  "mail": {
+    "keywords": "email envelope inbox",
+    "since": "1.0.0"
+  },
+  "message": {
+    "keywords": "chat bubble conversation",
+    "since": "1.0.0"
+  },
+  "send": {
+    "keywords": "submit paper plane",
+    "since": "1.0.0"
+  },
+  "phone": {
+    "keywords": "call dial telephone",
+    "since": "1.0.0"
+  },
+  "video": {
+    "keywords": "camera recording meeting",
+    "since": "1.0.0"
+  },
+  "microphone": {
+    "keywords": "mic audio voice record",
+    "since": "1.0.0"
+  },
+  "bell-off": {
+    "keywords": "mute silent notifications disabled",
+    "since": "1.0.0"
+  },
+  "external-link": {
+    "keywords": "open new tab launch",
+    "since": "1.0.0"
+  },
+  "maximize": {
+    "keywords": "expand fullscreen full screen",
+    "since": "1.0.0"
+  },
+  "save": {
+    "keywords": "disk store floppy",
+    "since": "1.0.0"
+  },
+  "share": {
+    "keywords": "send distribute",
+    "since": "1.0.0"
+  },
+  "link": {
+    "keywords": "chain url hyperlink",
+    "since": "1.0.0"
+  },
+  "paste": {
+    "keywords": "clipboard insert",
+    "since": "1.0.0"
+  },
+  "undo": {
+    "keywords": "revert back",
+    "since": "1.0.0"
+  },
+  "redo": {
+    "keywords": "repeat forward",
+    "since": "1.0.0"
+  },
+  "info": {
+    "keywords": "information details",
+    "since": "1.0.0"
+  },
+  "warning": {
+    "keywords": "alert caution error",
+    "since": "1.0.0"
+  },
+  "file": {
+    "keywords": "document page",
+    "since": "1.0.0"
+  },
+  "file-text": {
+    "keywords": "text document notes",
+    "since": "1.0.0"
+  },
+  "arrow-up": {
+    "keywords": "top ascending",
+    "since": "1.0.0"
+  },
+  "arrow-down": {
+    "keywords": "bottom descending",
+    "since": "1.0.0"
+  },
+  "refresh": {
+    "keywords": "reload sync retry",
+    "since": "1.0.0"
+  },
+  "chevron-left": {
+    "keywords": "back previous",
+    "since": "1.0.0"
+  },
+  "chevron-right": {
+    "keywords": "next forward",
+    "since": "1.0.0"
+  },
+  "chevron-up": {
+    "keywords": "collapse less",
+    "since": "1.0.0"
+  },
+  "arrow-left": {
+    "keywords": "back previous",
+    "since": "1.0.0"
+  },
+  "chevron-down": {
+    "keywords": "dropdown expand",
+    "since": "1.0.0"
+  },
+  "menu": {
+    "keywords": "hamburger navigation",
+    "since": "1.0.0"
+  },
+  "more-horizontal": {
+    "keywords": "ellipsis options",
+    "since": "1.0.0"
+  },
+  "more-vertical": {
+    "keywords": "kebab options",
+    "since": "1.0.0"
+  },
+  "filter": {
+    "keywords": "refine funnel",
+    "since": "1.0.0"
+  },
+  "minus": {
+    "keywords": "subtract remove",
+    "since": "1.0.0"
+  },
+  "check": {
+    "keywords": "confirm done",
+    "since": "1.0.0"
+  },
+  "close": {
+    "keywords": "cancel dismiss",
+    "since": "1.0.0"
+  },
+  "copy": {
+    "keywords": "duplicate clipboard",
+    "since": "1.0.0"
+  },
+  "trash": {
+    "keywords": "delete remove bin discard",
+    "since": "1.0.0"
+  },
+  "upload": {
+    "keywords": "send import",
+    "since": "1.0.0"
+  },
+  "download": {
+    "keywords": "save export",
+    "since": "1.0.0"
+  },
+  "camera": {
+    "keywords": "photo capture",
+    "since": "1.0.0"
+  },
+  "eye": {
+    "keywords": "show visible",
+    "since": "1.0.0"
+  },
+  "eye-off": {
+    "keywords": "hide hidden password",
+    "since": "1.0.0"
+  },
+  "heart": {
+    "keywords": "love like",
+    "since": "1.0.0"
+  },
+  "star": {
+    "keywords": "rating favorite",
+    "since": "1.0.0"
+  },
+  "bookmark": {
+    "keywords": "save favorite",
+    "since": "1.0.0"
+  },
+  "bag": {
+    "keywords": "shopping checkout",
+    "since": "1.0.0"
+  }
+}

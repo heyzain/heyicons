@@ -1,0 +1,4 @@
+interface:
+  display_name: "Heyicons"
+  short_description: "Find and verify Heyicons React imports"
+  default_prompt: "Use $heyicons to find an icon and verify its React import."

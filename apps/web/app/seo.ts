@@ -23,6 +23,10 @@ export const pages = {
     'Icon Props and Accessibility | Heyicons',
     'Set icon size, stroke width and color with React props. Learn when to label a standalone SVG or an icon button for screen readers.',
   ],
+  '/docs/agents': [
+    'Use Heyicons with Codex and Claude Code | Heyicons',
+    'Download agent instructions, find React icons by keyword and verify component names against the installed Heyicons package.',
+  ],
   '/docs/svg': [
     'Download SVG and PNG Icons | Heyicons',
     'Use Heyicons without React. Copy inline SVGs, export PNG files, download multiple icons as a ZIP and review the MIT license terms.',

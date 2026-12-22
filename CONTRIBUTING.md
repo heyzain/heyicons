@@ -4,9 +4,9 @@ Start with the [roadmap](specs/roadmap.md). Record the user task, affected packa
 
 ## Icon work
 
-1. Search the catalog for existing names and synonyms. Choose one functional category using [the category rules](AGENTS.md). For a search-only gap, add a synonym in `apps/web/app/Gallery.tsx`.
+1. Search the catalog for existing names and synonyms. Choose one functional category using [the category rules](AGENTS.md). For a search-only gap, add a synonym in `packages/core/search.json`.
 2. Draw original Line masters under `packages/icons/raw/line/<category>/` using the [style guide](specs/style-guide.md). Get visual approval before drawing the remaining styles. Keep incomplete families in draft.
-3. Mirror the slug and category across all five styles. Run `npm run check:families`. Commit masters, generated React sources and catalog together. Keep previews and temporary QA files local.
+3. Mirror the slug and category across all five styles. Run `npm run check:families`. Commit masters, generated React sources and catalog together. Include generated agent files as described in [the agent workflow](AGENTS.md#consumer-agent-support). Keep previews and temporary QA files local.
 4. Compare the changed rows in `preview/families.html` at 16, 24 and 32 px on light and dark backgrounds. Check silhouette, optical weight, gaps and alignment when switching styles. Record reviewer feedback and approval.
 5. Report distinct slugs and distinct slug/style pairs before and after. Separate additions, edits, renames and removals. For example, 10 complete new families take 80/400 to 90/450.
 

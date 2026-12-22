@@ -31,6 +31,14 @@ export function Toolbar({ active }: { active: boolean }) {
 }
 ```
 
+## Codex and Claude Code
+
+Run this optional command in your app to install the [Heyicons skill](https://heyicons.vercel.app/docs/agents) for both assistants. It helps them find [icon names](https://heyicons.vercel.app/icons.json) and verify imports against your installed package.
+
+```sh
+npx --yes skills@1.12.2 add heyzain/heyicons --skill heyicons -a codex claude-code --copy -y
+```
+
 ## Styles
 
 | Style | Import path |
@@ -66,7 +74,7 @@ Open the local URL printed by Next.js, usually http://localhost:3000. The React 
 ## Add an icon
 
 1. Read the [contributor rules](AGENTS.md) and [style guide](specs/style-guide.md). Start with a unique kebab-case SVG in `packages/icons/raw/line/<category>/`.
-2. After line approval, add the same filename and category to the other four styles. Add search synonyms in `apps/web/app/Gallery.tsx`.
+2. After line approval, add the same filename and category to the other four styles. Add search synonyms in `packages/core/search.json`.
 3. Run `npm run check:families` to generate the catalog, components and declarations, check matching exports and render the families. Review `preview/families.html` at small and large sizes in both themes.
 4. Commit masters, generated sources and catalog together. Keep generated previews and tarballs local.
 

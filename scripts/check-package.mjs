@@ -1,9 +1,17 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, writeFileSync, rmSync } from 'node:fs'
+import { readFileSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import catalog from '../packages/core/catalog.json' with { type: 'json' }
+
+const skill = readFileSync('skills/heyicons/SKILL.md', 'utf8').replaceAll('\r\n', '\n')
+const example = skill.split('```tsx\n')[1]?.split('```')[0]
+assert(example?.includes('HomeIcon'))
+const agentCatalog = JSON.parse(readFileSync('apps/web/public/icons.json', 'utf8'))
+assert.equal(agentCatalog.icons.find(icon => icon.slug === 'home')?.name, 'HomeIcon')
+
+assert(agentCatalog.icons.some(icon => icon.name === 'HomeIcon' && icon.keywords.includes('house')))
 
 const temp = mkdtempSync(join(tmpdir(), 'heyicons-pack-'))
 const npm = (cwd, ...args) => execFileSync(process.execPath, [process.env.npm_execpath, ...args], {
@@ -14,6 +22,7 @@ try {
   const [pack] = JSON.parse(npm(process.cwd(), 'pack', '-w', '@heyicons/react',
     '--pack-destination', temp, '--ignore-scripts', '--json'))
   assert.equal(pack.name, '@heyicons/react')
+  assert.equal(pack.version, agentCatalog.version)
   for (const { path } of pack.files) {
     assert.match(path, /^(?:dist\/.+\.(?:js|d\.ts)|package\.json|LICENSE|README\.md)$/)
   }
@@ -43,6 +52,7 @@ try {
         (await import('@heyicons/react/duotone-line')).HomeIcon)
     `)
     execFileSync(process.execPath, ['test.mjs'], { cwd: dir, stdio: 'inherit' })
+    writeFileSync(join(dir, 'agent.tsx'), example + '\n// @ts-expect-error Home is not a public export\nimport { Home } from "@heyicons/react"\n')
     writeFileSync(join(dir, 'types.tsx'), `
       import { createRef } from 'react'
       import { HomeIcon, type IconProps } from '@heyicons/react'
@@ -52,7 +62,7 @@ try {
     `)
     execFileSync(process.execPath, [resolve('node_modules/typescript/bin/tsc'), '--strict',
       '--noEmit', '--module', 'NodeNext', '--target', 'ES2022', '--jsx', 'react-jsx',
-      'types.tsx'], { cwd: dir, stdio: 'inherit' })
+      'types.tsx', 'agent.tsx'], { cwd: dir, stdio: 'inherit' })
     console.log('React', major, 'verified', names.length * 5, 'packed icons and TypeScript imports')
   }
 } finally {
