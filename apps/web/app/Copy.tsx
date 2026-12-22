@@ -46,6 +46,26 @@ export function Install({ compact = false }: { compact?: boolean }) {
     </div>
   )
 }
+export const skillCommand =
+  'npx --yes skills@1.12.2 add heyzain/heyicons --skill heyicons -a codex claude-code --copy -y'
+
+export function SkillInstall() {
+  const { left, copy } = useCopy(skillCommand, 3)
+  return (
+    <div className="skill-terminal">
+      <div>
+        <span>Install skill</span>
+        <button onClick={copy} aria-live="polite">
+          {left ? <CheckIcon size={16} /> : <CopyIcon size={16} />}
+          {left ? 'Copied!' : 'Copy command'}
+        </button>
+      </div>
+      <code>{skillCommand}</code>
+      <small>Run in your project root. Install @heyicons/react separately.</small>
+    </div>
+  )
+}
+
 export function Snippet({ text }: { text: string }) {
   const { left, copy } = useCopy(text, 2)
   return (

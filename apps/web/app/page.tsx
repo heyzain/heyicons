@@ -9,7 +9,7 @@ import {
   BellIcon,
   BookmarkIcon,
 } from '@heyicons/react'
-import { Install, Snippet } from './Copy'
+import { Install, SkillInstall, Snippet } from './Copy'
 import Examples from './Examples'
 import { Explore, Questions } from './Explore'
 import Showcase from './Showcase'
@@ -61,9 +61,29 @@ export default function Home() {
               Browse icons <ArrowRightIcon size={18} />
             </Link>
           </div>
+          <a className="skill-jump" href="#agent-skill">
+            New skill for Codex and Claude Code <ArrowDownIcon size={15} />
+          </a>
         </div>
       </div>
       <Showcase />
+      <section id="agent-skill" className="frame agent-panel" aria-labelledby="agent-title">
+        <div>
+          <h2 id="agent-title">
+            Heyicons for Codex
+            <br />
+            and Claude Code<em>.</em>
+          </h2>
+          <p>
+            Give your agent the Heyicons skill to find icons by name, switch styles and check imports
+            against your installed version.
+          </p>
+          <Link href="/docs/agents">
+            Read the setup guide <ArrowRightIcon size={16} />
+          </Link>
+        </div>
+        <SkillInstall />
+      </section>
       <Examples />
       <Explore />
       <div className="frame example">

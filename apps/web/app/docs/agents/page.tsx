@@ -1,4 +1,4 @@
-import { Snippet } from '../../Copy'
+import { SkillInstall, Snippet } from '../../Copy'
 import { pageMetadata } from '../../seo'
 
 export const metadata = pageMetadata('/docs/agents')
@@ -13,10 +13,9 @@ export default function Agents() {
       </p>
       <h2>Install the skill</h2>
       <p>
-        Run this once in the root of your React project to set up Codex and Claude Code. The skill is
-        optional. Install <code>@heyicons/react</code> separately to render icons.
+        One command sets up both Codex and Claude Code for this project.
       </p>
-      <Snippet text="npx --yes skills@1.12.2 add heyzain/heyicons --skill heyicons -a codex claude-code --copy -y" />
+      <SkillInstall />
       <p>
         This copies the skill into both project folders and writes <code>skills-lock.json</code>. Review
         any local edits before running the command again to update. Start a new session after
