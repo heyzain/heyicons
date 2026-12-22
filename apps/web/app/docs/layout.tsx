@@ -22,6 +22,9 @@ export default function Docs({ children }: { children: React.ReactNode }) {
         <Link aria-current={path === '/docs/svg' ? 'page' : undefined} href="/docs/svg">
           SVG & downloads
         </Link>
+        <Link aria-current={path === '/docs/agents' ? 'page' : undefined} href="/docs/agents">
+          AI agents
+        </Link>
       </nav>
       <article>{children}</article>
     </main>

@@ -18,7 +18,7 @@ Read the [maintenance guide](CONTRIBUTING.md) and check the [roadmap](specs/road
 - Use `interface` for UI controls, `actions` for commands, `arrows` for directions, `files` for storage and transfers, `communication` for alerts and messages, `users` for accounts, `media` for imagery, `security` for privacy and visibility, `favorites` for saved items and ratings, `time` for dates and clocks, `maps` for places and positioning and `commerce` for shopping.
 - Add a new lowercase kebab-case category with its first icon only when a distinct reusable group is needed. Document its scope here. Avoid catch-all folders such as core or misc and avoid nested categories.
 - Start with `packages/icons/raw/line/<category>/<slug>.svg`. Mirror that category and slug across all approved styles. Move all styles together on reclassification. Preserve names, imports and geometry.
-- Add search synonyms once per slug in `apps/web/app/Gallery.tsx`. Use tags for secondary meanings instead of duplicating files. Regenerate the catalog, check the gallery filter and run `npm run check:families` before committing.
+- Add search synonyms once per slug in `packages/core/search.json`. Use tags for secondary meanings instead of duplicating files. Regenerate the catalog, check the gallery filter and run `npm run check:families` before committing.
 
 ## 2. Package and imports
 
@@ -59,6 +59,13 @@ import { HomeIcon } from '@heyicons/react/solid'
 ## 6. Repository and licensing
 
 Target a public GitHub repository and the MIT License for free personal and commercial use. Include the MIT copyright and permission notices with distributions. If brand logos are added, include a separate README section explaining that trademarks remain with their respective owners.
+## Consumer agent support
+
+- Keep this file for contributors. Consumer instructions live in `skills/heyicons/SKILL.md`. Keep the first TSX example self-contained so the packed-package check can compile it.
+- Record keywords and the first planned npm version for each slug in `packages/core/search.json`. Confirm the version during release prep.
+- Run `npm run check:families` after completing all styles or changing the skill or package version. Commit regenerated `apps/web/public/icons.json` and `apps/web/public/SKILL.md` with their sources. Keep the docs and llms.txt links current.
+- Keep one install command in sync across both READMEs and the agent docs. Test installer changes in a clean project with the local repository path, then verify the GitHub source after merge. Check both installed copies against the source.
+
 ## 7. Git commit rules
 
 - Use Conventional Commits in English. Keep the imperative subject within 72 characters. Use feat(icons) for new families or styles, fix(icons) for refinements, docs for guidelines and chore for maintenance. Flag breaking changes with ! and explain migration in the body.

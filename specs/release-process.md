@@ -15,7 +15,7 @@ Run `npm run changeset` with each package change and commit its release note. Th
 
 ## Prepare
 
-- [ ] Review pending changesets. Run `npm run version-packages` once for the batch. Inspect the version, changelog, workspace ranges and lockfile.
+- [ ] Review pending changesets. Run `npm run version-packages` once for the batch. Inspect the version, changelog, workspace ranges and lockfile. Confirm the new icons and their first release versions in packages/core/search.json, run `npm run check:families` and include the regenerated public catalog in the release commit.
 - [ ] Run `npm ci`, `npm run check:families` and `npm run build`. Review generated changes and check for missing or renamed exports against the previous release.
 - [ ] Run `npm run check:package` after the build, then `npm pack -w @heyicons/react`. Inspect the file list for compiled files, declarations, package metadata, README and license. Test the tarball in a clean consumer project with React 18 and 19. Check types, rendering, five styles, aliases and single-icon tree-shaking.
 - [ ] Run `npm publish -w @heyicons/react --dry-run --access public`. Review the diff, version, package name, registry and tag. Record the approved release commit and confirm it reached GitHub.

@@ -1,0 +1,13 @@
+# Heyicons
+
+> React and TypeScript icons with named exports. Use HomeIcon for the house symbol. Confirm names in the installed version before writing JSX.
+
+## Integration
+
+- [Agent instructions](https://heyicons.vercel.app/SKILL.md): Lookup, import checks and accessibility.
+- [Icon catalog](https://heyicons.vercel.app/icons.json): Search icons by slug, name, category and keywords. Use imports[style] and compare version and since with the app.
+- [Agent setup](https://heyicons.vercel.app/docs/agents): Codex and Claude Code.
+- [Getting started](https://heyicons.vercel.app/docs): Install @heyicons/react.
+- [Styles](https://heyicons.vercel.app/docs/styles): Keep the component name when switching styles.
+- [Props and accessibility](https://heyicons.vercel.app/docs/customization): Size, color and SVG labels.
+- [SVG downloads](https://heyicons.vercel.app/docs/svg): Use icons outside React.

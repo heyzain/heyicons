@@ -31,6 +31,14 @@ export function Toolbar({ active }: { active: boolean }) {
 }
 ```
 
+## Codex and Claude Code
+
+Run this optional command in your app to install the [Heyicons skill](https://heyicons.vercel.app/docs/agents) for both assistants. It helps them find [icon names](https://heyicons.vercel.app/icons.json) and verify imports against your installed package.
+
+```sh
+npx --yes skills@1.12.2 add heyzain/heyicons --skill heyicons -a codex claude-code --copy -y
+```
+
 ## Styles
 
 | Style | Import path |
