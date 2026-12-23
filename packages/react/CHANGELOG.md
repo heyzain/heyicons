@@ -1,5 +1,11 @@
 # @heyicons/react
 
+## 1.1.0
+
+### Minor Changes
+
+- 8e00f3d: Add 40 icon families across all five styles for forms, navigation, files, security, cloud transfers, messaging, devices, charts and everyday actions. The library now includes 120 icons and 600 variants.
+
 ## 1.0.0
 
 - Introduce 80 icon families across 12 categories, with Line, Two Tone, Duotone Line, Solid and Duotone Solid versions of each icon.

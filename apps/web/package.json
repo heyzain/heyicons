@@ -8,7 +8,7 @@
     "postbuild": "node ../../scripts/normalize-web-export.mjs"
   },
   "dependencies": {
-    "@heyicons/react": "^1.0.0",
+    "@heyicons/react": "^1.1.0",
     "@heyicons/core": "0.1.0",
     "next": "^16",
     "react": "^19",
