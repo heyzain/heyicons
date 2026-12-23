@@ -1,15 +1,16 @@
 import type { Metadata } from 'next'
+import { categoryCount, iconCount, variantCount } from './catalogCounts'
 
 export const site = 'https://heyicons.vercel.app'
 
 export const pages = {
   '/': [
     'Heyicons | Free React Icons and SVG Downloads',
-    'Explore 100 open-source icons in five matching styles. Customize colors, sizes and strokes, copy React code or download SVGs for your next interface.',
+    `Explore ${iconCount} open-source icons in five matching styles. Customize colors, sizes and strokes, copy React code or download SVGs for your next interface.`,
   ],
   '/icons': [
     'Icon Library | Heyicons',
-    'Search 500 icon variants across 12 categories. Preview all five styles, copy React or SVG code and download individual icons or a ZIP.',
+    `Search ${variantCount} icon variants across ${categoryCount} categories. Preview all five styles, copy React or SVG code and download individual icons or a ZIP.`,
   ],
   '/docs': [
     'Getting Started with React Icons | Heyicons',

@@ -36,7 +36,7 @@ const list = [
   'CreditCard',
   'Trash',
 ].map((n) => n + 'Icon')
-export default function Showcase() {
+export default function Showcase({ variantCount }: { variantCount: number }) {
   const [style, set] = useState('line')
   const [color, paint] = useState('currentColor')
   const [active, choose] = useState('HomeIcon')
@@ -127,7 +127,7 @@ export default function Showcase() {
             text={`import { ${active} } from '${path}'\n<${active} size={${size}}${filled ? '' : ' strokeWidth={' + weight + '}'}${color === 'currentColor' ? '' : ' color="' + color + '"'} />`}
           />
           <Link href="/icons">
-            All 500 variants <ArrowRightIcon size={17} />
+            All {variantCount} variants <ArrowRightIcon size={17} />
           </Link>
         </div>
       </div>

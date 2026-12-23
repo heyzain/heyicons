@@ -1,4 +1,5 @@
 import Link from './SiteLink'
+import { iconCount, variantCount } from './catalogCounts'
 import {
   ArrowRightIcon,
   ArrowDownIcon,
@@ -51,7 +52,7 @@ export default function Home() {
             Icons with character<em>.</em>
           </h1>
           <p>
-            100 rounded icons in five matching styles.
+            {iconCount} rounded icons in five matching styles.
             <br />
             Made for React. Ready to use as SVG.
           </p>
@@ -66,7 +67,7 @@ export default function Home() {
           </a>
         </div>
       </div>
-      <Showcase />
+      <Showcase variantCount={variantCount} />
       <section id="agent-skill" className="frame agent-panel" aria-labelledby="agent-title">
         <div>
           <h2 id="agent-title">

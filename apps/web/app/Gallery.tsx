@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { zipSync, strToU8 } from 'fflate'
 import * as icons from '@heyicons/react'
 import catalog from '@heyicons/core'
+import { iconCount } from './catalogCounts'
 import { families, component, label, type Item } from './families'
 import { useContext } from 'react'
 import { Theme } from './theme'
@@ -309,7 +310,7 @@ export default function Gallery({
               <>
                 <h1>Changelog</h1>
                 <h2>1.0.0</h2>
-                <p>All 100 icons are available in five styles.</p>
+                <p>All {iconCount} icons are available in five styles.</p>
               </>
             )}
           </article>

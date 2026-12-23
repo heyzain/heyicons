@@ -23,10 +23,20 @@ const questions = [
     'The published package supports React 18 and 19. It includes TypeScript declarations and forwards refs to the SVG element.',
   ],
   [
-    'Is there a Figma library or an AI skill?',
-    'Both are on the roadmap. For now, import downloaded SVGs into Figma or copy a verified React example from the icon library into your coding assistant.',
+    'Can I use Heyicons with Codex or Claude Code?',
+    <>
+      Yes. The Heyicons skill helps both agents find icons and verify imports against your installed
+      version of @heyicons/react. <Link href="/docs/agents">Install the skill</Link>
+    </>,
   ],
-]
+  [
+    'Is there a Figma library?',
+    <>
+      A Figma library is planned. For now, download SVGs from the{' '}
+      <Link href="/icons">icon library</Link> and drag them onto your Figma canvas.
+    </>,
+  ],
+] as const
 export function Explore() {
   return (
     <section className="frame explore">

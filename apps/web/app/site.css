@@ -1033,6 +1033,12 @@ h1 em {
   color: var(--accent);
   font-weight: 700;
 }
+.questions details a {
+  display: inline;
+  margin-top: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .questions details {
   border-bottom: 1px solid var(--border);
 }
