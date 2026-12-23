@@ -1,5 +1,11 @@
 # @heyicons/react
 
+## 1.1.1
+
+### Patch Changes
+
+- Update the package description to list the current 120 icons instead of 80.
+
 ## 1.1.0
 
 ### Minor Changes
