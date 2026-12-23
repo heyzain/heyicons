@@ -309,7 +309,7 @@ export default function Gallery({
               <>
                 <h1>Changelog</h1>
                 <h2>1.0.0</h2>
-                <p>All 80 icons are available in five styles.</p>
+                <p>All 100 icons are available in five styles.</p>
               </>
             )}
           </article>

@@ -27,7 +27,7 @@ const rows = names.map(name => {
   const singleStroke = monochrome || [
     'ArrowLeftIcon', 'ArrowRightIcon', 'ArrowUpIcon', 'ArrowDownIcon',
     'CheckIcon', 'CloseIcon', 'MenuIcon', 'PlusIcon', 'RefreshIcon',
-    'ExternalLinkIcon', 'MaximizeIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
+    'ExternalLinkIcon', 'MaximizeIcon', 'MinimizeIcon', 'SortIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
   ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
   const singleShape = ['MoonIcon', 'PlayIcon'].includes(name)

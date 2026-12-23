@@ -127,7 +127,7 @@ export default function Showcase() {
             text={`import { ${active} } from '${path}'\n<${active} size={${size}}${filled ? '' : ' strokeWidth={' + weight + '}'}${color === 'currentColor' ? '' : ' color="' + color + '"'} />`}
           />
           <Link href="/icons">
-            All 400 variants <ArrowRightIcon size={17} />
+            All 500 variants <ArrowRightIcon size={17} />
           </Link>
         </div>
       </div>

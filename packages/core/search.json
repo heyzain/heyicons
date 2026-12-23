@@ -318,5 +318,85 @@
   "bag": {
     "keywords": "shopping checkout",
     "since": "1.0.0"
+  },
+  "check-circle": {
+    "keywords": "success done complete approved",
+    "since": "1.1.0"
+  },
+  "close-circle": {
+    "keywords": "error cancel dismiss failed",
+    "since": "1.1.0"
+  },
+  "help-circle": {
+    "keywords": "question support faq",
+    "since": "1.1.0"
+  },
+  "plus-circle": {
+    "keywords": "add new create",
+    "since": "1.1.0"
+  },
+  "minus-circle": {
+    "keywords": "remove subtract",
+    "since": "1.1.0"
+  },
+  "checkbox": {
+    "keywords": "checked select form task",
+    "since": "1.1.0"
+  },
+  "radio-button": {
+    "keywords": "option single select form",
+    "since": "1.1.0"
+  },
+  "toggle": {
+    "keywords": "switch enable disable on off",
+    "since": "1.1.0"
+  },
+  "sliders": {
+    "keywords": "adjust preferences controls tuning",
+    "since": "1.1.0"
+  },
+  "sort": {
+    "keywords": "order ascending descending",
+    "since": "1.1.0"
+  },
+  "minimize": {
+    "keywords": "collapse exit fullscreen",
+    "since": "1.1.0"
+  },
+  "sidebar": {
+    "keywords": "panel navigation drawer",
+    "since": "1.1.0"
+  },
+  "keyboard": {
+    "keywords": "shortcuts typing input",
+    "since": "1.1.0"
+  },
+  "printer": {
+    "keywords": "print document",
+    "since": "1.1.0"
+  },
+  "archive": {
+    "keywords": "storage box store",
+    "since": "1.1.0"
+  },
+  "file-plus": {
+    "keywords": "create new document",
+    "since": "1.1.0"
+  },
+  "folder-open": {
+    "keywords": "browse directory files",
+    "since": "1.1.0"
+  },
+  "shield-check": {
+    "keywords": "secure verified protection",
+    "since": "1.1.0"
+  },
+  "key": {
+    "keywords": "password access api credentials",
+    "since": "1.1.0"
+  },
+  "globe": {
+    "keywords": "world language international web",
+    "since": "1.1.0"
   }
 }

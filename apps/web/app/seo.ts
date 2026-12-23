@@ -5,11 +5,11 @@ export const site = 'https://heyicons.vercel.app'
 export const pages = {
   '/': [
     'Heyicons | Free React Icons and SVG Downloads',
-    'Explore 80 open-source icons in five matching styles. Customize colors, sizes and strokes, copy React code or download SVGs for your next interface.',
+    'Explore 100 open-source icons in five matching styles. Customize colors, sizes and strokes, copy React code or download SVGs for your next interface.',
   ],
   '/icons': [
     'Icon Library | Heyicons',
-    'Search 400 icon variants across 12 categories. Preview all five styles, copy React or SVG code and download individual icons or a ZIP.',
+    'Search 500 icon variants across 12 categories. Preview all five styles, copy React or SVG code and download individual icons or a ZIP.',
   ],
   '/docs': [
     'Getting Started with React Icons | Heyicons',

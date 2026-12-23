@@ -51,7 +51,7 @@ export default function Home() {
             Icons with character<em>.</em>
           </h1>
           <p>
-            80 rounded icons in five matching styles.
+            100 rounded icons in five matching styles.
             <br />
             Made for React. Ready to use as SVG.
           </p>
