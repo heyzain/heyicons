@@ -4,6 +4,8 @@ The maintainer sets priorities. Review this page when selecting a batch and afte
 
 ## Shipped
 
+[React 1.1.1](../packages/react/CHANGELOG.md) updated the npm package description to list the current 120 icons instead of 80. Icons, exports and styles are unchanged from 1.1.0. The [GitHub release](https://github.com/heyzain/heyicons/releases/tag/v1.1.1) and tag v1.1.1 match npm commit 4d43517. The published package passed clean install checks with React 18 and 19.
+
 [React 1.1.0](../packages/react/CHANGELOG.md) added 40 icon families across all five styles for forms, navigation, files, security, cloud transfers, messaging, devices, charts and everyday actions. The library now has 120 icon families in 12 categories and 600 variants. The [GitHub release](https://github.com/heyzain/heyicons/releases/tag/v1.1.0) and tag v1.1.0 match npm commit 30d1df5. The published package passed clean install checks with React 18 and 19.
 
 [React 1.0.0](../packages/react/CHANGELOG.md) shipped 80 icon families in 12 categories and five styles, totaling 400 variants. The [GitHub release](https://github.com/heyzain/heyicons/releases/tag/v1.0.0) matches npm commit bbaae52. The repository includes a Next.js gallery, an offline preview, a family checker and Changesets.
