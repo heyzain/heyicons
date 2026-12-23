@@ -1,6 +1,6 @@
 {
   "name": "@heyicons/react",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "sideEffects": false,
   "files": [
@@ -40,7 +40,7 @@
     "react": ">=18",
     "react-dom": ">=18"
   },
-  "description": "80 React icons in five matching SVG styles, with TypeScript declarations.",
+  "description": "120 React icons in five matching SVG styles, with TypeScript declarations.",
   "license": "MIT",
   "keywords": [
     "react",
