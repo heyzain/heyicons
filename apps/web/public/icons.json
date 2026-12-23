@@ -10,6 +10,30 @@
   },
   "icons": [
     {
+      "slug": "alarm-clock",
+      "name": "AlarmClockIcon",
+      "category": "time",
+      "keywords": [
+        "wake",
+        "reminder",
+        "time",
+        "alert",
+        "timer"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "archive",
+      "name": "ArchiveIcon",
+      "category": "files",
+      "keywords": [
+        "storage",
+        "box",
+        "store"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "arrow-down",
       "name": "ArrowDownIcon",
       "category": "arrows",
@@ -103,6 +127,19 @@
       "since": "1.0.0"
     },
     {
+      "slug": "calendar-check",
+      "name": "CalendarCheckIcon",
+      "category": "time",
+      "keywords": [
+        "date",
+        "confirmed",
+        "appointment",
+        "event",
+        "scheduled"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "calendar-plus",
       "name": "CalendarPlusIcon",
       "category": "time",
@@ -134,6 +171,43 @@
       "since": "1.0.0"
     },
     {
+      "slug": "chart-bar",
+      "name": "ChartBarIcon",
+      "category": "interface",
+      "keywords": [
+        "analytics",
+        "statistics",
+        "graph",
+        "dashboard",
+        "report"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "chart-pie",
+      "name": "ChartPieIcon",
+      "category": "interface",
+      "keywords": [
+        "analytics",
+        "statistics",
+        "breakdown",
+        "distribution"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "check-circle",
+      "name": "CheckCircleIcon",
+      "category": "interface",
+      "keywords": [
+        "success",
+        "done",
+        "complete",
+        "approved"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "check",
       "name": "CheckIcon",
       "category": "actions",
@@ -142,6 +216,18 @@
         "done"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "checkbox",
+      "name": "CheckboxIcon",
+      "category": "interface",
+      "keywords": [
+        "checked",
+        "select",
+        "form",
+        "task"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "chevron-down",
@@ -194,6 +280,18 @@
       "since": "1.0.0"
     },
     {
+      "slug": "close-circle",
+      "name": "CloseCircleIcon",
+      "category": "interface",
+      "keywords": [
+        "error",
+        "cancel",
+        "dismiss",
+        "failed"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "close",
       "name": "CloseIcon",
       "category": "actions",
@@ -202,6 +300,43 @@
         "dismiss"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "cloud-download",
+      "name": "CloudDownloadIcon",
+      "category": "files",
+      "keywords": [
+        "restore",
+        "sync",
+        "transfer",
+        "offline"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "cloud-upload",
+      "name": "CloudUploadIcon",
+      "category": "files",
+      "keywords": [
+        "backup",
+        "sync",
+        "transfer",
+        "save",
+        "remote"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "cloud",
+      "name": "CloudIcon",
+      "category": "files",
+      "keywords": [
+        "storage",
+        "online",
+        "backup",
+        "sync"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "copy",
@@ -278,6 +413,17 @@
       "since": "1.0.0"
     },
     {
+      "slug": "file-plus",
+      "name": "FilePlusIcon",
+      "category": "files",
+      "keywords": [
+        "create",
+        "new",
+        "document"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "file-text",
       "name": "FileTextIcon",
       "category": "files",
@@ -309,6 +455,17 @@
       "since": "1.0.0"
     },
     {
+      "slug": "folder-open",
+      "name": "FolderOpenIcon",
+      "category": "files",
+      "keywords": [
+        "browse",
+        "directory",
+        "files"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "folder-plus",
       "name": "FolderPlusIcon",
       "category": "files",
@@ -329,6 +486,30 @@
         "directory"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "forward",
+      "name": "ForwardIcon",
+      "category": "communication",
+      "keywords": [
+        "email",
+        "resend",
+        "redirect",
+        "share"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "globe",
+      "name": "GlobeIcon",
+      "category": "maps",
+      "keywords": [
+        "world",
+        "language",
+        "international",
+        "web"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "grid",
@@ -352,6 +533,30 @@
       "since": "1.0.0"
     },
     {
+      "slug": "help-circle",
+      "name": "HelpCircleIcon",
+      "category": "interface",
+      "keywords": [
+        "question",
+        "support",
+        "faq"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "history",
+      "name": "HistoryIcon",
+      "category": "time",
+      "keywords": [
+        "recent",
+        "activity",
+        "past",
+        "restore",
+        "time"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "home",
       "name": "HomeIcon",
       "category": "interface",
@@ -373,6 +578,18 @@
       "since": "1.0.0"
     },
     {
+      "slug": "inbox",
+      "name": "InboxIcon",
+      "category": "communication",
+      "keywords": [
+        "mail",
+        "incoming",
+        "tray",
+        "messages"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "info",
       "name": "InfoIcon",
       "category": "interface",
@@ -381,6 +598,41 @@
         "details"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "key",
+      "name": "KeyIcon",
+      "category": "security",
+      "keywords": [
+        "password",
+        "access",
+        "api",
+        "credentials"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "keyboard",
+      "name": "KeyboardIcon",
+      "category": "interface",
+      "keywords": [
+        "shortcuts",
+        "typing",
+        "input"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "laptop",
+      "name": "LaptopIcon",
+      "category": "interface",
+      "keywords": [
+        "notebook",
+        "computer",
+        "device",
+        "portable"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "link",
@@ -518,6 +770,27 @@
       "since": "1.0.0"
     },
     {
+      "slug": "minimize",
+      "name": "MinimizeIcon",
+      "category": "interface",
+      "keywords": [
+        "collapse",
+        "exit",
+        "fullscreen"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "minus-circle",
+      "name": "MinusCircleIcon",
+      "category": "interface",
+      "keywords": [
+        "remove",
+        "subtract"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "minus",
       "name": "MinusIcon",
       "category": "actions",
@@ -526,6 +799,18 @@
         "remove"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "monitor",
+      "name": "MonitorIcon",
+      "category": "interface",
+      "keywords": [
+        "desktop",
+        "display",
+        "computer",
+        "screen"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "moon",
@@ -600,6 +885,17 @@
       "since": "1.0.0"
     },
     {
+      "slug": "plus-circle",
+      "name": "PlusCircleIcon",
+      "category": "interface",
+      "keywords": [
+        "add",
+        "new",
+        "create"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "plus",
       "name": "PlusIcon",
       "category": "actions",
@@ -608,6 +904,28 @@
         "new"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "printer",
+      "name": "PrinterIcon",
+      "category": "actions",
+      "keywords": [
+        "print",
+        "document"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "radio-button",
+      "name": "RadioButtonIcon",
+      "category": "interface",
+      "keywords": [
+        "option",
+        "single",
+        "select",
+        "form"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "receipt",
@@ -640,6 +958,17 @@
         "retry"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "reply",
+      "name": "ReplyIcon",
+      "category": "communication",
+      "keywords": [
+        "respond",
+        "email",
+        "answer"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "save",
@@ -694,6 +1023,17 @@
       "since": "1.0.0"
     },
     {
+      "slug": "shield-check",
+      "name": "ShieldCheckIcon",
+      "category": "security",
+      "keywords": [
+        "secure",
+        "verified",
+        "protection"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "shopping-cart",
       "name": "ShoppingCartIcon",
       "category": "commerce",
@@ -702,6 +1042,52 @@
         "checkout"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "sidebar",
+      "name": "SidebarIcon",
+      "category": "interface",
+      "keywords": [
+        "panel",
+        "navigation",
+        "drawer"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "sliders",
+      "name": "SlidersIcon",
+      "category": "interface",
+      "keywords": [
+        "adjust",
+        "preferences",
+        "controls",
+        "tuning"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "smartphone",
+      "name": "SmartphoneIcon",
+      "category": "interface",
+      "keywords": [
+        "mobile",
+        "phone",
+        "device",
+        "handset"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "sort",
+      "name": "SortIcon",
+      "category": "actions",
+      "keywords": [
+        "order",
+        "ascending",
+        "descending"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "star",
@@ -736,6 +1122,19 @@
       "since": "1.0.0"
     },
     {
+      "slug": "toggle",
+      "name": "ToggleIcon",
+      "category": "interface",
+      "keywords": [
+        "switch",
+        "enable",
+        "disable",
+        "on",
+        "off"
+      ],
+      "since": "1.1.0"
+    },
+    {
       "slug": "trash",
       "name": "TrashIcon",
       "category": "actions",
@@ -746,6 +1145,19 @@
         "discard"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "trending-up",
+      "name": "TrendingUpIcon",
+      "category": "interface",
+      "keywords": [
+        "analytics",
+        "growth",
+        "increase",
+        "graph",
+        "performance"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "undo",
@@ -776,6 +1188,30 @@
         "import"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "user-check",
+      "name": "UserCheckIcon",
+      "category": "users",
+      "keywords": [
+        "verified",
+        "account",
+        "approve",
+        "member"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "user-minus",
+      "name": "UserMinusIcon",
+      "category": "users",
+      "keywords": [
+        "remove",
+        "member",
+        "account",
+        "revoke"
+      ],
+      "since": "1.1.0"
     },
     {
       "slug": "user-plus",
@@ -852,6 +1288,42 @@
         "error"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "wifi",
+      "name": "WifiIcon",
+      "category": "communication",
+      "keywords": [
+        "wireless",
+        "internet",
+        "network",
+        "connection"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "zoom-in",
+      "name": "ZoomInIcon",
+      "category": "interface",
+      "keywords": [
+        "magnify",
+        "enlarge",
+        "increase",
+        "scale"
+      ],
+      "since": "1.1.0"
+    },
+    {
+      "slug": "zoom-out",
+      "name": "ZoomOutIcon",
+      "category": "interface",
+      "keywords": [
+        "shrink",
+        "reduce",
+        "decrease",
+        "scale"
+      ],
+      "since": "1.1.0"
     }
   ]
 }

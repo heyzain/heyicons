@@ -27,16 +27,19 @@ const rows = names.map(name => {
   const singleStroke = monochrome || [
     'ArrowLeftIcon', 'ArrowRightIcon', 'ArrowUpIcon', 'ArrowDownIcon',
     'CheckIcon', 'CloseIcon', 'MenuIcon', 'PlusIcon', 'RefreshIcon',
-    'ExternalLinkIcon', 'MaximizeIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
+    'ExternalLinkIcon', 'MaximizeIcon', 'MinimizeIcon', 'SortIcon', 'WifiIcon', 'ChartBarIcon', 'TrendingUpIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
   ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
   const singleShape = ['MoonIcon', 'PlayIcon'].includes(name)
   const sharedTones = monochrome || singleShape
-  if (sharedTones) {
+  const sharedOutline = sharedTones || ['ReplyIcon', 'ForwardIcon'].includes(name)
+  if (sharedOutline) {
     assert.equal(cells[0], cells[styles.indexOf('two-tone')], name)
+  }
+  if (sharedTones) {
     assert.equal(cells[styles.indexOf('solid')], cells[styles.indexOf('duotone-solid')], name)
   }
-  const expected = styles.length - Number(singleStroke) - (sharedTones ? 2 : 0)
+  const expected = styles.length - Number(singleStroke) - Number(sharedOutline) - Number(sharedTones)
   assert.equal(new Set(cells).size, expected, name)
   return '<tr><th>' + name.slice(0,-4) + '</th>' + cells.join('') + '</tr>'
 })

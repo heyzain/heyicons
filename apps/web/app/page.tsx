@@ -1,4 +1,6 @@
 import Link from './SiteLink'
+import { iconCount, variantCount } from './catalogCounts'
+import { catalogVersion, releaseUrl } from './catalogVersion'
 import {
   ArrowRightIcon,
   ArrowDownIcon,
@@ -43,15 +45,15 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <a className="release" href="https://github.com/heyzain/heyicons/releases/tag/v1.0.0">
+          <a className="release" href={releaseUrl}>
             <i />
-            v1.0.0 <span /> MIT licensed <ArrowRightIcon size={14} />
+            v{catalogVersion} <span /> MIT licensed <ArrowRightIcon size={14} />
           </a>
           <h1>
             Icons with character<em>.</em>
           </h1>
           <p>
-            80 rounded icons in five matching styles.
+            {iconCount} rounded icons in five matching styles.
             <br />
             Made for React. Ready to use as SVG.
           </p>
@@ -66,7 +68,7 @@ export default function Home() {
           </a>
         </div>
       </div>
-      <Showcase />
+      <Showcase variantCount={variantCount} />
       <section id="agent-skill" className="frame agent-panel" aria-labelledby="agent-title">
         <div>
           <h2 id="agent-title">

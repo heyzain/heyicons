@@ -1,6 +1,6 @@
 # Heyicons
 
-80 icons in five matching styles, with 400 SVG components for React 18 and 19. Each style uses the same component names, so you can switch styles by changing the import path.
+120 icons in five matching styles, with 600 SVG components for React 18 and 19. Each style uses the same component names, so you can switch styles by changing the import path.
 
 [Website](https://heyicons.vercel.app/) | [Browse icons](https://heyicons.vercel.app/icons) | [React setup](https://heyicons.vercel.app/docs) | [Style guide](https://heyicons.vercel.app/docs/styles)
 

@@ -318,5 +318,165 @@
   "bag": {
     "keywords": "shopping checkout",
     "since": "1.0.0"
+  },
+  "check-circle": {
+    "keywords": "success done complete approved",
+    "since": "1.1.0"
+  },
+  "close-circle": {
+    "keywords": "error cancel dismiss failed",
+    "since": "1.1.0"
+  },
+  "help-circle": {
+    "keywords": "question support faq",
+    "since": "1.1.0"
+  },
+  "plus-circle": {
+    "keywords": "add new create",
+    "since": "1.1.0"
+  },
+  "minus-circle": {
+    "keywords": "remove subtract",
+    "since": "1.1.0"
+  },
+  "checkbox": {
+    "keywords": "checked select form task",
+    "since": "1.1.0"
+  },
+  "radio-button": {
+    "keywords": "option single select form",
+    "since": "1.1.0"
+  },
+  "toggle": {
+    "keywords": "switch enable disable on off",
+    "since": "1.1.0"
+  },
+  "sliders": {
+    "keywords": "adjust preferences controls tuning",
+    "since": "1.1.0"
+  },
+  "sort": {
+    "keywords": "order ascending descending",
+    "since": "1.1.0"
+  },
+  "minimize": {
+    "keywords": "collapse exit fullscreen",
+    "since": "1.1.0"
+  },
+  "sidebar": {
+    "keywords": "panel navigation drawer",
+    "since": "1.1.0"
+  },
+  "keyboard": {
+    "keywords": "shortcuts typing input",
+    "since": "1.1.0"
+  },
+  "printer": {
+    "keywords": "print document",
+    "since": "1.1.0"
+  },
+  "archive": {
+    "keywords": "storage box store",
+    "since": "1.1.0"
+  },
+  "file-plus": {
+    "keywords": "create new document",
+    "since": "1.1.0"
+  },
+  "folder-open": {
+    "keywords": "browse directory files",
+    "since": "1.1.0"
+  },
+  "shield-check": {
+    "keywords": "secure verified protection",
+    "since": "1.1.0"
+  },
+  "key": {
+    "keywords": "password access api credentials",
+    "since": "1.1.0"
+  },
+  "globe": {
+    "keywords": "world language international web",
+    "since": "1.1.0"
+  },
+  "cloud": {
+    "keywords": "storage online backup sync",
+    "since": "1.1.0"
+  },
+  "cloud-upload": {
+    "keywords": "backup sync transfer save remote",
+    "since": "1.1.0"
+  },
+  "cloud-download": {
+    "keywords": "restore sync transfer offline",
+    "since": "1.1.0"
+  },
+  "zoom-in": {
+    "keywords": "magnify enlarge increase scale",
+    "since": "1.1.0"
+  },
+  "zoom-out": {
+    "keywords": "shrink reduce decrease scale",
+    "since": "1.1.0"
+  },
+  "user-check": {
+    "keywords": "verified account approve member",
+    "since": "1.1.0"
+  },
+  "user-minus": {
+    "keywords": "remove member account revoke",
+    "since": "1.1.0"
+  },
+  "inbox": {
+    "keywords": "mail incoming tray messages",
+    "since": "1.1.0"
+  },
+  "reply": {
+    "keywords": "respond email answer",
+    "since": "1.1.0"
+  },
+  "forward": {
+    "keywords": "email resend redirect share",
+    "since": "1.1.0"
+  },
+  "calendar-check": {
+    "keywords": "date confirmed appointment event scheduled",
+    "since": "1.1.0"
+  },
+  "history": {
+    "keywords": "recent activity past restore time",
+    "since": "1.1.0"
+  },
+  "alarm-clock": {
+    "keywords": "wake reminder time alert timer",
+    "since": "1.1.0"
+  },
+  "monitor": {
+    "keywords": "desktop display computer screen",
+    "since": "1.1.0"
+  },
+  "laptop": {
+    "keywords": "notebook computer device portable",
+    "since": "1.1.0"
+  },
+  "smartphone": {
+    "keywords": "mobile phone device handset",
+    "since": "1.1.0"
+  },
+  "wifi": {
+    "keywords": "wireless internet network connection",
+    "since": "1.1.0"
+  },
+  "chart-bar": {
+    "keywords": "analytics statistics graph dashboard report",
+    "since": "1.1.0"
+  },
+  "chart-pie": {
+    "keywords": "analytics statistics breakdown distribution",
+    "since": "1.1.0"
+  },
+  "trending-up": {
+    "keywords": "analytics growth increase graph performance",
+    "since": "1.1.0"
   }
 }
