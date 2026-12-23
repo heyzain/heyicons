@@ -1,5 +1,6 @@
 import Link from './SiteLink'
 import { iconCount, variantCount } from './catalogCounts'
+import { catalogVersion, releaseUrl } from './catalogVersion'
 import {
   ArrowRightIcon,
   ArrowDownIcon,
@@ -44,9 +45,9 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <a className="release" href="https://github.com/heyzain/heyicons/releases/tag/v1.0.0">
+          <a className="release" href={releaseUrl}>
             <i />
-            v1.0.0 <span /> MIT licensed <ArrowRightIcon size={14} />
+            v{catalogVersion} <span /> MIT licensed <ArrowRightIcon size={14} />
           </a>
           <h1>
             Icons with character<em>.</em>

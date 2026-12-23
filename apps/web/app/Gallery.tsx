@@ -5,6 +5,7 @@ import { zipSync, strToU8 } from 'fflate'
 import * as icons from '@heyicons/react'
 import catalog from '@heyicons/core'
 import { iconCount } from './catalogCounts'
+import { catalogVersion } from './catalogVersion'
 import { families, component, label, type Item } from './families'
 import { useContext } from 'react'
 import { Theme } from './theme'
@@ -309,13 +310,13 @@ export default function Gallery({
             ) : (
               <>
                 <h1>Changelog</h1>
-                <h2>1.0.0</h2>
+                <h2>{catalogVersion}</h2>
                 <p>All {iconCount} icons are available in five styles.</p>
               </>
             )}
           </article>
         )}
-        {offline && <footer>Heyicons v1.0.0</footer>}
+        {offline && <footer>Heyicons v{catalogVersion}</footer>}
       </div>
       {message && <div role="status">{message}</div>}
     </main>
