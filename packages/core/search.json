@@ -398,5 +398,85 @@
   "globe": {
     "keywords": "world language international web",
     "since": "1.1.0"
+  },
+  "cloud": {
+    "keywords": "storage online backup sync",
+    "since": "1.1.0"
+  },
+  "cloud-upload": {
+    "keywords": "backup sync transfer save remote",
+    "since": "1.1.0"
+  },
+  "cloud-download": {
+    "keywords": "restore sync transfer offline",
+    "since": "1.1.0"
+  },
+  "zoom-in": {
+    "keywords": "magnify enlarge increase scale",
+    "since": "1.1.0"
+  },
+  "zoom-out": {
+    "keywords": "shrink reduce decrease scale",
+    "since": "1.1.0"
+  },
+  "user-check": {
+    "keywords": "verified account approve member",
+    "since": "1.1.0"
+  },
+  "user-minus": {
+    "keywords": "remove member account revoke",
+    "since": "1.1.0"
+  },
+  "inbox": {
+    "keywords": "mail incoming tray messages",
+    "since": "1.1.0"
+  },
+  "reply": {
+    "keywords": "respond email answer",
+    "since": "1.1.0"
+  },
+  "forward": {
+    "keywords": "email resend redirect share",
+    "since": "1.1.0"
+  },
+  "calendar-check": {
+    "keywords": "date confirmed appointment event scheduled",
+    "since": "1.1.0"
+  },
+  "history": {
+    "keywords": "recent activity past restore time",
+    "since": "1.1.0"
+  },
+  "alarm-clock": {
+    "keywords": "wake reminder time alert timer",
+    "since": "1.1.0"
+  },
+  "monitor": {
+    "keywords": "desktop display computer screen",
+    "since": "1.1.0"
+  },
+  "laptop": {
+    "keywords": "notebook computer device portable",
+    "since": "1.1.0"
+  },
+  "smartphone": {
+    "keywords": "mobile phone device handset",
+    "since": "1.1.0"
+  },
+  "wifi": {
+    "keywords": "wireless internet network connection",
+    "since": "1.1.0"
+  },
+  "chart-bar": {
+    "keywords": "analytics statistics graph dashboard report",
+    "since": "1.1.0"
+  },
+  "chart-pie": {
+    "keywords": "analytics statistics breakdown distribution",
+    "since": "1.1.0"
+  },
+  "trending-up": {
+    "keywords": "analytics growth increase graph performance",
+    "since": "1.1.0"
   }
 }

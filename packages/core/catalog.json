@@ -1,5 +1,12 @@
 [
   {
+    "slug": "alarm-clock",
+    "name": "AlarmClockIcon",
+    "geometry": "<circle cx=\"12\" cy=\"12.6\" r=\"7.75\"/><path d=\"M12 8.5 V12 Q12 12.6 12.55 12.95 L15 14.4\"/><path d=\"M3 6 Q4.2 4 6.3 3 M21 6 Q19.8 4 17.7 3 M7 18.55 L5.25 21 M17 18.55 L18.75 21\"/>",
+    "category": "time",
+    "style": "line"
+  },
+  {
     "slug": "archive",
     "name": "ArchiveIcon",
     "geometry": "<rect x=\"3\" y=\"3.75\" width=\"18\" height=\"5\" rx=\"2\"/><path d=\"M4.5 8.75 V14.75 Q4.5 20.25 10 20.25 H14 Q19.5 20.25 19.5 14.75 V8.75 M10 12.75 H14\"/>",
@@ -70,6 +77,13 @@
     "style": "line"
   },
   {
+    "slug": "calendar-check",
+    "name": "CalendarCheckIcon",
+    "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5\"/><path d=\"M9 15.5 L10.6 17.1 Q11.1 17.6 11.6 17.1 L15.1 13.6\"/>",
+    "category": "time",
+    "style": "line"
+  },
+  {
     "slug": "calendar-plus",
     "name": "CalendarPlusIcon",
     "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5\"/><path d=\"M9.5 15.5 H14.5 M12 13 V18\"/>",
@@ -88,6 +102,20 @@
     "name": "CameraIcon",
     "geometry": "<path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z\"/><path d=\"M 12 9.608 C 16.784 9.608 16.784 16.784 12 16.784 C 7.216 16.784 7.216 9.608 12 9.608 Z\"/>",
     "category": "media",
+    "style": "line"
+  },
+  {
+    "slug": "chart-bar",
+    "name": "ChartBarIcon",
+    "geometry": "<path d=\"M3.5 4 V15 Q3.5 20 8.5 20 H21\"/><path d=\"M8 15.5 V10 M13.5 15.5 V4 M19 15.5 V8\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
+    "slug": "chart-pie",
+    "name": "ChartPieIcon",
+    "geometry": "<path d=\"M10 4 Q10 3 9 3.35 A9.1 9.1 0 1 0 20.65 15 Q21 14 20 14 H12 Q10 14 10 12 Z\"/><path d=\"M14 4 Q14 2.8 15.2 3.15 Q19.8 4.2 20.85 8.8 Q21.2 10 20 10 H15 Q14 10 14 9 Z\"/>",
+    "category": "interface",
     "style": "line"
   },
   {
@@ -158,6 +186,27 @@
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\"/>",
     "category": "actions",
+    "style": "line"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "CloudDownloadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/><path d=\"M12 9.3 V16 M9.45 13.25 L11.45 15.7 Q12 16.3 12.55 15.7 L14.55 13.25\"/>",
+    "category": "files",
+    "style": "line"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "CloudUploadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/><path d=\"M12 16 V9.3 M9.45 12.05 L11.45 9.6 Q12 9 12.55 9.6 L14.55 12.05\"/>",
+    "category": "files",
+    "style": "line"
+  },
+  {
+    "slug": "cloud",
+    "name": "CloudIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/>",
+    "category": "files",
     "style": "line"
   },
   {
@@ -259,6 +308,13 @@
     "style": "line"
   },
   {
+    "slug": "forward",
+    "name": "ForwardIcon",
+    "geometry": "<path d=\"M14 8 C7 8 3 11 3 19 Q7 14 14 14 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z\"/>",
+    "category": "communication",
+    "style": "line"
+  },
+  {
     "slug": "globe",
     "name": "GlobeIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12 H21\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/>",
@@ -287,6 +343,13 @@
     "style": "line"
   },
   {
+    "slug": "history",
+    "name": "HistoryIcon",
+    "geometry": "<path d=\"M3.2 9 A9.2 9.2 0 1 1 3.2 15\"/><path d=\"M3 4.5 V8 Q3 9 4 9 H7.5\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
+    "category": "time",
+    "style": "line"
+  },
+  {
     "slug": "home",
     "name": "HomeIcon",
     "geometry": "<path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z\"/><path d=\"M 9.15 15.8 C 10.67 17.035 13.33 17.035 14.85 15.8\"/>",
@@ -298,6 +361,13 @@
     "name": "ImageIcon",
     "geometry": "<path d=\"M3 10 Q3 3 10 3 H14 Q21 3 21 10 V14 Q21 21 14 21 H10 Q3 21 3 14 Z\"/><path d=\"M3.3 16.6 L6.3 13.6 Q8 11.9 9.7 13.6 L11 14.9 L15.1 10.8 Q16.9 9 18.7 10.8 L21 13.1\"/><path d=\"M10 8.5 A1.5 1.5 0 1 1 7 8.5 A1.5 1.5 0 1 1 10 8.5 Z\"/>",
     "category": "media",
+    "style": "line"
+  },
+  {
+    "slug": "inbox",
+    "name": "InboxIcon",
+    "geometry": "<path d=\"M3 13 L4.9 7.7 Q6 4.5 9.5 4.5 H14.5 Q18 4.5 19.1 7.7 L21 13 V15 Q21 20 16 20 H8 Q3 20 3 15 Z\"/><path d=\"M3 13 H7.6 Q8.6 13 9 14 Q9.7 15.8 12 15.8 Q14.3 15.8 15 14 Q15.4 13 16.4 13 H21\"/>",
+    "category": "communication",
     "style": "line"
   },
   {
@@ -318,6 +388,13 @@
     "slug": "keyboard",
     "name": "KeyboardIcon",
     "geometry": "<rect x=\"2.8\" y=\"5\" width=\"18.4\" height=\"14\" rx=\"4\"/><path d=\"M5.65 8.75 H6.35 M9.65 8.75 H10.35 M13.65 8.75 H14.35 M17.65 8.75 H18.35 M7.65 12 H8.35 M11.65 12 H12.35 M15.65 12 H16.35 M8.75 15.25 H15.25\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
+    "slug": "laptop",
+    "name": "LaptopIcon",
+    "geometry": "<path d=\"M4.5 14.5 V8 Q4.5 5 7.5 5 H16.5 Q19.5 5 19.5 8 V14.5 Z\"/><path d=\"M4.5 14.5 L3.15 17 Q2.1 19.25 5.25 19.25 H18.75 Q21.9 19.25 20.85 17 L19.5 14.5\"/><path d=\"M10.5 17 H13.5\"/>",
     "category": "interface",
     "style": "line"
   },
@@ -427,6 +504,13 @@
     "style": "line"
   },
   {
+    "slug": "monitor",
+    "name": "MonitorIcon",
+    "geometry": "<path d=\"M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z\"/><path d=\"M12 16.5 V20.5 M8 20.5 H16\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
     "slug": "moon",
     "name": "MoonIcon",
     "geometry": "<path d=\"M10.2 3.2 C5 4.1 1.8 9.4 3.5 14.7 C5.6 21.9 15.5 23.5 19.7 17.1 Q21.7 14 19.7 14.6 C13.5 16.5 7.8 10.4 10.9 4.3 Q11.6 2.9 10.2 3.2 Z\"/>",
@@ -525,6 +609,13 @@
     "style": "line"
   },
   {
+    "slug": "reply",
+    "name": "ReplyIcon",
+    "geometry": "<path d=\"M10 8 C17 8 21 11 21 19 Q17 14 10 14 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z\"/>",
+    "category": "communication",
+    "style": "line"
+  },
+  {
     "slug": "save",
     "name": "SaveIcon",
     "geometry": "<path d=\"M3 9 Q3 3 9 3 H14 Q15.8 3 17 4.2 L19.8 7 Q21 8.2 21 10 V15 Q21 21 15 21 H9 Q3 21 3 15 Z M8 3.05 V6 Q8 8 10 8 H14 Q16 8 16 6 V3.5 M7 20.8 V16 Q7 13 10 13 H14 Q17 13 17 16 V20.8\"/>",
@@ -588,6 +679,13 @@
     "style": "line"
   },
   {
+    "slug": "smartphone",
+    "name": "SmartphoneIcon",
+    "geometry": "<path d=\"M5.5 8 Q5.5 3 10.5 3 H13.5 Q18.5 3 18.5 8 V16 Q18.5 21 13.5 21 H10.5 Q5.5 21 5.5 16 Z\"/><path d=\"M10.5 17.5 H13.5\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
     "slug": "sort",
     "name": "SortIcon",
     "geometry": "<path d=\"M7 20 V4 M3 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2 M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 21 15.8\"/>",
@@ -630,6 +728,13 @@
     "style": "line"
   },
   {
+    "slug": "trending-up",
+    "name": "TrendingUpIcon",
+    "geometry": "<path d=\"M3 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L21 7\"/><path d=\"M15 7 H19 Q21 7 21 9 V13\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
     "slug": "undo",
     "name": "UndoIcon",
     "geometry": "<path d=\"M8 4 Q5.6 6 3.6 8.3 Q3 9 3.6 9.7 Q5.6 12 8 14 M3.5 9 H15.5 C22.8 9 22.8 19.5 15.5 19.5 H10\"/>",
@@ -648,6 +753,20 @@
     "name": "UploadIcon",
     "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2 M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\"/>",
     "category": "files",
+    "style": "line"
+  },
+  {
+    "slug": "user-check",
+    "name": "UserCheckIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\"/><path d=\"M15.75 9 L17.3 10.55 Q17.8 11.05 18.25 10.5 L21 7.2\"/>",
+    "category": "users",
+    "style": "line"
+  },
+  {
+    "slug": "user-minus",
+    "name": "UserMinusIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\"/><path d=\"M15.5 9 H21\"/>",
+    "category": "users",
     "style": "line"
   },
   {
@@ -698,6 +817,34 @@
     "geometry": "<path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z M12 9 V13 M12 16.5 V16.65\"/>",
     "category": "interface",
     "style": "line"
+  },
+  {
+    "slug": "wifi",
+    "name": "WifiIcon",
+    "geometry": "<path d=\"M3 8.75 Q12 1.4 21 8.75 M6 12.1 Q12 7 18 12.1 M9 15.45 Q12 12.65 15 15.45\"/><circle cx=\"12\" cy=\"18.5\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "communication",
+    "style": "line"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "ZoomInIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75 M10.75 7.75 V13.75\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "ZoomOutIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75\"/>",
+    "category": "interface",
+    "style": "line"
+  },
+  {
+    "slug": "alarm-clock",
+    "name": "AlarmClockIcon",
+    "geometry": "<circle cx=\"12\" cy=\"12.6\" r=\"7.75\" opacity=\".4\"/><path d=\"M12 8.5 V12 Q12 12.6 12.55 12.95 L15 14.4\"/><path d=\"M3 6 Q4.2 4 6.3 3 M21 6 Q19.8 4 17.7 3 M7 18.55 L5.25 21 M17 18.55 L18.75 21\"/>",
+    "category": "time",
+    "style": "two-tone"
   },
   {
     "slug": "archive",
@@ -770,6 +917,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "calendar-check",
+    "name": "CalendarCheckIcon",
+    "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\" opacity=\".4\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5 M9 15.5 L10.6 17.1 Q11.1 17.6 11.6 17.1 L15.1 13.6\"/>",
+    "category": "time",
+    "style": "two-tone"
+  },
+  {
     "slug": "calendar-plus",
     "name": "CalendarPlusIcon",
     "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\" opacity=\".4\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5 M9.5 15.5 H14.5 M12 13 V18\"/>",
@@ -788,6 +942,20 @@
     "name": "CameraIcon",
     "geometry": "<path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z\" opacity=\".4\"/><path d=\"M 12 9.608 C 16.784 9.608 16.784 16.784 12 16.784 C 7.216 16.784 7.216 9.608 12 9.608 Z\"/>",
     "category": "media",
+    "style": "two-tone"
+  },
+  {
+    "slug": "chart-bar",
+    "name": "ChartBarIcon",
+    "geometry": "<path d=\"M3.5 4 V15 Q3.5 20 8.5 20 H21\" opacity=\".4\"/><path d=\"M8 15.5 V10 M13.5 15.5 V4 M19 15.5 V8\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
+    "slug": "chart-pie",
+    "name": "ChartPieIcon",
+    "geometry": "<path d=\"M10 4 Q10 3 9 3.35 A9.1 9.1 0 1 0 20.65 15 Q21 14 20 14 H12 Q10 14 10 12 Z\" opacity=\".4\"/><path d=\"M14 4 Q14 2.8 15.2 3.15 Q19.8 4.2 20.85 8.8 Q21.2 10 20 10 H15 Q14 10 14 9 Z\"/>",
+    "category": "interface",
     "style": "two-tone"
   },
   {
@@ -858,6 +1026,27 @@
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25\" opacity=\".4\"/><path d=\"M18.25 5.75 L5.75 18.25\"/>",
     "category": "actions",
+    "style": "two-tone"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "CloudDownloadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\" opacity=\".4\"/><path d=\"M12 9.3 V16 M9.45 13.25 L11.45 15.7 Q12 16.3 12.55 15.7 L14.55 13.25\"/>",
+    "category": "files",
+    "style": "two-tone"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "CloudUploadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\" opacity=\".4\"/><path d=\"M12 16 V9.3 M9.45 12.05 L11.45 9.6 Q12 9 12.55 9.6 L14.55 12.05\"/>",
+    "category": "files",
+    "style": "two-tone"
+  },
+  {
+    "slug": "cloud",
+    "name": "CloudIcon",
+    "geometry": "<path d=\"M17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\" opacity=\".4\"/><path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4\"/>",
+    "category": "files",
     "style": "two-tone"
   },
   {
@@ -959,6 +1148,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "forward",
+    "name": "ForwardIcon",
+    "geometry": "<path d=\"M14 8 C7 8 3 11 3 19 Q7 14 14 14 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z\"/>",
+    "category": "communication",
+    "style": "two-tone"
+  },
+  {
     "slug": "globe",
     "name": "GlobeIcon",
     "geometry": "<ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\" opacity=\".4\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12 H21\"/>",
@@ -987,6 +1183,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "history",
+    "name": "HistoryIcon",
+    "geometry": "<path d=\"M3.2 9 A9.2 9.2 0 1 1 3.2 15\" opacity=\".4\"/><path d=\"M3 4.5 V8 Q3 9 4 9 H7.5\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
+    "category": "time",
+    "style": "two-tone"
+  },
+  {
     "slug": "home",
     "name": "HomeIcon",
     "geometry": "<path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z\" opacity=\".4\"/><path d=\"M 9.15 15.8 C 10.67 17.035 13.33 17.035 14.85 15.8\"/>",
@@ -998,6 +1201,13 @@
     "name": "ImageIcon",
     "geometry": "<path d=\"M3 10 Q3 3 10 3 H14 Q21 3 21 10 V14 Q21 21 14 21 H10 Q3 21 3 14 Z\" opacity=\".4\"/><path d=\"M3.3 16.6 L6.3 13.6 Q8 11.9 9.7 13.6 L11 14.9 L15.1 10.8 Q16.9 9 18.7 10.8 L21 13.1\"/><path d=\"M10 8.5 A1.5 1.5 0 1 1 7 8.5 A1.5 1.5 0 1 1 10 8.5 Z\"/>",
     "category": "media",
+    "style": "two-tone"
+  },
+  {
+    "slug": "inbox",
+    "name": "InboxIcon",
+    "geometry": "<path d=\"M3 13 L4.9 7.7 Q6 4.5 9.5 4.5 H14.5 Q18 4.5 19.1 7.7 L21 13 V15 Q21 20 16 20 H8 Q3 20 3 15 Z\" opacity=\".4\"/><path d=\"M3 13 H7.6 Q8.6 13 9 14 Q9.7 15.8 12 15.8 Q14.3 15.8 15 14 Q15.4 13 16.4 13 H21\"/>",
+    "category": "communication",
     "style": "two-tone"
   },
   {
@@ -1018,6 +1228,13 @@
     "slug": "keyboard",
     "name": "KeyboardIcon",
     "geometry": "<rect x=\"2.8\" y=\"5\" width=\"18.4\" height=\"14\" rx=\"4\" opacity=\".4\"/><path d=\"M5.65 8.75 H6.35 M9.65 8.75 H10.35 M13.65 8.75 H14.35 M17.65 8.75 H18.35 M7.65 12 H8.35 M11.65 12 H12.35 M15.65 12 H16.35 M8.75 15.25 H15.25\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
+    "slug": "laptop",
+    "name": "LaptopIcon",
+    "geometry": "<path d=\"M4.5 14.5 V8 Q4.5 5 7.5 5 H16.5 Q19.5 5 19.5 8 V14.5 Z\" opacity=\".4\"/><path d=\"M4.5 14.5 L3.15 17 Q2.1 19.25 5.25 19.25 H18.75 Q21.9 19.25 20.85 17 L19.5 14.5\"/><path d=\"M10.5 17 H13.5\"/>",
     "category": "interface",
     "style": "two-tone"
   },
@@ -1127,6 +1344,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "monitor",
+    "name": "MonitorIcon",
+    "geometry": "<path d=\"M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z\" opacity=\".4\"/><path d=\"M12 16.5 V20.5 M8 20.5 H16\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
     "slug": "moon",
     "name": "MoonIcon",
     "geometry": "<path d=\"M10.2 3.2 C5 4.1 1.8 9.4 3.5 14.7 C5.6 21.9 15.5 23.5 19.7 17.1 Q21.7 14 19.7 14.6 C13.5 16.5 7.8 10.4 10.9 4.3 Q11.6 2.9 10.2 3.2 Z\"/>",
@@ -1225,6 +1449,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "reply",
+    "name": "ReplyIcon",
+    "geometry": "<path d=\"M10 8 C17 8 21 11 21 19 Q17 14 10 14 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z\"/>",
+    "category": "communication",
+    "style": "two-tone"
+  },
+  {
     "slug": "save",
     "name": "SaveIcon",
     "geometry": "<path d=\"M8 3.05 V6 Q8 8 10 8 H14 Q16 8 16 6 V3.5 M7 20.8 V16 Q7 13 10 13 H14 Q17 13 17 16 V20.8\" opacity=\".4\"/><path d=\"M3 9 Q3 3 9 3 H14 Q15.8 3 17 4.2 L19.8 7 Q21 8.2 21 10 V15 Q21 21 15 21 H9 Q3 21 3 15 Z\"/>",
@@ -1288,6 +1519,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "smartphone",
+    "name": "SmartphoneIcon",
+    "geometry": "<path d=\"M5.5 8 Q5.5 3 10.5 3 H13.5 Q18.5 3 18.5 8 V16 Q18.5 21 13.5 21 H10.5 Q5.5 21 5.5 16 Z\" opacity=\".4\"/><path d=\"M10.5 17.5 H13.5\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
     "slug": "sort",
     "name": "SortIcon",
     "geometry": "<path d=\"M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 21 15.8\" opacity=\".4\"/><path d=\"M7 20 V4 M3 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2\"/>",
@@ -1330,6 +1568,13 @@
     "style": "two-tone"
   },
   {
+    "slug": "trending-up",
+    "name": "TrendingUpIcon",
+    "geometry": "<path d=\"M3 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L21 7\" opacity=\".4\"/><path d=\"M15 7 H19 Q21 7 21 9 V13\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
     "slug": "undo",
     "name": "UndoIcon",
     "geometry": "<path d=\"M3.5 9 H15.5 C22.8 9 22.8 19.5 15.5 19.5 H10\" opacity=\".4\"/><path d=\"M8 4 Q5.6 6 3.6 8.3 Q3 9 3.6 9.7 Q5.6 12 8 14\"/>",
@@ -1348,6 +1593,20 @@
     "name": "UploadIcon",
     "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2\"/><path d=\"M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15\" opacity=\".4\"/>",
     "category": "files",
+    "style": "two-tone"
+  },
+  {
+    "slug": "user-check",
+    "name": "UserCheckIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" opacity=\".4\"/><path d=\"M15.75 9 L17.3 10.55 Q17.8 11.05 18.25 10.5 L21 7.2\"/>",
+    "category": "users",
+    "style": "two-tone"
+  },
+  {
+    "slug": "user-minus",
+    "name": "UserMinusIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" opacity=\".4\"/><path d=\"M15.5 9 H21\"/>",
+    "category": "users",
     "style": "two-tone"
   },
   {
@@ -1398,6 +1657,34 @@
     "geometry": "<path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z\" opacity=\".4\"/><path d=\"M12 9 V13 M12 16.5 V16.65\"/>",
     "category": "interface",
     "style": "two-tone"
+  },
+  {
+    "slug": "wifi",
+    "name": "WifiIcon",
+    "geometry": "<path d=\"M3 8.75 Q12 1.4 21 8.75 M6 12.1 Q12 7 18 12.1\" opacity=\".4\"/><path d=\"M9 15.45 Q12 12.65 15 15.45\"/><circle cx=\"12\" cy=\"18.5\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "communication",
+    "style": "two-tone"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "ZoomInIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" opacity=\".4\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75 M10.75 7.75 V13.75\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "ZoomOutIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" opacity=\".4\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75\"/>",
+    "category": "interface",
+    "style": "two-tone"
+  },
+  {
+    "slug": "alarm-clock",
+    "name": "AlarmClockIcon",
+    "geometry": "<circle cx=\"12\" cy=\"12.6\" r=\"7.75\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M12 8.5 V12 Q12 12.6 12.55 12.95 L15 14.4\"/><path d=\"M3 6 Q4.2 4 6.3 3 M21 6 Q19.8 4 17.7 3 M7 18.55 L5.25 21 M17 18.55 L18.75 21\"/>",
+    "category": "time",
+    "style": "duotone-line"
   },
   {
     "slug": "archive",
@@ -1470,6 +1757,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "calendar-check",
+    "name": "CalendarCheckIcon",
+    "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5 M9 15.5 L10.6 17.1 Q11.1 17.6 11.6 17.1 L15.1 13.6\"/>",
+    "category": "time",
+    "style": "duotone-line"
+  },
+  {
     "slug": "calendar-plus",
     "name": "CalendarPlusIcon",
     "geometry": "<path d=\"M3.5 10 Q3.5 5 9 5 H15 Q20.5 5 20.5 10 V15 Q20.5 21 15 21 H9 Q3.5 21 3.5 15 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M8 3 V7 M16 3 V7 M3.5 10 H20.5 M9.5 15.5 H14.5 M12 13 V18\"/>",
@@ -1488,6 +1782,20 @@
     "name": "CameraIcon",
     "geometry": "<path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M 12 9.608 C 16.784 9.608 16.784 16.784 12 16.784 C 7.216 16.784 7.216 9.608 12 9.608 Z\"/>",
     "category": "media",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "chart-bar",
+    "name": "ChartBarIcon",
+    "geometry": "<path d=\"M3.5 4 V15 Q3.5 20 8.5 20 H21\"/><path d=\"M8 15.5 V10 M13.5 15.5 V4 M19 15.5 V8\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "chart-pie",
+    "name": "ChartPieIcon",
+    "geometry": "<path d=\"M10 4 Q10 3 9 3.35 A9.1 9.1 0 1 0 20.65 15 Q21 14 20 14 H12 Q10 14 10 12 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M14 4 Q14 2.8 15.2 3.15 Q19.8 4.2 20.85 8.8 Q21.2 10 20 10 H15 Q14 10 14 9 Z\"/>",
+    "category": "interface",
     "style": "duotone-line"
   },
   {
@@ -1558,6 +1866,27 @@
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\"/>",
     "category": "actions",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "CloudDownloadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/><path d=\"M12 9.3 V16 M9.45 13.25 L11.45 15.7 Q12 16.3 12.55 15.7 L14.55 13.25\"/>",
+    "category": "files",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "CloudUploadIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/><path d=\"M12 16 V9.3 M9.45 12.05 L11.45 9.6 Q12 9 12.55 9.6 L14.55 12.05\"/>",
+    "category": "files",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "cloud",
+    "name": "CloudIcon",
+    "geometry": "<path d=\"M6.65 9.4 C7.05 2.25 16.95 2.25 17.35 9.4 C19.65 9.85 21.1 11.6 21.1 14 C21.1 16.95 19.05 18.9 16 18.9 H8 C4.95 18.9 2.9 16.95 2.9 14 C2.9 11.6 4.35 9.85 6.65 9.4 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M6.65 9.4 Q7.25 9.25 7.95 9.45 M17.35 9.4 Q16.75 9.25 16.05 9.45\"/>",
+    "category": "files",
     "style": "duotone-line"
   },
   {
@@ -1659,6 +1988,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "forward",
+    "name": "ForwardIcon",
+    "geometry": "<path d=\"M14 8 C7 8 3 11 3 19 Q7 14 14 14 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z\" fill=\"currentColor\" fill-opacity=\".4\"/>",
+    "category": "communication",
+    "style": "duotone-line"
+  },
+  {
     "slug": "globe",
     "name": "GlobeIcon",
     "geometry": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M3 12 H21\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/>",
@@ -1687,6 +2023,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "history",
+    "name": "HistoryIcon",
+    "geometry": "<path d=\"M3.2 9 A9.2 9.2 0 1 1 3.2 15 Z\" fill=\"currentColor\" fill-opacity=\".4\" stroke=\"none\"/><path d=\"M3.2 9 A9.2 9.2 0 1 1 3.2 15\"/><path d=\"M3 4.5 V8 Q3 9 4 9 H7.5\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\"/>",
+    "category": "time",
+    "style": "duotone-line"
+  },
+  {
     "slug": "home",
     "name": "HomeIcon",
     "geometry": "<path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M 9.15 15.8 C 10.67 17.035 13.33 17.035 14.85 15.8\"/>",
@@ -1698,6 +2041,13 @@
     "name": "ImageIcon",
     "geometry": "<path d=\"M3 10 Q3 3 10 3 H14 Q21 3 21 10 V14 Q21 21 14 21 H10 Q3 21 3 14 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M3.3 16.6 L6.3 13.6 Q8 11.9 9.7 13.6 L11 14.9 L15.1 10.8 Q16.9 9 18.7 10.8 L21 13.1\"/><path d=\"M10 8.5 A1.5 1.5 0 1 1 7 8.5 A1.5 1.5 0 1 1 10 8.5 Z\" fill=\"currentColor\"/>",
     "category": "media",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "inbox",
+    "name": "InboxIcon",
+    "geometry": "<path d=\"M3 13 L4.9 7.7 Q6 4.5 9.5 4.5 H14.5 Q18 4.5 19.1 7.7 L21 13 V15 Q21 20 16 20 H8 Q3 20 3 15 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M3 13 H7.6 Q8.6 13 9 14 Q9.7 15.8 12 15.8 Q14.3 15.8 15 14 Q15.4 13 16.4 13 H21\"/>",
+    "category": "communication",
     "style": "duotone-line"
   },
   {
@@ -1718,6 +2068,13 @@
     "slug": "keyboard",
     "name": "KeyboardIcon",
     "geometry": "<rect x=\"2.8\" y=\"5\" width=\"18.4\" height=\"14\" rx=\"4\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M5.65 8.75 H6.35 M9.65 8.75 H10.35 M13.65 8.75 H14.35 M17.65 8.75 H18.35 M7.65 12 H8.35 M11.65 12 H12.35 M15.65 12 H16.35 M8.75 15.25 H15.25\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "laptop",
+    "name": "LaptopIcon",
+    "geometry": "<path d=\"M4.5 14.5 V8 Q4.5 5 7.5 5 H16.5 Q19.5 5 19.5 8 V14.5 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M4.5 14.5 L3.15 17 Q2.1 19.25 5.25 19.25 H18.75 Q21.9 19.25 20.85 17 L19.5 14.5\"/><path d=\"M10.5 17 H13.5\"/>",
     "category": "interface",
     "style": "duotone-line"
   },
@@ -1827,6 +2184,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "monitor",
+    "name": "MonitorIcon",
+    "geometry": "<path d=\"M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M12 16.5 V20.5 M8 20.5 H16\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
     "slug": "moon",
     "name": "MoonIcon",
     "geometry": "<path d=\"M10.2 3.2 C5 4.1 1.8 9.4 3.5 14.7 C5.6 21.9 15.5 23.5 19.7 17.1 Q21.7 14 19.7 14.6 C13.5 16.5 7.8 10.4 10.9 4.3 Q11.6 2.9 10.2 3.2 Z\" fill=\"currentColor\" fill-opacity=\".4\"/>",
@@ -1925,6 +2289,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "reply",
+    "name": "ReplyIcon",
+    "geometry": "<path d=\"M10 8 C17 8 21 11 21 19 Q17 14 10 14 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z\" fill=\"currentColor\" fill-opacity=\".4\"/>",
+    "category": "communication",
+    "style": "duotone-line"
+  },
+  {
     "slug": "save",
     "name": "SaveIcon",
     "geometry": "<path d=\"M3 9 Q3 3 9 3 H14 Q15.8 3 17 4.2 L19.8 7 Q21 8.2 21 10 V15 Q21 21 15 21 H9 Q3 21 3 15 Z\"/><path d=\"M8 3.05 V6 Q8 8 10 8 H14 Q16 8 16 6 V3.5 Z M7 20.8 V16 Q7 13 10 13 H14 Q17 13 17 16 V20.8 Z\" fill=\"currentColor\" fill-opacity=\".4\"/>",
@@ -1988,6 +2359,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "smartphone",
+    "name": "SmartphoneIcon",
+    "geometry": "<path d=\"M5.5 8 Q5.5 3 10.5 3 H13.5 Q18.5 3 18.5 8 V16 Q18.5 21 13.5 21 H10.5 Q5.5 21 5.5 16 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M10.5 17.5 H13.5\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
     "slug": "sort",
     "name": "SortIcon",
     "geometry": "<path d=\"M7 20 V4 M3 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2 M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 21 15.8\"/>",
@@ -2030,6 +2408,13 @@
     "style": "duotone-line"
   },
   {
+    "slug": "trending-up",
+    "name": "TrendingUpIcon",
+    "geometry": "<path d=\"M3 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L21 7\"/><path d=\"M15 7 H19 Q21 7 21 9 V13\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
     "slug": "undo",
     "name": "UndoIcon",
     "geometry": "<path d=\"M8 4 Q5.6 6 3.6 8.3 Q3 9 3.6 9.7 Q5.6 12 8 14 M3.5 9 H15.5 C22.8 9 22.8 19.5 15.5 19.5 H10\"/>",
@@ -2048,6 +2433,20 @@
     "name": "UploadIcon",
     "geometry": "<path d=\"M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2\"/><path d=\"M3 17 V17.5 Q3 21 7 21 H17 Q21 21 21 17.5 V17\" fill=\"currentColor\" fill-opacity=\".4\"/>",
     "category": "files",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "user-check",
+    "name": "UserCheckIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M15.75 9 L17.3 10.55 Q17.8 11.05 18.25 10.5 L21 7.2\"/>",
+    "category": "users",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "user-minus",
+    "name": "UserMinusIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M15.5 9 H21\"/>",
+    "category": "users",
     "style": "duotone-line"
   },
   {
@@ -2098,6 +2497,34 @@
     "geometry": "<path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M12 9 V13 M12 16.5 V16.65\"/>",
     "category": "interface",
     "style": "duotone-line"
+  },
+  {
+    "slug": "wifi",
+    "name": "WifiIcon",
+    "geometry": "<path d=\"M3 8.75 Q12 1.4 21 8.75 M6 12.1 Q12 7 18 12.1 M9 15.45 Q12 12.65 15 15.45\"/><circle cx=\"12\" cy=\"18.5\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "communication",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "ZoomInIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75 M10.75 7.75 V13.75\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "ZoomOutIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" fill=\"currentColor\" fill-opacity=\".4\"/><path d=\"M16.35 16.35 21 21\"/><path d=\"M7.75 10.75 H13.75\"/>",
+    "category": "interface",
+    "style": "duotone-line"
+  },
+  {
+    "slug": "alarm-clock",
+    "name": "AlarmClockIcon",
+    "geometry": "<path d=\"M3.8000000000000007 12.6 a8.2 8.2 0 1 0 16.4 0 a8.2 8.2 0 1 0 -16.4 0 Z M11 8.5 A1 1 0 0 1 13 8.5 V12 L15.5 13.55 A1 1 0 0 1 14.5 15.25 L11.5 13.4 Q11 13.1 11 12.5 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/><path d=\"M3.25 5.75 Q4.3 4.1 6 3.2 M20.75 5.75 Q19.7 4.1 18 3.2 M7 18.8 L5.5 20.8 M17 18.8 L18.5 20.8\" stroke-width=\"2.25\"/>",
+    "category": "time",
+    "style": "solid"
   },
   {
     "slug": "archive",
@@ -2170,6 +2597,13 @@
     "style": "solid"
   },
   {
+    "slug": "calendar-check",
+    "name": "CalendarCheckIcon",
+    "geometry": "<path d=\"M3 9 Q3 4.5 9 4.5 H15 Q21 4.5 21 9 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M8 3 V6 M16 3 V6\" stroke-width=\"2\"/><path d=\"M3 10.6 H21 V15 Q21 21.5 15 21.5 H9 Q3 21.5 3 15 Z M8.35 16.5 A.95 .95 0 0 1 9.7 15.15 L11.1 16.55 L14.35 13.3 A.95 .95 0 0 1 15.7 14.65 L11.8 18.55 Q11.1 19.25 10.4 18.55 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "time",
+    "style": "solid"
+  },
+  {
     "slug": "calendar-plus",
     "name": "CalendarPlusIcon",
     "geometry": "<path d=\"M3 9 Q3 4.5 9 4.5 H15 Q21 4.5 21 9 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M8 3 V6 M16 3 V6\" stroke-width=\"2\"/><path d=\"M3 10.6 H21 V15 Q21 21.5 15 21.5 H9 Q3 21.5 3 15 Z M11.1 13.5 a.9 .9 0 0 1 1.8 0 v1.6 h1.6 a.9 .9 0 0 1 0 1.8 h-1.6 v1.6 a.9 .9 0 0 1 -1.8 0 v-1.6 H9.5 a.9 .9 0 0 1 0 -1.8 h1.6 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
@@ -2188,6 +2622,20 @@
     "name": "CameraIcon",
     "geometry": "<path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z M 12 8.872 A 4.324 4.324 0 1 0 12 17.52 A 4.324 4.324 0 1 0 12 8.872 Z\" stroke=\"none\" fill=\"currentColor\" fill-rule=\"evenodd\"/><path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z\"/><circle cx=\"12\" cy=\"13.196\" r=\"2.622\" fill=\"currentColor\" stroke=\"none\"/>",
     "category": "media",
+    "style": "solid"
+  },
+  {
+    "slug": "chart-bar",
+    "name": "ChartBarIcon",
+    "geometry": "<path d=\"M3.35 4 V15 Q3.35 20.3 8.5 20.3 H20.6\" stroke-width=\"2.4\"/><path d=\"M8 15.15 V10 M13.5 15.15 V4 M19 15.15 V8\" stroke-width=\"3.1\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
+    "slug": "chart-pie",
+    "name": "ChartPieIcon",
+    "geometry": "<path d=\"M10 4 Q10 3 9 3.35 A9.1 9.1 0 1 0 20.65 15 Q21 14 20 14 H12 Q10 14 10 12 Z\" fill=\"currentColor\"/><path d=\"M14 4 Q14 2.8 15.2 3.15 Q19.8 4.2 20.85 8.8 Q21.2 10 20 10 H15 Q14 10 14 9 Z\" fill=\"currentColor\"/>",
+    "category": "interface",
     "style": "solid"
   },
   {
@@ -2258,6 +2706,27 @@
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25 M18.25 5.75 L5.75 18.25\" stroke-width=\"3\"/>",
     "category": "actions",
+    "style": "solid"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "CloudDownloadIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z M11.1 9.3 V13.65 L10.12 12.58 A.9 .9 0 0 0 8.82 13.82 L11.32 16.58 Q12 17.26 12.68 16.58 L15.18 13.82 A.9 .9 0 0 0 13.88 12.58 L12.9 13.65 V9.3 A.9 .9 0 0 0 11.1 9.3 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "files",
+    "style": "solid"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "CloudUploadIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z M11.1 16 V11.65 L10.12 12.72 A.9 .9 0 0 1 8.82 11.48 L11.32 8.72 Q12 8.04 12.68 8.72 L15.18 11.48 A.9 .9 0 0 1 13.88 12.72 L12.9 11.65 V16 A.9 .9 0 0 1 11.1 16 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "files",
+    "style": "solid"
+  },
+  {
+    "slug": "cloud",
+    "name": "CloudIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "files",
     "style": "solid"
   },
   {
@@ -2359,6 +2828,13 @@
     "style": "solid"
   },
   {
+    "slug": "forward",
+    "name": "ForwardIcon",
+    "geometry": "<path d=\"M14 8 C7 8 3 11 3 19 Q7 14 14 14 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z\" fill=\"currentColor\"/>",
+    "category": "communication",
+    "style": "solid"
+  },
+  {
     "slug": "globe",
     "name": "GlobeIcon",
     "geometry": "<path d=\"M2.3 11.1 A9.75 9.75 0 0 1 9 2.73 Q7.25 5.4 7 11.1 Z M21.7 11.1 A9.75 9.75 0 0 0 15 2.73 Q16.75 5.4 17 11.1 Z M2.3 12.9 A9.75 9.75 0 0 0 9 21.27 Q7.25 18.6 7 12.9 Z M21.7 12.9 A9.75 9.75 0 0 1 15 21.27 Q16.75 18.6 17 12.9 Z M8.8 11.1 C9 6.9 10.5 2.25 12 2.25 C13.5 2.25 15 6.9 15.2 11.1 Z M8.8 12.9 C9 17.1 10.5 21.75 12 21.75 C13.5 21.75 15 17.1 15.2 12.9 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
@@ -2387,6 +2863,13 @@
     "style": "solid"
   },
   {
+    "slug": "history",
+    "name": "HistoryIcon",
+    "geometry": "<path d=\"M4 9 A8.55 8.55 0 1 1 4 15\" stroke-width=\"2.6\"/><path d=\"M3.7 4.75 V8 Q3.7 9 4.7 9 H7.65\" stroke-width=\"2.6\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\" stroke-width=\"2.1\"/>",
+    "category": "time",
+    "style": "solid"
+  },
+  {
     "slug": "home",
     "name": "HomeIcon",
     "geometry": "<path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z M 8.6275 16.446 A 0.8312 0.8312 0 0 1 9.6725 15.154 C 10.8885 16.142 13.1115 16.142 14.3275 15.154 A 0.8312 0.8312 0 0 1 15.3725 16.446 C 13.5485 17.928 10.4515 17.928 8.6275 16.446 Z\" stroke=\"none\" fill=\"currentColor\" fill-rule=\"evenodd\"/><path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z\"/>",
@@ -2398,6 +2881,13 @@
     "name": "ImageIcon",
     "geometry": "<path d=\"M3 14.9 V10 Q3 3 10 3 H14 Q20.6 3 21 9.7 L19.8 8.6 Q17.5 6.6 15 9 L11 13 L10 12 Q8 10 5.8 12.1 Z M10 8.5 A1.5 1.5 0 1 1 7 8.5 A1.5 1.5 0 1 1 10 8.5 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/><path d=\"M3.45 17 L7.1 13.4 Q8 12.5 9 13.5 L11 15.5 L16.3 10.2 Q17.5 9 18.7 10.2 L21 12.5 V14 Q21 21 14 21 H10 Q4.8 21 3.45 17 Z\" fill=\"currentColor\" stroke=\"none\"/>",
     "category": "media",
+    "style": "solid"
+  },
+  {
+    "slug": "inbox",
+    "name": "InboxIcon",
+    "geometry": "<path d=\"M3 12.2 L4.3 7.45 Q5.35 3.85 9.5 3.85 H14.5 Q18.65 3.85 19.7 7.45 L21 12.2 H17 Q15.1 12.2 14.3 13.7 Q13.7 14.9 12 14.9 Q10.3 14.9 9.7 13.7 Q8.9 12.2 7 12.2 Z M2.3 13.95 H7 Q7.9 13.95 8.25 14.7 Q9.2 16.6 12 16.6 Q14.8 16.6 15.75 14.7 Q16.1 13.95 17 13.95 H21.7 V15 Q21.7 20.7 16 20.7 H8 Q2.3 20.7 2.3 15 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "communication",
     "style": "solid"
   },
   {
@@ -2418,6 +2908,13 @@
     "slug": "keyboard",
     "name": "KeyboardIcon",
     "geometry": "<path d=\"M6.875 4.25 H17.125 a4.75 4.75 0 0 1 4.75 4.75 V15 a4.75 4.75 0 0 1 -4.75 4.75 H6.875 a4.75 4.75 0 0 1 -4.75 -4.75 V9 a4.75 4.75 0 0 1 4.75 -4.75 Z M5.699999999999999 7.9 H6.3 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H5.699999999999999 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M9.7 7.9 H10.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H9.7 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M13.7 7.9 H14.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H13.7 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M17.700000000000003 7.9 H18.3 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H17.700000000000003 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M7.699999999999999 11.15 H8.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H7.699999999999999 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M11.7 11.15 H12.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H11.7 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M15.7 11.15 H16.299999999999997 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H15.7 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M8.85 14.4 H15.15 a0.85 0.85 0 0 1 0.85 0.85 V15.250000000000002 a0.85 0.85 0 0 1 -0.85 0.85 H8.85 a0.85 0.85 0 0 1 -0.85 -0.85 V15.25 a0.85 0.85 0 0 1 0.85 -0.85 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
+    "slug": "laptop",
+    "name": "LaptopIcon",
+    "geometry": "<path d=\"M3.8 13.7 V8 Q3.8 4.3 7.5 4.3 H16.5 Q20.2 4.3 20.2 8 V13.7 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/><path d=\"M3.75 15.25 H20.25 L21.45 17.5 Q22.65 20 18.75 20 H5.25 Q1.35 20 2.55 17.5 Z M10.525 16.75 H13.475000000000001 a0.875 0.875 0 0 1 0.875 0.875 V17.625 a0.875 0.875 0 0 1 -0.875 0.875 H10.525 a0.875 0.875 0 0 1 -0.875 -0.875 V17.625 a0.875 0.875 0 0 1 0.875 -0.875 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
     "category": "interface",
     "style": "solid"
   },
@@ -2527,6 +3024,13 @@
     "style": "solid"
   },
   {
+    "slug": "monitor",
+    "name": "MonitorIcon",
+    "geometry": "<path d=\"M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z\" fill=\"currentColor\"/><path d=\"M12 16.5 V20.5 M8 20.5 H16\" stroke-width=\"2.4\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
     "slug": "moon",
     "name": "MoonIcon",
     "geometry": "<path d=\"M10.2 3.2 C5 4.1 1.8 9.4 3.5 14.7 C5.6 21.9 15.5 23.5 19.7 17.1 Q21.7 14 19.7 14.6 C13.5 16.5 7.8 10.4 10.9 4.3 Q11.6 2.9 10.2 3.2 Z\" fill=\"currentColor\"/>",
@@ -2625,6 +3129,13 @@
     "style": "solid"
   },
   {
+    "slug": "reply",
+    "name": "ReplyIcon",
+    "geometry": "<path d=\"M10 8 C17 8 21 11 21 19 Q17 14 10 14 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z\" fill=\"currentColor\"/>",
+    "category": "communication",
+    "style": "solid"
+  },
+  {
     "slug": "save",
     "name": "SaveIcon",
     "geometry": "<path d=\"M2.25 9 Q2.25 2.25 9 2.25 H14 Q16.1 2.25 17.53 3.67 L20.33 6.47 Q21.75 7.9 21.75 10 V15 Q21.75 21.75 15 21.75 H9 Q2.25 21.75 2.25 15 Z M8 5 H16 V6 Q16 8.5 13.5 8.5 H10.5 Q8 8.5 8 6 Z M7 19 V16 Q7 13 10 13 H14 Q17 13 17 16 V19 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
@@ -2688,6 +3199,13 @@
     "style": "solid"
   },
   {
+    "slug": "smartphone",
+    "name": "SmartphoneIcon",
+    "geometry": "<path d=\"M4.8 8 Q4.8 2.3 10.5 2.3 H13.5 Q19.2 2.3 19.2 8 V16 Q19.2 21.7 13.5 21.7 H10.5 Q4.8 21.7 4.8 16 Z M10.4 16.5 H13.600000000000001 a1 1 0 0 1 1 1 V17.5 a1 1 0 0 1 -1 1 H10.4 a1 1 0 0 1 -1 -1 V17.5 a1 1 0 0 1 1 -1 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
     "slug": "sort",
     "name": "SortIcon",
     "geometry": "<path d=\"M7 20 V4 M3.35 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2\" stroke-width=\"2.45\"/><path d=\"M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 20.65 15.8\" stroke-width=\"2.45\"/>",
@@ -2730,6 +3248,13 @@
     "style": "solid"
   },
   {
+    "slug": "trending-up",
+    "name": "TrendingUpIcon",
+    "geometry": "<path d=\"M3.5 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L20.35 7.6\" stroke-width=\"2.8\"/><path d=\"M14.8 7 H18.7 Q20.5 7 20.5 8.8 V12.7\" stroke-width=\"2.8\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
     "slug": "undo",
     "name": "UndoIcon",
     "geometry": "<path d=\"M5 9 H15 C21.7 9 21.7 19 15 19 H10 M8.5 4.5 Q6.3 6.3 4.5 8.3 Q3.9 9 4.5 9.7 Q6.3 11.7 8.5 13.5\" stroke-width=\"2.75\"/>",
@@ -2748,6 +3273,20 @@
     "name": "UploadIcon",
     "geometry": "<path d=\"M12 14.3 V4 M7.6 8 Q10 5.3 12 4 Q14 5.3 16.4 8\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\"/>",
     "category": "files",
+    "style": "solid"
+  },
+  {
+    "slug": "user-check",
+    "name": "UserCheckIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\"/><path d=\"M16 9 L17.4 10.4 Q17.85 10.85 18.3 10.35 L20.8 7.25\" stroke-width=\"2.2\"/>",
+    "category": "users",
+    "style": "solid"
+  },
+  {
+    "slug": "user-minus",
+    "name": "UserMinusIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\"/><path d=\"M16 9 H20.8\" stroke-width=\"2.2\"/>",
+    "category": "users",
     "style": "solid"
   },
   {
@@ -2798,6 +3337,34 @@
     "geometry": "<path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z M11 16.6 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M11 9 A1 1 0 0 1 13 9 V13 A1 1 0 0 1 11 13 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/><path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z\"/>",
     "category": "interface",
     "style": "solid"
+  },
+  {
+    "slug": "wifi",
+    "name": "WifiIcon",
+    "geometry": "<path d=\"M3.4 8.55 Q12 1.3 20.6 8.55 M6.3 12 Q12 7.15 17.7 12\" stroke-width=\"2.6\"/><path d=\"M9.1 15.5 Q12 12.9 14.9 15.5\" stroke-width=\"2.6\"/><path d=\"M10.5 19 a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "communication",
+    "style": "solid"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "ZoomInIcon",
+    "geometry": "<path d=\"M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z M5.35 10.75 A5.4 5.4 0 1 1 16.15 10.75 A5.4 5.4 0 1 1 5.35 10.75 Z\" fill-rule=\"evenodd\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z\"/><path d=\"M16.5 16.5 L20.5 20.5\" stroke-width=\"2.8\"/><path d=\"M7.75 10.75 H13.75 M10.75 7.75 V13.75\" stroke-width=\"1.85\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "ZoomOutIcon",
+    "geometry": "<path d=\"M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z M5.35 10.75 A5.4 5.4 0 1 1 16.15 10.75 A5.4 5.4 0 1 1 5.35 10.75 Z\" fill-rule=\"evenodd\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z\"/><path d=\"M16.5 16.5 L20.5 20.5\" stroke-width=\"2.8\"/><path d=\"M7.75 10.75 H13.75\" stroke-width=\"1.85\"/>",
+    "category": "interface",
+    "style": "solid"
+  },
+  {
+    "slug": "alarm-clock",
+    "name": "AlarmClockIcon",
+    "geometry": "<path d=\"M3.8000000000000007 12.6 a8.2 8.2 0 1 0 16.4 0 a8.2 8.2 0 1 0 -16.4 0 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M11 8.5 A1 1 0 0 1 13 8.5 V12 L15.5 13.55 A1 1 0 0 1 14.5 15.25 L11.5 13.4 Q11 13.1 11 12.5 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/><path d=\"M3.25 5.75 Q4.3 4.1 6 3.2 M20.75 5.75 Q19.7 4.1 18 3.2 M7 18.8 L5.5 20.8 M17 18.8 L18.5 20.8\" stroke-width=\"2.25\"/>",
+    "category": "time",
+    "style": "duotone-solid"
   },
   {
     "slug": "archive",
@@ -2870,6 +3437,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "calendar-check",
+    "name": "CalendarCheckIcon",
+    "geometry": "<path d=\"M3 9 Q3 4.5 9 4.5 H15 Q21 4.5 21 9 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M8 3 V6 M16 3 V6\" stroke-width=\"2\"/><path d=\"M3 10.6 H21 V15 Q21 21.5 15 21.5 H9 Q3 21.5 3 15 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\" M8.35 16.5 A.95 .95 0 0 1 9.7 15.15 L11.1 16.55 L14.35 13.3 A.95 .95 0 0 1 15.7 14.65 L11.8 18.55 Q11.1 19.25 10.4 18.55 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+    "category": "time",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "calendar-plus",
     "name": "CalendarPlusIcon",
     "geometry": "<path d=\"M3 9 Q3 4.5 9 4.5 H15 Q21 4.5 21 9 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M8 3 V6 M16 3 V6\" stroke-width=\"2\"/><path d=\"M3 10.6 H21 V15 Q21 21.5 15 21.5 H9 Q3 21.5 3 15 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\" M11.1 13.5 a.9 .9 0 0 1 1.8 0 v1.6 h1.6 a.9 .9 0 0 1 0 1.8 h-1.6 v1.6 a.9 .9 0 0 1 -1.8 0 v-1.6 H9.5 a.9 .9 0 0 1 0 -1.8 h1.6 Z\" fill=\"currentColor\" stroke=\"none\"/>",
@@ -2888,6 +3462,20 @@
     "name": "CameraIcon",
     "geometry": "<path d=\"M 12 3.72 C 7.86 3.72 9.516 6.204 6.48 6.664 C 3.72 7.124 2.8 8.596 2.8 13.196 C 2.8 19.452 4.272 20.28 12 20.28 C 19.728 20.28 21.2 19.452 21.2 13.196 C 21.2 8.596 20.28 7.124 17.52 6.664 C 14.484 6.204 16.14 3.72 12 3.72 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M 12 9.608 C 16.784 9.608 16.784 16.784 12 16.784 C 7.216 16.784 7.216 9.608 12 9.608 Z\" fill=\"currentColor\"/>",
     "category": "media",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "chart-bar",
+    "name": "ChartBarIcon",
+    "geometry": "<path d=\"M3.35 4 V15 Q3.35 20.3 8.5 20.3 H20.6\" stroke-width=\"2.4\" opacity=\".4\"/><path d=\"M8 15.15 V10 M13.5 15.15 V4 M19 15.15 V8\" stroke-width=\"3.1\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "chart-pie",
+    "name": "ChartPieIcon",
+    "geometry": "<path d=\"M10 4 Q10 3 9 3.35 A9.1 9.1 0 1 0 20.65 15 Q21 14 20 14 H12 Q10 14 10 12 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M14 4 Q14 2.8 15.2 3.15 Q19.8 4.2 20.85 8.8 Q21.2 10 20 10 H15 Q14 10 14 9 Z\" fill=\"currentColor\"/>",
+    "category": "interface",
     "style": "duotone-solid"
   },
   {
@@ -2958,6 +3546,27 @@
     "name": "CloseIcon",
     "geometry": "<path d=\"M5.75 5.75 L18.25 18.25\" stroke-width=\"3\" opacity=\".4\"/><path d=\"M18.25 5.75 L5.75 18.25\" stroke-width=\"3\"/>",
     "category": "actions",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "CloudDownloadIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M11.1 9.3 V13.65 L10.12 12.58 A.9 .9 0 0 0 8.82 13.82 L11.32 16.58 Q12 17.26 12.68 16.58 L15.18 13.82 A.9 .9 0 0 0 13.88 12.58 L12.9 13.65 V9.3 A.9 .9 0 0 0 11.1 9.3 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "files",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "CloudUploadIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M11.1 16 V11.65 L10.12 12.72 A.9 .9 0 0 1 8.82 11.48 L11.32 8.72 Q12 8.04 12.68 8.72 L15.18 11.48 A.9 .9 0 0 1 13.88 12.72 L12.9 11.65 V16 A.9 .9 0 0 1 11.1 16 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "files",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "cloud",
+    "name": "CloudIcon",
+    "geometry": "<path d=\"M6.05 8.72 C6.95 1.55 17.05 1.55 17.95 8.72 C20.32 9.45 21.85 11.37 21.85 14 C21.85 17.35 19.5 19.65 16 19.65 H8 C4.5 19.65 2.15 17.35 2.15 14 C2.15 11.37 3.68 9.45 6.05 8.72 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/>",
+    "category": "files",
     "style": "duotone-solid"
   },
   {
@@ -3059,6 +3668,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "forward",
+    "name": "ForwardIcon",
+    "geometry": "<path d=\"M14 8 C7 8 3 11 3 19 Q7 14 14 14 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M14 8 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z\" fill=\"currentColor\"/>",
+    "category": "communication",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "globe",
     "name": "GlobeIcon",
     "geometry": "<path d=\"M2.3 11.1 A9.75 9.75 0 0 1 9 2.73 Q7.25 5.4 7 11.1 Z M21.7 11.1 A9.75 9.75 0 0 0 15 2.73 Q16.75 5.4 17 11.1 Z M2.3 12.9 A9.75 9.75 0 0 0 9 21.27 Q7.25 18.6 7 12.9 Z M21.7 12.9 A9.75 9.75 0 0 1 15 21.27 Q16.75 18.6 17 12.9 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M8.8 11.1 C9 6.9 10.5 2.25 12 2.25 C13.5 2.25 15 6.9 15.2 11.1 Z M8.8 12.9 C9 17.1 10.5 21.75 12 21.75 C13.5 21.75 15 17.1 15.2 12.9 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
@@ -3087,6 +3703,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "history",
+    "name": "HistoryIcon",
+    "geometry": "<path d=\"M4 9 A8.55 8.55 0 1 1 4 15\" stroke-width=\"2.6\" opacity=\".4\"/><path d=\"M3.7 4.75 V8 Q3.7 9 4.7 9 H7.65\" stroke-width=\"2.6\"/><path d=\"M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4\" stroke-width=\"2.1\"/>",
+    "category": "time",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "home",
     "name": "HomeIcon",
     "geometry": "<path d=\"M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M 9.15 15.8 C 10.67 17.035 13.33 17.035 14.85 15.8\"/>",
@@ -3098,6 +3721,13 @@
     "name": "ImageIcon",
     "geometry": "<path d=\"M3 14.9 V10 Q3 3 10 3 H14 Q20.6 3 21 9.7 L19.8 8.6 Q17.5 6.6 15 9 L11 13 L10 12 Q8 10 5.8 12.1 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M10 8.5 A1.5 1.5 0 1 1 7 8.5 A1.5 1.5 0 1 1 10 8.5 Z M3.45 17 L7.1 13.4 Q8 12.5 9 13.5 L11 15.5 L16.3 10.2 Q17.5 9 18.7 10.2 L21 12.5 V14 Q21 21 14 21 H10 Q4.8 21 3.45 17 Z\" fill=\"currentColor\" stroke=\"none\"/>",
     "category": "media",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "inbox",
+    "name": "InboxIcon",
+    "geometry": "<path d=\"M3 12.2 L4.3 7.45 Q5.35 3.85 9.5 3.85 H14.5 Q18.65 3.85 19.7 7.45 L21 12.2 H17 Q15.1 12.2 14.3 13.7 Q13.7 14.9 12 14.9 Q10.3 14.9 9.7 13.7 Q8.9 12.2 7 12.2 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M2.3 13.95 H7 Q7.9 13.95 8.25 14.7 Q9.2 16.6 12 16.6 Q14.8 16.6 15.75 14.7 Q16.1 13.95 17 13.95 H21.7 V15 Q21.7 20.7 16 20.7 H8 Q2.3 20.7 2.3 15 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "communication",
     "style": "duotone-solid"
   },
   {
@@ -3118,6 +3748,13 @@
     "slug": "keyboard",
     "name": "KeyboardIcon",
     "geometry": "<path d=\"M6.875 4.25 H17.125 a4.75 4.75 0 0 1 4.75 4.75 V15 a4.75 4.75 0 0 1 -4.75 4.75 H6.875 a4.75 4.75 0 0 1 -4.75 -4.75 V9 a4.75 4.75 0 0 1 4.75 -4.75 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M5.699999999999999 7.9 H6.3 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H5.699999999999999 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M9.7 7.9 H10.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H9.7 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M13.7 7.9 H14.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H13.7 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M17.700000000000003 7.9 H18.3 a0.85 0.85 0 0 1 0.85 0.85 V8.75 a0.85 0.85 0 0 1 -0.85 0.85 H17.700000000000003 a0.85 0.85 0 0 1 -0.85 -0.85 V8.75 a0.85 0.85 0 0 1 0.85 -0.85 Z M7.699999999999999 11.15 H8.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H7.699999999999999 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M11.7 11.15 H12.299999999999999 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H11.7 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M15.7 11.15 H16.299999999999997 a0.85 0.85 0 0 1 0.85 0.85 V12 a0.85 0.85 0 0 1 -0.85 0.85 H15.7 a0.85 0.85 0 0 1 -0.85 -0.85 V12 a0.85 0.85 0 0 1 0.85 -0.85 Z M8.85 14.4 H15.15 a0.85 0.85 0 0 1 0.85 0.85 V15.250000000000002 a0.85 0.85 0 0 1 -0.85 0.85 H8.85 a0.85 0.85 0 0 1 -0.85 -0.85 V15.25 a0.85 0.85 0 0 1 0.85 -0.85 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "laptop",
+    "name": "LaptopIcon",
+    "geometry": "<path d=\"M3.8 13.7 V8 Q3.8 4.3 7.5 4.3 H16.5 Q20.2 4.3 20.2 8 V13.7 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M3.75 15.25 H20.25 L21.45 17.5 Q22.65 20 18.75 20 H5.25 Q1.35 20 2.55 17.5 Z M10.525 16.75 H13.475000000000001 a0.875 0.875 0 0 1 0.875 0.875 V17.625 a0.875 0.875 0 0 1 -0.875 0.875 H10.525 a0.875 0.875 0 0 1 -0.875 -0.875 V17.625 a0.875 0.875 0 0 1 0.875 -0.875 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
     "category": "interface",
     "style": "duotone-solid"
   },
@@ -3227,6 +3864,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "monitor",
+    "name": "MonitorIcon",
+    "geometry": "<path d=\"M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M12 16.5 V20.5 M8 20.5 H16\" stroke-width=\"2.4\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "moon",
     "name": "MoonIcon",
     "geometry": "<path d=\"M10.2 3.2 C5 4.1 1.8 9.4 3.5 14.7 C5.6 21.9 15.5 23.5 19.7 17.1 Q21.7 14 19.7 14.6 C13.5 16.5 7.8 10.4 10.9 4.3 Q11.6 2.9 10.2 3.2 Z\" fill=\"currentColor\"/>",
@@ -3325,6 +3969,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "reply",
+    "name": "ReplyIcon",
+    "geometry": "<path d=\"M10 8 C17 8 21 11 21 19 Q17 14 10 14 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M10 8 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z\" fill=\"currentColor\"/>",
+    "category": "communication",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "save",
     "name": "SaveIcon",
     "geometry": "<path d=\"M2.25 9 Q2.25 2.25 9 2.25 H14 Q16.1 2.25 17.53 3.67 L20.33 6.47 Q21.75 7.9 21.75 10 V15 Q21.75 21.75 15 21.75 H9 Q2.25 21.75 2.25 15 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M8 5 H16 V6 Q16 8.5 13.5 8.5 H10.5 Q8 8.5 8 6 Z M7 19 V16 Q7 13 10 13 H14 Q17 13 17 16 V19 Z\" fill=\"currentColor\" stroke=\"none\"/>",
@@ -3388,6 +4039,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "smartphone",
+    "name": "SmartphoneIcon",
+    "geometry": "<path d=\"M4.8 8 Q4.8 2.3 10.5 2.3 H13.5 Q19.2 2.3 19.2 8 V16 Q19.2 21.7 13.5 21.7 H10.5 Q4.8 21.7 4.8 16 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\" opacity=\".4\"/><path d=\"M10.4 16.5 H13.600000000000001 a1 1 0 0 1 1 1 V17.5 a1 1 0 0 1 -1 1 H10.4 a1 1 0 0 1 -1 -1 V17.5 a1 1 0 0 1 1 -1 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "sort",
     "name": "SortIcon",
     "geometry": "<path d=\"M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 20.65 15.8\" stroke-width=\"2.45\" opacity=\".4\"/><path d=\"M7 20 V4 M3.35 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2\" stroke-width=\"2.45\"/>",
@@ -3430,6 +4088,13 @@
     "style": "duotone-solid"
   },
   {
+    "slug": "trending-up",
+    "name": "TrendingUpIcon",
+    "geometry": "<path d=\"M3.5 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L20.35 7.6\" stroke-width=\"2.8\" opacity=\".4\"/><path d=\"M14.8 7 H18.7 Q20.5 7 20.5 8.8 V12.7\" stroke-width=\"2.8\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
     "slug": "undo",
     "name": "UndoIcon",
     "geometry": "<path d=\"M5 9 H15 C21.7 9 21.7 19 15 19 H10\" stroke-width=\"2.75\" opacity=\".4\"/><path d=\"M8.5 4.5 Q6.3 6.3 4.5 8.3 Q3.9 9 4.5 9.7 Q6.3 11.7 8.5 13.5\" stroke-width=\"2.75\"/>",
@@ -3448,6 +4113,20 @@
     "name": "UploadIcon",
     "geometry": "<path d=\"M12 14.3 V4 M7.6 8 Q10 5.3 12 4 Q14 5.3 16.4 8\" stroke-width=\"3\"/><path d=\"M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/>",
     "category": "files",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "user-check",
+    "name": "UserCheckIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M16 9 L17.4 10.4 Q17.85 10.85 18.3 10.35 L20.8 7.25\" stroke-width=\"2.2\"/>",
+    "category": "users",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "user-minus",
+    "name": "UserMinusIcon",
+    "geometry": "<circle cx=\"9.5\" cy=\"7\" r=\"3.85\" fill=\"currentColor\"/><path d=\"M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M16 9 H20.8\" stroke-width=\"2.2\"/>",
+    "category": "users",
     "style": "duotone-solid"
   },
   {
@@ -3496,6 +4175,27 @@
     "slug": "warning",
     "name": "WarningIcon",
     "geometry": "<path d=\"M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\".4\"/><path d=\"M12 9 V13 M12 16.5 V16.65\" stroke-width=\"2\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "wifi",
+    "name": "WifiIcon",
+    "geometry": "<path d=\"M3.4 8.55 Q12 1.3 20.6 8.55 M6.3 12 Q12 7.15 17.7 12\" stroke-width=\"2.6\" opacity=\".4\"/><path d=\"M9.1 15.5 Q12 12.9 14.9 15.5\" stroke-width=\"2.6\"/><path d=\"M10.5 19 a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0 Z\" fill=\"currentColor\" stroke=\"none\" fill-rule=\"evenodd\"/>",
+    "category": "communication",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "ZoomInIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M16.5 16.5 L20.5 20.5\" stroke-width=\"2.8\"/><path d=\"M7.75 10.75 H13.75 M10.75 7.75 V13.75\" stroke-width=\"1.85\"/>",
+    "category": "interface",
+    "style": "duotone-solid"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "ZoomOutIcon",
+    "geometry": "<circle cx=\"10.75\" cy=\"10.75\" r=\"7.9\" fill=\"currentColor\" opacity=\".4\"/><path d=\"M16.5 16.5 L20.5 20.5\" stroke-width=\"2.8\"/><path d=\"M7.75 10.75 H13.75\" stroke-width=\"1.85\"/>",
     "category": "interface",
     "style": "duotone-solid"
   }
