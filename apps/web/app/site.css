@@ -1300,3 +1300,103 @@ h1 em {
     translate: none !important;
   }
 }
+
+/* Glide pill tabs */
+.glide-tabs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  font-size: 14px;
+  color: var(--muted);
+  user-select: none;
+}
+.glide-tabs::-webkit-scrollbar {
+  display: none;
+}
+.glide-tabs[data-dragging] {
+  cursor: grabbing;
+}
+.glide-tab {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.glide-tabs[data-dragging] .glide-tab {
+  cursor: grabbing;
+}
+.glide-tab[data-hover] {
+  color: var(--accent);
+}
+.glide-tabs[data-ready] .glide-tab[data-selected],
+.glide-tab[data-target] {
+  color: var(--paper);
+}
+.glide-tabs[data-settling] .glide-tab[data-selected] {
+  color: var(--muted);
+}
+.site .glide-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.site .glide-tab:active:not(:disabled) {
+  translate: none;
+}
+.glide-pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+.glide-pill-active {
+  background: var(--ink);
+}
+.glide-pill-hover {
+  background: var(--soft);
+}
+.glide-pill.is-instant {
+  transition: none;
+}
+.glide-pill-active.is-animated {
+  transition:
+    transform 380ms cubic-bezier(0.32, 0.72, 0, 1),
+    width 380ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 180ms ease;
+}
+.glide-pill-hover.is-animated {
+  transition:
+    transform 220ms cubic-bezier(0.32, 0.72, 0, 1),
+    width 220ms cubic-bezier(0.32, 0.72, 0, 1),
+    height 220ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 180ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site .glide-pill,
+  .site .glide-pill.is-instant,
+  .site .glide-pill-active.is-animated,
+  .site .glide-pill-hover.is-animated {
+    transition: opacity 180ms ease !important;
+  }
+}

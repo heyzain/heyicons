@@ -3,6 +3,7 @@ import { useState } from 'react'
 import Link from './SiteLink'
 import { ArrowRightIcon } from '@heyicons/react'
 import { families, label } from './families'
+import GlidePillTabs from './GlidePillTabs'
 import { Snippet } from './Copy'
 const list = [
   'Home',
@@ -42,19 +43,14 @@ export default function Showcase({ variantCount }: { variantCount: number }) {
   const [active, choose] = useState('HomeIcon')
   const [size, resize] = useState(36)
   const [weight, stroke] = useState(1.5)
+  const styleTabs = Object.keys(families).map((s) => ({ key: s, label: label(s) }))
   const Selected = families[style][active]
   const filled = style.endsWith('solid')
   const path = '@heyicons/react' + (style === 'line' ? '' : '/' + style)
   return (
     <section aria-label="Interactive icon preview" className="frame showcase">
       <div className="switches">
-        <div className="styles">
-          {Object.keys(families).map((s) => (
-            <button key={s} aria-pressed={s === style} onClick={() => set(s)}>
-              {label(s)}
-            </button>
-          ))}
-        </div>
+        <GlidePillTabs label="Icon styles" items={styleTabs} selected={style} onSelect={set} />
         <div className="swatches">
           {Object.entries({
             Default: 'currentColor',
