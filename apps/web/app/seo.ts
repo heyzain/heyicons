@@ -12,6 +12,10 @@ export const pages = {
     'Icon Library | Heyicons',
     `Search ${variantCount} icon variants across ${categoryCount} categories. Preview all five styles, copy React or SVG code and download individual icons or a ZIP.`,
   ],
+  '/changelog': [
+    'Changelog | Heyicons',
+    'See Heyicons release dates, new icons, and updates to the React package.',
+  ],
   '/docs': [
     'Getting Started with React Icons | Heyicons',
     'Install @heyicons/react and render your first icon in React 18 or 19. Learn how named imports work with TypeScript and tree-shaking.',
