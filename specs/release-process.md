@@ -26,4 +26,5 @@ Run `npm run changeset` with each package change and commit its release note. Th
 - [ ] Publish once with `npm publish -w @heyicons/react --access public`. Complete 2FA directly with npm.
 - [ ] Check `npm view @heyicons/react dist-tags --prefer-online` and the exact version checksum. If a placeholder or stale version appears, check staging and registry propagation before retrying.
 - [ ] Install from the public registry in a clean project. Confirm the intended version, imports and rendering. Record the result and link the matching GitHub release and tag to the release commit.
+- [ ] Add the verified UTC npm publication date to `apps/web/app/changelog/published.json`. The website reads release notes from the package changelog and icon additions from the catalog.
 - [ ] Refresh public examples and downstream catalogs from the verified release. For a regression, document the affected version and ship a corrected version.

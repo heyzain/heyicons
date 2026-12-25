@@ -67,7 +67,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
         <footer className="frame bottom">
           <Brand />
           <a href={repo + '/blob/main/LICENSE'}>MIT License</a>
-          <a href={repo + '/releases'}>Releases</a>
+          <Link href="/changelog" aria-current={route === '/changelog' ? 'page' : undefined}>Changelog</Link>
           <a href="https://www.npmjs.com/package/@heyicons/react">npm</a>
           <Link href="/docs">Documentation</Link>
         </footer>
