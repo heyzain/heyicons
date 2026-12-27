@@ -478,5 +478,85 @@
   "trending-up": {
     "keywords": "analytics growth increase graph performance",
     "since": "1.1.0"
+  },
+  "database": {
+    "keywords": "data records storage sql",
+    "since": "1.2.0"
+  },
+  "hard-drive": {
+    "keywords": "disk volume drive storage",
+    "since": "1.2.0"
+  },
+  "file-code": {
+    "keywords": "source code file snippet",
+    "since": "1.2.0"
+  },
+  "code": {
+    "keywords": "markup source code embed",
+    "since": "1.2.0"
+  },
+  "terminal": {
+    "keywords": "console shell command line",
+    "since": "1.2.0"
+  },
+  "layers": {
+    "keywords": "stack layer design objects",
+    "since": "1.2.0"
+  },
+  "command": {
+    "keywords": "modifier shortcut mac keyboard",
+    "since": "1.2.0"
+  },
+  "puzzle": {
+    "keywords": "extension plugin integration",
+    "since": "1.2.0"
+  },
+  "crop": {
+    "keywords": "trim image crop viewport",
+    "since": "1.2.0"
+  },
+  "link-off": {
+    "keywords": "unlink disconnect broken link",
+    "since": "1.2.0"
+  },
+  "qr-code": {
+    "keywords": "quick response scan pairing",
+    "since": "1.2.0"
+  },
+  "fingerprint": {
+    "keywords": "biometrics authentication touch id",
+    "since": "1.2.0"
+  },
+  "wallet": {
+    "keywords": "balance money payment funds",
+    "since": "1.2.0"
+  },
+  "gift": {
+    "keywords": "present reward redeem",
+    "since": "1.2.0"
+  },
+  "package": {
+    "keywords": "parcel shipping box delivery",
+    "since": "1.2.0"
+  },
+  "barcode": {
+    "keywords": "scan retail sku product",
+    "since": "1.2.0"
+  },
+  "headphones": {
+    "keywords": "headset listening audio output",
+    "since": "1.2.0"
+  },
+  "music-note": {
+    "keywords": "music soundtrack song",
+    "since": "1.2.0"
+  },
+  "captions": {
+    "keywords": "subtitles closed caption cc",
+    "since": "1.2.0"
+  },
+  "at-sign": {
+    "keywords": "mention handle address",
+    "since": "1.2.0"
   }
 }
