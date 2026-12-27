@@ -74,6 +74,17 @@
       "since": "1.0.0"
     },
     {
+      "slug": "at-sign",
+      "name": "AtSignIcon",
+      "category": "communication",
+      "keywords": [
+        "mention",
+        "handle",
+        "address"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "attachment",
       "name": "AttachmentIcon",
       "category": "files",
@@ -93,6 +104,18 @@
         "checkout"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "barcode",
+      "name": "BarcodeIcon",
+      "category": "commerce",
+      "keywords": [
+        "scan",
+        "retail",
+        "sku",
+        "product"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "bell-off",
@@ -169,6 +192,18 @@
         "capture"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "captions",
+      "name": "CaptionsIcon",
+      "category": "media",
+      "keywords": [
+        "subtitles",
+        "closed",
+        "caption",
+        "cc"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "chart-bar",
@@ -339,6 +374,30 @@
       "since": "1.1.0"
     },
     {
+      "slug": "code",
+      "name": "CodeIcon",
+      "category": "interface",
+      "keywords": [
+        "markup",
+        "source",
+        "code",
+        "embed"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "command",
+      "name": "CommandIcon",
+      "category": "interface",
+      "keywords": [
+        "modifier",
+        "shortcut",
+        "mac",
+        "keyboard"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "copy",
       "name": "CopyIcon",
       "category": "actions",
@@ -358,6 +417,30 @@
         "bank"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "crop",
+      "name": "CropIcon",
+      "category": "actions",
+      "keywords": [
+        "trim",
+        "image",
+        "crop",
+        "viewport"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "database",
+      "name": "DatabaseIcon",
+      "category": "files",
+      "keywords": [
+        "data",
+        "records",
+        "storage",
+        "sql"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "download",
@@ -413,6 +496,18 @@
       "since": "1.0.0"
     },
     {
+      "slug": "file-code",
+      "name": "FileCodeIcon",
+      "category": "files",
+      "keywords": [
+        "source",
+        "code",
+        "file",
+        "snippet"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "file-plus",
       "name": "FilePlusIcon",
       "category": "files",
@@ -453,6 +548,18 @@
         "funnel"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "fingerprint",
+      "name": "FingerprintIcon",
+      "category": "security",
+      "keywords": [
+        "biometrics",
+        "authentication",
+        "touch",
+        "id"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "folder-open",
@@ -500,6 +607,17 @@
       "since": "1.1.0"
     },
     {
+      "slug": "gift",
+      "name": "GiftIcon",
+      "category": "commerce",
+      "keywords": [
+        "present",
+        "reward",
+        "redeem"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "globe",
       "name": "GlobeIcon",
       "category": "maps",
@@ -521,6 +639,30 @@
         "gallery"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "hard-drive",
+      "name": "HardDriveIcon",
+      "category": "files",
+      "keywords": [
+        "disk",
+        "volume",
+        "drive",
+        "storage"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "headphones",
+      "name": "HeadphonesIcon",
+      "category": "media",
+      "keywords": [
+        "headset",
+        "listening",
+        "audio",
+        "output"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "heart",
@@ -633,6 +775,30 @@
         "portable"
       ],
       "since": "1.1.0"
+    },
+    {
+      "slug": "layers",
+      "name": "LayersIcon",
+      "category": "interface",
+      "keywords": [
+        "stack",
+        "layer",
+        "design",
+        "objects"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "link-off",
+      "name": "LinkOffIcon",
+      "category": "actions",
+      "keywords": [
+        "unlink",
+        "disconnect",
+        "broken",
+        "link"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "link",
@@ -844,6 +1010,29 @@
       "since": "1.0.0"
     },
     {
+      "slug": "music-note",
+      "name": "MusicNoteIcon",
+      "category": "media",
+      "keywords": [
+        "music",
+        "soundtrack",
+        "song"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "package",
+      "name": "PackageIcon",
+      "category": "commerce",
+      "keywords": [
+        "parcel",
+        "shipping",
+        "box",
+        "delivery"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "paste",
       "name": "PasteIcon",
       "category": "actions",
@@ -914,6 +1103,29 @@
         "document"
       ],
       "since": "1.1.0"
+    },
+    {
+      "slug": "puzzle",
+      "name": "PuzzleIcon",
+      "category": "interface",
+      "keywords": [
+        "extension",
+        "plugin",
+        "integration"
+      ],
+      "since": "1.2.0"
+    },
+    {
+      "slug": "qr-code",
+      "name": "QrCodeIcon",
+      "category": "interface",
+      "keywords": [
+        "quick",
+        "response",
+        "scan",
+        "pairing"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "radio-button",
@@ -1122,6 +1334,18 @@
       "since": "1.0.0"
     },
     {
+      "slug": "terminal",
+      "name": "TerminalIcon",
+      "category": "interface",
+      "keywords": [
+        "console",
+        "shell",
+        "command",
+        "line"
+      ],
+      "since": "1.2.0"
+    },
+    {
       "slug": "toggle",
       "name": "ToggleIcon",
       "category": "interface",
@@ -1277,6 +1501,18 @@
         "sound"
       ],
       "since": "1.0.0"
+    },
+    {
+      "slug": "wallet",
+      "name": "WalletIcon",
+      "category": "commerce",
+      "keywords": [
+        "balance",
+        "money",
+        "payment",
+        "funds"
+      ],
+      "since": "1.2.0"
     },
     {
       "slug": "warning",
