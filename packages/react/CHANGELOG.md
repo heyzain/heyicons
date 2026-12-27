@@ -1,5 +1,11 @@
 # @heyicons/react
 
+## 1.2.0
+
+### Minor Changes
+
+- a8048d6: Add 20 icon families across all five styles for files, developer tools, editing, authentication, checkout and media. Heyicons now includes 140 icon families and 700 SVG variants.
+
 ## 1.1.1
 
 ### Patch Changes
