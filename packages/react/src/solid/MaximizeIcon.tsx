@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const MaximizeIcon = /* @__PURE__ */ createIcon('MaximizeIcon', (
   <>
-    <path d="M15 3.5 H17 Q20.5 3.5 20.5 7 V9 M9 20.5 H7 Q3.5 20.5 3.5 17 V15 M3.5 9 V7 Q3.5 3.5 7 3.5 H9 M20.5 15 V17 Q20.5 20.5 17 20.5 H15" strokeWidth="2.75"/>
+    <path d="M15.375 3.875 H17 Q20.125 3.875 20.125 7 V8.625 M8.625 20.125 H7 Q3.875 20.125 3.875 17 V15.375" strokeWidth="2.25"/>
+    <path d="M3.875 8.625 V7 Q3.875 3.875 7 3.875 H8.625 M20.125 15.375 V17 Q20.125 20.125 17 20.125 H15.375" strokeWidth="2.25"/>
   </>
 ))

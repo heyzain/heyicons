@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const BellIcon = /* @__PURE__ */ createIcon('BellIcon', (
   <>
     <path d="M 12 2.88 C 7.872 2.88 5.664 5.856 5.472 9.696 C 5.28 12.96 3.264 13.632 3.36 15.36 C 3.456 17.184 6.72 17.76 12 17.76 C 17.28 17.76 20.544 17.184 20.64 15.36 C 20.736 13.632 18.72 12.96 18.528 9.696 C 18.336 5.856 16.128 2.88 12 2.88 Z" fill="currentColor" opacity=".4"/>
-    <path d="M8.9 18 Q9.45 21.1 12 21.1 Q14.55 21.1 15.1 18 Q12 18.3 8.9 18 Z" fill="currentColor"/>
+    <path d="M8.65 18.37 C8.99 23.03 15.01 23.03 15.35 18.37 Q12 18.65 8.65 18.37 Z" fill="currentColor" stroke="none"/>
   </>
 ))

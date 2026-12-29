@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const SortIcon = /* @__PURE__ */ createIcon('SortIcon', (
   <>
-    <path d="M7 20 V4 M3.35 8.2 Q4.8 5.85 6.4 4.3 Q7 3.7 7.6 4.3 Q9.2 5.85 11 8.2" strokeWidth="2.45"/>
-    <path d="M17 4 V20 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 20.3 17.6 19.7 Q19.2 18.15 20.65 15.8" strokeWidth="2.45"/>
+    <path d="M17 4.375 V19.65 M13 15.8 Q14.8 18.15 16.4 19.7 Q17 19.925 17.6 19.7 Q19.2 18.15 20.625 15.8" strokeWidth="2.25"/>
+    <path d="M7 19.625 V4.35 M3.375 8.2 Q4.8 5.85 6.4 4.3 Q7 4.075 7.6 4.3 Q9.2 5.85 11 8.2" strokeWidth="2.25"/>
   </>
 ))

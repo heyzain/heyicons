@@ -34,7 +34,7 @@ For Check, Close, Menu, Minus and Plus, Duotone shares the single Stroke path wi
 
 ## Development acceptance criteria
 
-All four directional chevrons are approved for the centered tone split. `info` and `warning` are approved references for circular and triangular shells with interior marks. Apply these checks to every new or revised family before recording **Passed**.
+All four directional chevrons are approved for the centered tone split. `info` and `warning` are approved references for circular and triangular shells with interior marks. `lock` and `unlock` are approved references for attached strokes and closed silhouettes. Apply these checks to every new or revised family before recording **Passed**.
 
 1. Preserve the approved Line geometry, safe padding, symmetry or directional balance and visible gaps.
 2. Switch all five styles in place at 16, 24 and 32 px on light and dark backgrounds. The painted silhouette, optical center, detail positions and shared mark thickness must stay stable. Check the dot and stem separately for punctuation.
@@ -52,3 +52,10 @@ Keep the silhouette, optical center and detail positions stable when switching s
 Apply this review to every family, including the Golden Set and icons that pass automated checks. Compare the painted outer edge of Line, including its half-stroke on each side, with the other four styles. Count that stroke once when constructing a filled silhouette. Preserve symmetry where intended and check directional balance by eye. Switch in place without scaling or fading, including Line to Solid and Duotone Line to Bulk. Record the slug, style pair, size, surface and observed movement or change in emphasis before approving a fix.
 
 For objects with a shell and identifying mark, keep the same part prominent across related icons. Use a 40% outline and full mark in Two Tone, a full outline and mark over 40% fill in Duotone Line, a transparent mark in Solid and the matching full mark on a 40% body in Bulk. For open glyphs, follow the meaningful stroke groups and single-mark exceptions above.
+
+For a slashed state, reuse the original icon contours and identifying details. Keep the slash at 1.5 units when the body can carry the filled style. Use the same slash and cut points across styles. Compare the matching pair on the same grid and preserve clear space around the slash and details.
+
+## Attachment and weight rules
+
+1. Terminate attached strokes at the shell edge. A shackle, handle or connector must touch the shell contour without crossing its stroke or filled interior. Trim the end to the shell contour with no overlap and keep the shell path intact. Lock and Unlock are approved references.
+2. Do not raise a filled style to 2.25 when the filled and bulk silhouettes are already easy to distinguish. Keep Line weight for closed silhouettes such as Lock and Unlock and reserve 2.25 for open glyphs.

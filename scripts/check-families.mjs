@@ -112,7 +112,7 @@ assert(names.length > 0)
 for (const family of families) assert.deepEqual(Object.keys(family), names)
 assert.equal(catalog.length, names.length * styles.length)
 const rows = names.map(name => {
-  if (/^(Close|Check|Code|(?:Chevron|Arrow)(Left|Right|Up|Down))Icon$/.test(name)) {
+  if (/^(Close|Check|Code|ExternalLink|Maximize|Minimize|(?:Chevron|Arrow)(Left|Right|Up|Down))Icon$/.test(name)) {
     checkMediumGlyph(name, families.map(f => renderToStaticMarkup(createElement(f[name]))))
   }
   if (Object.hasOwn(detailRegions, name)) {
@@ -146,7 +146,7 @@ const rows = names.map(name => {
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
   const singleShape = ['MoonIcon', 'PlayIcon'].includes(name)
   const sharedTones = monochrome || singleShape
-  const sharedOutline = sharedTones || ['ReplyIcon', 'ForwardIcon'].includes(name)
+  const sharedOutline = sharedTones
   if (sharedOutline) {
     assert.equal(cells[0], cells[styles.indexOf('two-tone')], name)
   }

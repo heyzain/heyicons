@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CheckIcon = /* @__PURE__ */ createIcon('CheckIcon', (
   <>
-    <path d="M4 12.5 L8.3 16.8 Q8.775 17.275 9.25 17.275" opacity=".4"/>
-    <path d="M9.25 17.275 Q9.725 17.275 10.2 16.8 L20 7"/>
+    <path strokeLinecap="butt" d="M9.25 17.275 Q8.775 17.275 8.3 16.8 L4 12.5 L8.3 16.8" opacity=".4"/>
+    <path strokeLinecap="butt" d="M9.25 17.275 Q9.725 17.275 10.2 16.8 L20 7 L10.2 16.8"/>
   </>
 ))

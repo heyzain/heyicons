@@ -3,9 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const ZoomOutIcon = /* @__PURE__ */ createIcon('ZoomOutIcon', (
   <>
-    <path d="M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z M5.35 10.75 A5.4 5.4 0 1 1 16.15 10.75 A5.4 5.4 0 1 1 5.35 10.75 Z" fillRule="evenodd" fill="currentColor" stroke="none"/>
-    <path d="M10.75 2.85 A7.9 7.9 0 1 1 10.75 18.65 A7.9 7.9 0 1 1 10.75 2.85 Z"/>
-    <path d="M16.5 16.5 L20.5 20.5" strokeWidth="2.8"/>
-    <path d="M7.75 10.75 H13.75" strokeWidth="1.85"/>
+    <circle cx="10.75" cy="10.75" r="7.525" strokeWidth="2.25"/>
+    <path d="M16.74 16.74 L20.625 20.625 L16.74 16.74" strokeLinecap="butt" strokeWidth="2.25"/>
+    <path d="M7.75 10.75 H13.75"/>
   </>
 ))

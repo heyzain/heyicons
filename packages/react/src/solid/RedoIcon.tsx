@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const RedoIcon = /* @__PURE__ */ createIcon('RedoIcon', (
   <>
-    <path d="M19 9 H9 C2.3 9 2.3 19 9 19 H14 M15.5 4.5 Q17.7 6.3 19.5 8.3 Q20.1 9 19.5 9.7 Q17.7 11.7 15.5 13.5" strokeWidth="2.75"/>
+    <path d="M20.05 9 H8.5 C1.7 9 1.7 19.125 8.5 19.125 H13.625" strokeWidth="2.25"/>
+    <path d="M16 4.375 Q18.3 6.25 20.025 8.3 Q20.625 9 20.025 9.7 Q18.3 11.75 16 13.625" strokeWidth="2.25"/>
   </>
 ))

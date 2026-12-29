@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const LockIcon = /* @__PURE__ */ createIcon('LockIcon', (
   <>
-    <path d="M4 14 Q4 9.5 9 9.5 H15 Q20 9.5 20 14 V16.5 Q20 21 15 21 H9 Q4 21 4 16.5 Z"/>
+    <path d="M4 14 Q4 9.5 9 9.5 H15 Q20 9.5 20 14 V16.5 Q20 21 15 21 H9 Q4 21 4 16.5 Z" opacity=".4"/>
     <path d="M12 14 V16.5"/>
-    <path d="M7.5 9.5 V7.5 A4.5 4.5 0 0 1 16.5 7.5 V9.5" opacity=".4"/>
+    <path d="M6.75 9.0037 V7.5 A5.25 5.25 0 0 1 17.25 7.5 V9.0037 Q16.5667 8.8279 15.75 8.7739 V7.5 A3.75 3.75 0 0 0 8.25 7.5 V8.7739 Q7.4333 8.8279 6.75 9.0037 Z" fill="currentColor" stroke="none"/>
   </>
 ))

@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const RefreshIcon = /* @__PURE__ */ createIcon('RefreshIcon', (
   <>
-    <path d="M20 14.5 C17.7 21.6 7.8 22.2 4.3 15.4 M4 19.5 V16 Q4 15 5 15 H8.5" strokeWidth="2.75" opacity=".4"/>
-    <path d="M4 9.5 C6.3 2.4 16.2 1.8 19.7 8.6 M20 4.5 V8 Q20 9 19 9 H15.5" strokeWidth="2.75"/>
+    <path d="M20.375 14 A8.6 8.6 0 0 1 3.975 15.25 M3.775 19.375 V16 Q3.775 15 4.775 15 H8.475" strokeWidth="2.25" opacity=".4"/>
+    <path d="M3.625 10 A8.6 8.6 0 0 1 20.025 8.75 M20.225 4.625 V8 Q20.225 9 19.225 9 H15.525" strokeWidth="2.25"/>
   </>
 ))
