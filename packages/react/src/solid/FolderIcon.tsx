@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const FolderIcon = /* @__PURE__ */ createIcon('FolderIcon', (
   <>
-    <path d="M2.8 8.1 C2.8 5 3.6 4 7 4 H8 C11 4 10.5 6.5 13.5 6.5 H16 C20 6.5 21 7.4 21.1 8.1 H2.8 Z" fill="currentColor"/>
-    <path d="M2.8 11.25 H21.2 V14 C21.2 19 20.2 20 15.2 20 H8.8 C3.8 20 2.8 19 2.8 14 Z" fill="currentColor"/>
+    <path d="M2.8 8.8 C2.8 5 3.6 4 7 4 H8 C11 4 10.5 6.5 13.5 6.5 H16 C19.4 6.5 20.55 7.1 20.95 8.8 Z" fill="currentColor"/>
+    <path d="M2.8 11.05 H21.2 Q21.95 11.05 21.95 11.8 V14 C21.95 19.5 20.7 20.75 15.2 20.75 H8.8 C3.3 20.75 2.05 19.5 2.05 14 V11.8 Q2.05 11.05 2.8 11.05 Z" fill="currentColor" stroke="none"/>
   </>
 ))

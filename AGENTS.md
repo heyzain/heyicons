@@ -75,3 +75,5 @@ Target a public GitHub repository and the MIT License for free personal and comm
 - Run `npm run check:families`, review the staged diff and run `git diff --cached --check`. Stage SVG masters, matching generated sources, catalog and relevant scripts/docs together. Keep previews, QA reports, temporary backups and build artifacts local. Push only after review and approval.
 
 Follow the Small-size optical review in [the style guide](specs/style-guide.md) for each batch. Compare all five variants at 16, 24 and 32px on light and dark backgrounds before approval.
+
+During development, mark a family **Passed** only after it meets the [development acceptance criteria](specs/style-guide.md#development-acceptance-criteria) and receives visual approval. Apply this to every new or revised family. Keep unresolved and unreviewed families pending even when the build succeeds.

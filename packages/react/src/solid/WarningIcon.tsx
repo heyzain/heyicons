@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const WarningIcon = /* @__PURE__ */ createIcon('WarningIcon', (
   <>
-    <path d="M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z M11 16.6 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M11 9 A1 1 0 0 1 13 9 V13 A1 1 0 0 1 11 13 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z M11.25 9 a.75 .75 0 0 1 1.5 0 V13 a.75 .75 0 0 1 -1.5 0 Z M11.25 16.5 a.75 .75 0 0 1 1.5 0 V16.65 a.75 .75 0 0 1 -1.5 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
     <path d="M9 5.5 Q12 .6 15 5.5 L20.3 15 C22.2 18.6 20.7 20.5 17 20.5 H7 C3.3 20.5 1.8 18.6 3.7 15 Z"/>
   </>
 ))

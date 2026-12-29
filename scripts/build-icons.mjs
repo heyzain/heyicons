@@ -37,8 +37,10 @@ function generate(style) {
     if (root.tagName !== 'svg' || root.getAttribute('viewBox') !== '0 0 24 24') throw Error(file)
     const shapes = Array.from(root.childNodes).filter(n => n.nodeType === 1).map(node => {
       const attrs = Object.hasOwn(allowed, node.tagName) && allowed[node.tagName]
-      if (!attrs || node.childNodes.length || Array.from(node.attributes).some(a =>
-        ![...attrs, 'fill', 'stroke', 'fill-rule', 'fill-opacity', 'stroke-width', 'opacity'].includes(a.name) || !/^[a-zA-Z0-9., +-]+$/.test(a.value))) throw Error('Unsupported geometry: ' + file)
+      if (!attrs || node.childNodes.length || Array.from(node.attributes).some(a => {
+        if (a.name === 'stroke-linecap') return node.tagName !== 'path' || a.value !== 'butt'
+        return ![...attrs, 'fill', 'stroke', 'fill-rule', 'fill-opacity', 'stroke-width', 'opacity'].includes(a.name) || !/^[a-zA-Z0-9., +-]+$/.test(a.value)
+      })) throw Error('Unsupported geometry: ' + file)
       return node.toString().replace(/ xmlns="[^"]+"/g, '')
     })
     const scale = 16
@@ -57,7 +59,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ${name} = /* @__PURE__ */ createIcon('${name}', (
   <>
-    ${shapes.join('\n    ').replaceAll('stroke-width=', 'strokeWidth=').replaceAll('fill-rule=', 'fillRule=').replaceAll('fill-opacity=', 'fillOpacity=')}
+    ${shapes.join('\n    ').replaceAll('stroke-width=', 'strokeWidth=').replaceAll('stroke-linecap=', 'strokeLinecap=').replaceAll('fill-rule=', 'fillRule=').replaceAll('fill-opacity=', 'fillOpacity=')}
   </>
 ))
 `)

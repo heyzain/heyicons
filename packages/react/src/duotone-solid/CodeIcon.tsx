@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CodeIcon = /* @__PURE__ */ createIcon('CodeIcon', (
   <>
-    <path d="M7.35 8.3 4 11.5q-.53.5 0 1l3.35 3.2m9.3-7.4 3.35 3.2q.53.5 0 1l-3.35 3.2" strokeWidth="2.55" opacity=".4"/>
-    <path d="M13.75 5.7 10.25 18.3" strokeWidth="2.7"/>
+    <path d="M6.975 8.175 L4.1 11.4 Q3.55 12 4.1 12.6 L6.975 15.825 M17.025 8.175 L19.9 11.4 Q20.45 12 19.9 12.6 L17.025 15.825" strokeWidth="2.25" opacity=".4"/>
+    <path d="M13.646 6.075 L10.354 17.925" strokeWidth="2.25"/>
   </>
 ))
