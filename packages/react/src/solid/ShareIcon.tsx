@@ -3,7 +3,9 @@ import { createIcon } from '../createIcon.js'
 
 export const ShareIcon = /* @__PURE__ */ createIcon('ShareIcon', (
   <>
-    <path d="M8.66 10.61 L15.56 7.02 M8.66 13.39 L15.56 16.98" strokeWidth="2.25"/>
-    <path d="M9 12 A3 3 0 1 1 3 12 A3 3 0 1 1 9 12 Z M20.75 5.75 A2.75 2.75 0 1 1 15.25 5.75 A2.75 2.75 0 1 1 20.75 5.75 Z M20.75 18.25 A2.75 2.75 0 1 1 15.25 18.25 A2.75 2.75 0 1 1 20.75 18.25 Z" fill="currentColor" strokeWidth="1"/>
+    <path d="M9.6052 10.9679 L15.3144 7.9944 A3.5 3.5 0 0 1 14.6215 6.664 L8.9123 9.6376 A3.75 3.75 0 0 1 9.6052 10.9679 Z M8.9123 14.3624 L14.6215 17.336 A3.5 3.5 0 0 1 15.3144 16.0056 L9.6052 13.0321 A3.75 3.75 0 0 1 8.9123 14.3624 Z" fill="currentColor" stroke="none"/>
+    <circle cx="6" cy="12" r="3.75" fill="currentColor" stroke="none"/>
+    <circle cx="18" cy="5.75" r="3.5" fill="currentColor" stroke="none"/>
+    <circle cx="18" cy="18.25" r="3.5" fill="currentColor" stroke="none"/>
   </>
 ))

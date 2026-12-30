@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const LaptopIcon = /* @__PURE__ */ createIcon('LaptopIcon', (
   <>
-    <path d="M4.5 14.5 V8 Q4.5 5 7.5 5 H16.5 Q19.5 5 19.5 8 V14.5 Z" opacity=".4"/>
-    <path d="M4.5 14.5 L3.15 17 Q2.1 19.25 5.25 19.25 H18.75 Q21.9 19.25 20.85 17 L19.5 14.5"/>
+    <path d="M3.75 13.75 V8 Q3.75 4.25 7.5 4.25 H16.5 Q20.25 4.25 20.25 8 V13.75 H18.75 V8 Q18.75 5.75 16.5 5.75 H7.5 Q5.25 5.75 5.25 8 V13.75 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M3.75 13.75 H20.25 L21.53 16.68 Q23 20 18.75 20 H5.25 Q1 20 2.47 16.68 Z M4.95 15.25 H19.05 L20.17 17.32 Q20.72 18.5 18.75 18.5 H5.25 Q3.28 18.5 3.83 17.32 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
     <path d="M10.5 17 H13.5"/>
   </>
 ))

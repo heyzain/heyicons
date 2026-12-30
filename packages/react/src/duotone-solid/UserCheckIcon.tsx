@@ -5,6 +5,6 @@ export const UserCheckIcon = /* @__PURE__ */ createIcon('UserCheckIcon', (
   <>
     <circle cx="9.5" cy="7" r="3.85" fill="currentColor"/>
     <path d="M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z" fill="currentColor" opacity=".4"/>
-    <path d="M16 9 L17.4 10.4 Q17.85 10.85 18.3 10.35 L20.8 7.25" strokeWidth="2.2"/>
+    <path d="M16.225 11.8 L17.5 13.075 Q17.85 13.425 18.225 12.975 L20.225 10.55" strokeWidth="2.25"/>
   </>
 ))
