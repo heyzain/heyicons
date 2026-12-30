@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ListIcon = /* @__PURE__ */ createIcon('ListIcon', (
   <>
-    <path d="M9 5.5 H20.5 M9 12 H20.5 M9 18.5 H20.5" strokeWidth="2.75"/>
-    <path d="M3.5 5.5 H4.5 M3.5 12 H4.5 M3.5 18.5 H4.5" strokeWidth="2.75"/>
+    <path d="M9 5.5 H20.125 M9 12 H20.125 M9 18.5 H20.125" strokeWidth="2.25"/>
+    <path d="M3.875 5.5 H4.125 M3.875 12 H4.125 M3.875 18.5 H4.125" strokeWidth="2.25"/>
   </>
 ))

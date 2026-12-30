@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const LinkOffIcon = /* @__PURE__ */ createIcon('LinkOffIcon', (
   <>
-    <path d="M10.7 6.2 12.45 4.45a4.95 4.95 0 0 1 7 7l-1.7 1.7M6.25 10.85l-1.7 1.7a4.95 4.95 0 0 0 7 7l1.75-1.75" opacity=".4"/>
-    <path d="M3 3l18 18"/>
+    <path d="M10.635 6.365 L12.5 4.5 A4.95 4.95 0 0 1 19.5 11.5 L17.635 13.365 M13.365 17.635 L11.5 19.5 A4.95 4.95 0 0 1 4.5 12.5 L6.365 10.635" opacity=".4"/>
+    <path d="M3.35 3.35 L20.65 20.65"/>
   </>
 ))

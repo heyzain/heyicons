@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const SlidersIcon = /* @__PURE__ */ createIcon('SlidersIcon', (
   <>
-    <path d="M3 7.5 H6 M11.5 7.5 H21 M3 16.5 H12.5 M18 16.5 H21" strokeWidth="2"/>
-    <path d="M5.1 7.5 a3.65 3.65 0 1 0 7.3 0 a3.65 3.65 0 1 0 -7.3 0 Z M11.6 16.5 a3.65 3.65 0 1 0 7.3 0 a3.65 3.65 0 1 0 -7.3 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M3 7.5 H6 M11.5 7.5 H21 M3 16.5 H12.5 M18 16.5 H21" strokeWidth="1.5"/>
+    <path d="M5.25 7.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0 Z M11.75 16.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

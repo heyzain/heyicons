@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const FileIcon = /* @__PURE__ */ createIcon('FileIcon', (
   <>
-    <path d="M12.25 2.5 H9 Q3.5 2.5 3.5 9 V15 Q3.5 21.5 10 21.5 H14 Q20.5 21.5 20.5 15 V10.5 H16.5 Q12.25 10.5 12.25 6.5 Z M14 2.8 Q14.6 3 15.5 3.9 L19.4 7.8 Q20 8.4 20.2 8.9 H16.5 Q14 8.9 14 6.5 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M12.75 2.25 H9 C4.45 2.25 3.25 4.22 3.25 9 V15 C3.25 20.67 4.83 21.75 10 21.75 H14 C19.2 21.75 20.75 20.64 20.75 15 V10.25 H16.5 Q12.75 10.25 12.75 6.5 Z" fill="currentColor" stroke="none"/>
+    <path d="M14.25 2.47 Q15.06 2.77 15.73 3.47 L19.53 7.27 L20.51 8.75 H16.5 Q14.25 8.75 14.25 6.5 Z" fill="currentColor" stroke="none"/>
   </>
 ))

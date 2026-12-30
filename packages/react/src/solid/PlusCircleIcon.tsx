@@ -3,6 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const PlusCircleIcon = /* @__PURE__ */ createIcon('PlusCircleIcon', (
   <>
-    <path d="M2.25 12 a9.75 9.75 0 1 0 19.5 0 a9.75 9.75 0 1 0 -19.5 0 Z M11 8 A1 1 0 0 1 13 8 V11 H16 A1 1 0 0 1 16 13 H13 V16 A1 1 0 0 1 11 16 V13 H8 A1 1 0 0 1 8 11 H11 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.25 12 a9.75 9.75 0 1 0 19.5 0 a9.75 9.75 0 1 0 -19.5 0 Z M11.25 8 A.75 .75 0 0 1 12.75 8 V11.25 H16 A.75 .75 0 0 1 16 12.75 H12.75 V16 A.75 .75 0 0 1 11.25 16 V12.75 H8 A.75 .75 0 0 1 8 11.25 H11.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

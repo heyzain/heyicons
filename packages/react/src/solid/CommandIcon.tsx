@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CommandIcon = /* @__PURE__ */ createIcon('CommandIcon', (
   <>
-    <path d="M8.5 8.5h7v7h-7z" strokeWidth="2.15"/>
-    <path d="M8.5 8.5H6A2.5 2.5 0 1 1 8.5 6Zm7 0V6A2.5 2.5 0 1 1 18 8.5Zm0 7H18a2.5 2.5 0 1 1-2.5 2.5Zm-7 0V18A2.5 2.5 0 1 1 6 15.5Z" strokeWidth="2.15"/>
+    <path d="M8.5 8.5h7v7h-7z" strokeWidth="2.25"/>
+    <path d="M8.5 8.5H6A2.5 2.5 0 1 1 8.5 6Zm7 0V6A2.5 2.5 0 1 1 18 8.5Zm0 7H18a2.5 2.5 0 1 1-2.5 2.5Zm-7 0V18A2.5 2.5 0 1 1 6 15.5Z" strokeWidth="2.25"/>
   </>
 ))

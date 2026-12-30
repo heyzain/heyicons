@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const MoreVerticalIcon = /* @__PURE__ */ createIcon('MoreVerticalIcon', (
   <>
-    <circle cx="12" cy="5" r="2.15" fill="currentColor" stroke="none"/>
-    <circle cx="12" cy="12" r="2.15" fill="currentColor" stroke="none"/>
-    <circle cx="12" cy="19" r="2.15" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="5" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="19" r="1.8" fill="currentColor" stroke="none"/>
   </>
 ))

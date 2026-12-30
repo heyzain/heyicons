@@ -144,7 +144,7 @@ const rows = names.map(name => {
     'ExternalLinkIcon', 'MaximizeIcon', 'MinimizeIcon', 'SortIcon', 'WifiIcon', 'CodeIcon', 'CropIcon', 'FingerprintIcon', 'LinkOffIcon', 'BarcodeIcon', 'ChartBarIcon', 'TrendingUpIcon', 'LinkIcon', 'UndoIcon', 'RedoIcon', 'ListIcon'
   ].includes(name)
   if (singleStroke) assert.equal(cells[0], cells[styles.indexOf('duotone-line')], name)
-  const singleShape = ['MoonIcon', 'PlayIcon'].includes(name)
+  const singleShape = ['MoonIcon'].includes(name)
   const sharedTones = monochrome || singleShape
   const sharedOutline = sharedTones
   if (sharedOutline) {

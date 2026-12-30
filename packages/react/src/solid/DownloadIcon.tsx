@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const DownloadIcon = /* @__PURE__ */ createIcon('DownloadIcon', (
   <>
-    <path d="M12 4 V14 M7.6 10.3 Q10 13 12 14.3 Q14 13 16.4 10.3" strokeWidth="3"/>
-    <path d="M3 18 Q3 17.25 3.75 17.25 H20.25 Q21 17.25 21 18 Q21 21.5 17 21.5 H7 Q3 21.5 3 18 Z" fill="currentColor" stroke="none"/>
+    <path d="M12 3.375 V14.625 M7.8 10.85 Q9.6 13 11.4 14.425 Q12 14.925 12.6 14.425 Q14.4 13 16.2 10.85" strokeWidth="2.25"/>
+    <path d="M3.375 15.375 V16 Q3.375 20.625 8 20.625 H16 Q20.625 20.625 20.625 16 V15.375" strokeWidth="2.25"/>
   </>
 ))
