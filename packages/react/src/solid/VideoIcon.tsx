@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const VideoIcon = /* @__PURE__ */ createIcon('VideoIcon', (
   <>
-    <path d="M2.5 10 Q2.5 4.5 8 4.5 H10 Q15 4.5 15 10 V14 Q15 19.5 10 19.5 H8 Q2.5 19.5 2.5 14 Z M16.5 10 L19.5 7.5 Q21.5 6 21.5 8.5 V15.5 Q21.5 18 19.5 16.5 L16.5 14 Z" fill="currentColor" stroke="none"/>
+    <path d="M3 10 Q3 5 8 5 H11 Q16 5 16 10 V14 Q16 19 11 19 H8 Q3 19 3 14 Z" fill="currentColor"/>
+    <path d="M16 10 L19.3 7.6 Q21 6.4 21 8.6 V15.4 Q21 17.6 19.3 16.4 L16 14 Z" fill="currentColor"/>
   </>
 ))

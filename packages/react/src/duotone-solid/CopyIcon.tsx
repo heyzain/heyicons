@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CopyIcon = /* @__PURE__ */ createIcon('CopyIcon', (
   <>
-    <path d="M7 6 Q7 2.5 11 2.5 H17 Q21.5 2.5 21.5 7 V13 Q21.5 17 18 17 V11.5 Q18 6 12.5 6 Z" fill="currentColor" stroke="none" opacity=".4"/>
-    <path d="M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z" fill="currentColor" stroke="none"/>
+    <path d="M7.05 5.25 Q7.82 2.25 11.5 2.25 H17 Q21.75 2.25 21.75 7 V12.5 Q21.75 16.25 18.75 17.05 V11.5 Q18.75 5.25 12.5 5.25 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M3 11.5 Q3 7.5 7 7.5 H12.5 Q16.5 7.5 16.5 11.5 V17 Q16.5 21 12.5 21 H7 Q3 21 3 17 Z" fill="currentColor"/>
   </>
 ))

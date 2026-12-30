@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ToggleIcon = /* @__PURE__ */ createIcon('ToggleIcon', (
   <>
-    <path d="M9.125 5 H14.875 a7 7 0 0 1 7 7 V12 a7 7 0 0 1 -7 7 H9.125 a7 7 0 0 1 -7 -7 V12 a7 7 0 0 1 7 -7 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M11.15 12 a3.85 3.85 0 1 0 7.7 0 a3.85 3.85 0 1 0 -7.7 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M9.05 5 H14.95 a7 7 0 0 1 0 14 H9.05 a7 7 0 0 1 0-14 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M11.05 12 a3.9 3.9 0 1 0 7.8 0 a3.9 3.9 0 1 0 -7.8 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

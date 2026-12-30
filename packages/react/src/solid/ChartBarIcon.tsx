@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ChartBarIcon = /* @__PURE__ */ createIcon('ChartBarIcon', (
   <>
-    <path d="M3.35 4 V15 Q3.35 20.3 8.5 20.3 H20.6" strokeWidth="2.4"/>
-    <path d="M8 15.15 V10 M13.5 15.15 V4 M19 15.15 V8" strokeWidth="3.1"/>
+    <path d="M3.875 4.375 V15 Q3.875 19.625 8.5 19.625 H20.625" strokeWidth="2.25"/>
+    <path d="M8 15.125 V10.375 M13.5 15.125 V4.375 M19 15.125 V8.375" strokeWidth="2.25"/>
   </>
 ))

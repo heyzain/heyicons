@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const PuzzleIcon = /* @__PURE__ */ createIcon('PuzzleIcon', (
   <>
-    <path d="M12 2.9a2.5 2.5 0 0 1 2.5 2.5h2.2a2 2 0 0 1 2 2v2.2a2.4 2.4 0 0 1 0 4.8V17a2 2 0 0 1-2 2h-2.2a2.5 2.5 0 0 0-2.5-2.5" opacity=".4"/>
-    <path d="M12 2.9a2.5 2.5 0 0 0-2.5 2.5H7a2 2 0 0 0-2 2v2.2a2.4 2.4 0 0 1 0 4.8V17a2 2 0 0 0 2 2h2.5a2.5 2.5 0 0 1 2.5-2.5"/>
+    <path d="M12 2.9a2.5 2.5 0 0 1 2.5 2.5h2.2a2 2 0 0 1 2 2v2.2a2.4 2.4 0 0 1 0 4.8V17a2 2 0 0 1-2 2h-2.2a2.5 2.5 0 0 0-2.5-2.5" opacity=".4" strokeLinecap="butt"/>
+    <path d="M12 2.9a2.5 2.5 0 0 0-2.5 2.5H7a2 2 0 0 0-2 2v2.2a2.4 2.4 0 0 1 0 4.8V17a2 2 0 0 0 2 2h2.5a2.5 2.5 0 0 1 2.5-2.5" strokeLinecap="butt"/>
   </>
 ))

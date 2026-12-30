@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const DatabaseIcon = /* @__PURE__ */ createIcon('DatabaseIcon', (
   <>
-    <ellipse cx="12" cy="6.4" rx="8.55" ry="3.55" fill="currentColor" stroke="none"/>
-    <path d="M3.45 7.95a8.55 3.55 0 0 0 17.1 0V11.95a8.55 3.55 0 0 1-17.1 0Z" fill="currentColor" stroke="none" opacity=".4"/>
-    <path d="M3.45 13.5a8.55 3.55 0 0 0 17.1 0V17.5a8.55 3.55 0 0 1-17.1 0Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <ellipse cx="12" cy="6.55" rx="8.65" ry="4.25" fill="currentColor" stroke="none"/>
+    <path d="M3.35 8.05 A8.65 4.25 0 0 0 20.65 8.05 V11.95 A8.65 4.25 0 0 1 3.35 11.95 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M3.35 13.45 A8.65 4.25 0 0 0 20.65 13.45 V17.45 A8.65 4.25 0 0 1 3.35 17.45 Z" fill="currentColor" stroke="none" opacity=".4"/>
   </>
 ))
