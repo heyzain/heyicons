@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const SendIcon = /* @__PURE__ */ createIcon('SendIcon', (
   <>
     <path d="M4.3 9.3 L17.8 3.6 Q21.9 1.9 20.5 6.4 L16.1 19.2 Q14.9 22.8 12.9 19.5 L9.6 14.2 L4.2 12 Q1.5 10.6 4.3 9.3 Z" opacity=".4"/>
-    <path d="M9.6 14.2 L15 9"/>
+    <path d="M9.431 13.321 L14.48 8.46 A.75 .75 0 0 1 15.52 9.54 L10.558 14.319 L10.237 13.804 A.75 .75 0 0 0 9.883 13.505 Z" fill="currentColor" stroke="none"/>
   </>
 ))

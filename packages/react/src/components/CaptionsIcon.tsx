@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const CaptionsIcon = /* @__PURE__ */ createIcon('CaptionsIcon', (
   <>
     <rect x="3" y="5" width="18" height="14" rx="4"/>
-    <path d="M10.45 10.55a2.15 2.15 0 1 0 0 2.9m6.5-2.9a2.15 2.15 0 1 0 0 2.9"/>
+    <path d="M10.619 10.55a2.15 2.15 0 1 0 0 2.9m6.5-2.9a2.15 2.15 0 1 0 0 2.9"/>
   </>
 ))

@@ -4,6 +4,7 @@ import { createIcon } from '../createIcon.js'
 export const WalletIcon = /* @__PURE__ */ createIcon('WalletIcon', (
   <>
     <rect x="3" y="4.75" width="18" height="14.5" rx="4" opacity=".4"/>
-    <path d="M21 9.1h-4.15a2.9 2.9 0 0 0 0 5.8H21m-4.3-2.9h.05"/>
+    <path d="M20.23 8.35 H16.85 A3.65 3.65 0 0 0 16.85 15.65 H20.23 Q20.25 15.45 20.25 15.25 V14.15 H16.85 A2.15 2.15 0 0 1 16.85 9.85 H20.25 V8.75 Q20.25 8.55 20.23 8.35 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M16.7 12h.05"/>
   </>
 ))

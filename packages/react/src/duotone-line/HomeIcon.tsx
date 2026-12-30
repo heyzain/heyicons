@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const HomeIcon = /* @__PURE__ */ createIcon('HomeIcon', (
   <>
-    <path d="M12 3 C13.25 3 14.1 3.85 16.5 5.8 L18.55 7.5 C20.4 9.04 20.65 9.65 20.65 12.2 V15.25 C20.65 20.3 19.65 21 14.5 21 H9.5 C4.35 21 3.35 20.3 3.35 15.25 V12.2 C3.35 9.65 3.6 9.04 5.45 7.5 L7.5 5.8 C9.9 3.85 10.75 3 12 3 Z" fill="currentColor" fillOpacity=".4"/>
-    <path d="M 9.15 15.8 C 10.67 17.035 13.33 17.035 14.85 15.8"/>
+    <path d="M12 3 Q13 3 14.2 3.9 L19.2 7.65 Q21 9 21 11.25 V16.5 Q21 21 16.5 21 H7.5 Q3 21 3 16.5 V11.25 Q3 9 4.8 7.65 L9.8 3.9 Q11 3 12 3 Z" fill="currentColor" fillOpacity=".4"/>
+    <path d="M9.25 17 V15 A2.75 2.75 0 0 1 14.75 15 V17"/>
   </>
 ))

@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const MailIcon = /* @__PURE__ */ createIcon('MailIcon', (
   <>
     <path d="M3 10 Q3 4.5 9 4.5 H15 Q21 4.5 21 10 V14 Q21 19.5 15 19.5 H9 Q3 19.5 3 14 Z" opacity=".4"/>
-    <path d="M3.7 7.1 L9.8 11.8 Q12 13.5 14.2 11.8 L20.3 7.1"/>
+    <path d="M4.648 6.883 L10.258 11.206 C11.454 12.13 12.546 12.13 13.742 11.206 L19.352 6.883 Q19.795 7.462 20.03 8.254 L14.658 12.394 C12.924 13.734 11.076 13.734 9.342 12.394 L3.97 8.254 Q4.205 7.462 4.648 6.883 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))
