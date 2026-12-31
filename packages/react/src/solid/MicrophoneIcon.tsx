@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const MicrophoneIcon = /* @__PURE__ */ createIcon('MicrophoneIcon', (
   <>
     <path d="M8.5 6.5 A3.5 3.5 0 0 1 15.5 6.5 V11 A3.5 3.5 0 0 1 8.5 11 Z" fill="currentColor"/>
-    <path d="M5 11 Q5 18 12 18 Q19 18 19 11 M12 18 V21" strokeWidth="2"/>
+    <path d="M5.375 11.375 Q5.375 18 12 18 Q18.625 18 18.625 11.375 M12 18 V20.625" strokeWidth="2.25"/>
   </>
 ))

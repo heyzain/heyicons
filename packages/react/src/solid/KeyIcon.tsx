@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const KeyIcon = /* @__PURE__ */ createIcon('KeyIcon', (
   <>
-    <path d="M8.35 10.6 A6.8 6.8 0 1 1 13.4 15.65 L11.6 17.45 Q11.3 17.75 10.8 17.75 H9.25 V19.3 Q9.25 19.8 8.9 20.15 L7.6 21.45 Q7.3 21.75 6.8 21.75 H4.5 Q2.25 21.75 2.25 19.5 V17 Q2.25 16.25 2.85 15.65 Z M14.95 7.5 a1.55 1.55 0 1 0 3.1 0 a1.55 1.55 0 1 0 -3.1 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M9.15 10.85 A6.1 6.1 0 1 1 13.15 14.85 L11 17 H8.5 V19.5 L7 21 H4.5 Q3 21 3 19.5 V17 Q3 16.5 3.5 16 Z M14.95 7.5 A1.55 1.55 0 0 1 18.05 7.5 A1.55 1.55 0 0 1 14.95 7.5 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M9.15 10.85 A6.1 6.1 0 1 1 13.15 14.85 L11 17 H8.5 V19.5 L7 21 H4.5 Q3 21 3 19.5 V17 Q3 16.5 3.5 16 Z"/>
   </>
 ))

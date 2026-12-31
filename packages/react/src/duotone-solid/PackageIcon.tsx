@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const PackageIcon = /* @__PURE__ */ createIcon('PackageIcon', (
   <>
-    <path d="M3.85 7.9l7.1-3.95q1.05-.6 2.1 0l7.1 3.95L12 12.38Z M7.15 6.05l1.8-1.0 8.45 4.65-1.8 1Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
-    <path d="M2.55 9.15l8.55 4.7v7.7l-7.45-4.15q-1.1-.61-1.1-1.85Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M21.45 9.15l-8.55 4.7v7.7l7.45-4.15q1.1-.61 1.1-1.85Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M8.405 4.423 L10.485 3.06 Q12 2.14 13.515 3.06 L20.36 7.28 Q20.51 7.37 20.36 7.46 L17.016 9.262 Z M3.64 7.28 L6.984 5.302 L15.595 10.066 L12.4 11.88 Q12 12.1 11.6 11.88 L3.64 7.46 Q3.49 7.37 3.64 7.28 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.25 8.85 Q2.25 8.61 2.47 8.73 L10.9 13.41 Q11.25 13.61 11.25 14 V21.29 Q11.25 21.68 10.9 21.49 L3.73 17.56 Q2.25 16.74 2.25 15 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M21.75 8.85 Q21.75 8.61 21.53 8.73 L13.1 13.41 Q12.75 13.61 12.75 14 V21.29 Q12.75 21.68 13.1 21.49 L20.27 17.56 Q21.75 16.74 21.75 15 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
   </>
 ))

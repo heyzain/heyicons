@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const SearchIcon = /* @__PURE__ */ createIcon('SearchIcon', (
   <>
     <circle cx="10.75" cy="10.75" r="7.9" opacity=".4"/>
-    <path d="M16.35 16.35 21 21"/>
+    <path d="M17.3561 16.2954 L21.5303 20.4697 A0.75 0.75 0 0 1 20.4697 21.5303 L16.2954 17.3561 A8.65 8.65 0 0 0 17.3561 16.2954 Z" fill="currentColor" stroke="none"/>
   </>
 ))

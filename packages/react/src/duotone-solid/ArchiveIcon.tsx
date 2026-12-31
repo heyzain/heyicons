@@ -3,7 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const ArchiveIcon = /* @__PURE__ */ createIcon('ArchiveIcon', (
   <>
-    <path d="M3.75 10.25 H20.25 V14.75 Q20.25 21 14 21 H10 Q3.75 21 3.75 14.75 Z M9.925 12.5 H14.075 a0.925 0.925 0 0 1 0.925 0.925 V13.424999999999999 a0.925 0.925 0 0 1 -0.925 0.925 H9.925 a0.925 0.925 0 0 1 -0.925 -0.925 V13.425 a0.925 0.925 0 0 1 0.925 -0.925 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M4.5 3 H19.5 a2.25 2.25 0 0 1 2.25 2.25 V6.4 a2.25 2.25 0 0 1 -2.25 2.25 H4.5 a2.25 2.25 0 0 1 -2.25 -2.25 V5.25 a2.25 2.25 0 0 1 2.25 -2.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M5 3 H19 A2.75 2.75 0 0 1 21.75 5.75 V6.75 A2.75 2.75 0 0 1 19 9.5 H5 A2.75 2.75 0 0 1 2.25 6.75 V5.75 A2.75 2.75 0 0 1 5 3 Z" fill="currentColor" stroke="none"/>
+    <path d="M3.75 11 H20.25 V14.75 Q20.25 21 14 21 H10 Q3.75 21 3.75 14.75 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M10 12.75 H14"/>
   </>
 ))

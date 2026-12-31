@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ClockIcon = /* @__PURE__ */ createIcon('ClockIcon', (
   <>
-    <circle cx="12" cy="12" r="9.2" fill="currentColor" opacity=".4"/>
-    <path d="M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4" strokeWidth="2"/>
+    <circle cx="12" cy="12" r="9.95" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4"/>
   </>
 ))

@@ -3,9 +3,9 @@ import { createIcon } from '../createIcon.js'
 
 export const CalendarIcon = /* @__PURE__ */ createIcon('CalendarIcon', (
   <>
-    <path d="M3 9 Q3 4.5 9 4.5 H15 Q21 4.5 21 9 Z" fill="currentColor" stroke="none"/>
-    <path d="M8 3 V6 M16 3 V6" strokeWidth="2"/>
-    <path d="M3 10.6 H21 V15 Q21 21.5 15 21.5 H9 Q3 21.5 3 15 Z" fill="currentColor" stroke="none" opacity=".4"/>
-    <path d=" M7 14 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M11 14 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M15 14 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M7 18 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M11 18 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z" fill="currentColor" stroke="none"/>
+    <path d="M2.795 9.25 Q3.17 4.25 9 4.25 H15 Q20.83 4.25 21.205 9.25 Z" fill="currentColor" stroke="none"/>
+    <path d="M2.75 10.75 H21.25 V15 Q21.25 21.75 15 21.75 H9 Q2.75 21.75 2.75 15 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M8 3 V4.6 M16 3 V4.6"/>
+    <path d="M8 13.25 h.15 a.75 .75 0 0 1 0 1.5 h-.15 a.75 .75 0 0 1 0-1.5 Z M12 13.25 h.15 a.75 .75 0 0 1 0 1.5 h-.15 a.75 .75 0 0 1 0-1.5 Z M16 13.25 h.15 a.75 .75 0 0 1 0 1.5 h-.15 a.75 .75 0 0 1 0-1.5 Z M8 16.75 h.15 a.75 .75 0 0 1 0 1.5 h-.15 a.75 .75 0 0 1 0-1.5 Z M12 16.75 h.15 a.75 .75 0 0 1 0 1.5 h-.15 a.75 .75 0 0 1 0-1.5 Z" fill="currentColor" stroke="none"/>
   </>
 ))

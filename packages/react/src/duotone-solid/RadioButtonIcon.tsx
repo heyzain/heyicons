@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const RadioButtonIcon = /* @__PURE__ */ createIcon('RadioButtonIcon', (
   <>
     <path d="M2.25 12 a9.75 9.75 0 1 0 19.5 0 a9.75 9.75 0 1 0 -19.5 0 Z M5.65 12 a6.35 6.35 0 1 0 12.7 0 a6.35 6.35 0 1 0 -12.7 0 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M7.75 12 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M7.45 12 A4.55 4.55 0 0 1 16.55 12 A4.55 4.55 0 0 1 7.45 12 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

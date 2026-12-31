@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const SearchIcon = /* @__PURE__ */ createIcon('SearchIcon', (
   <>
-    <circle cx="10.75" cy="10.75" r="7.9" fill="currentColor" opacity=".4"/>
-    <path d="M16.5 16.5 L20.5 20.5" strokeWidth="2.8"/>
+    <circle cx="10.75" cy="10.75" r="7.525" strokeWidth="2.25" opacity=".4"/>
+    <path d="M17.5923 16.0014 L21.4205 19.8295 A1.125 1.125 0 0 1 19.8295 21.4205 L16.0014 17.5923 A8.65 8.65 0 0 0 17.5923 16.0014 Z" fill="currentColor" stroke="none"/>
   </>
 ))

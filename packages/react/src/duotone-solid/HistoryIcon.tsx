@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const HistoryIcon = /* @__PURE__ */ createIcon('HistoryIcon', (
   <>
-    <path d="M4 9 A8.55 8.55 0 1 1 4 15" strokeWidth="2.6" opacity=".4"/>
-    <path d="M3.7 4.75 V8 Q3.7 9 4.7 9 H7.65" strokeWidth="2.6"/>
-    <path d="M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4" strokeWidth="2.1"/>
+    <path d="M4.01 8.05 A8.825 8.825 0 1 1 3.5977 15" strokeWidth="2.25" opacity=".4"/>
+    <path d="M3.375 4.875 V8 Q3.375 9 4.375 9 H7.5" strokeWidth="2.25"/>
+    <path d="M12 6.8 V11.3 Q12 12 12.6 12.4 L15.5 14.4"/>
   </>
 ))
