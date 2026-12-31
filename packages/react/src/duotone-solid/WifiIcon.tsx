@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const WifiIcon = /* @__PURE__ */ createIcon('WifiIcon', (
   <>
-    <path d="M3.4 8.55 Q12 1.3 20.6 8.55 M6.3 12 Q12 7.15 17.7 12" strokeWidth="2.6" opacity=".4"/>
-    <path d="M9.1 15.5 Q12 12.9 14.9 15.5" strokeWidth="2.6"/>
-    <path d="M10.5 19 a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M3.375 8.45 Q12 2.45 20.625 8.45 M6.375 11.8 Q12 7.3 17.625 11.8" strokeWidth="2.25" opacity=".4"/>
+    <path d="M9.375 15.15 Q12 12.95 14.625 15.15" strokeWidth="2.25"/>
+    <circle cx="12" cy="18.5" r="1.05" fill="currentColor" stroke="none"/>
   </>
 ))

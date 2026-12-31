@@ -4,6 +4,7 @@ import { createIcon } from '../createIcon.js'
 export const MonitorIcon = /* @__PURE__ */ createIcon('MonitorIcon', (
   <>
     <path d="M3 9 Q3 4 8.5 4 H15.5 Q21 4 21 9 V11.5 Q21 16.5 15.5 16.5 H8.5 Q3 16.5 3 11.5 Z" fill="currentColor" opacity=".4"/>
-    <path d="M12 16.5 V20.5 M8 20.5 H16" strokeWidth="2.4"/>
+    <path d="M10.875 17.25 H13.125 V20.125 H10.875 Z" fill="currentColor" stroke="none"/>
+    <path d="M8.375 20.125 H15.625" strokeWidth="2.25"/>
   </>
 ))

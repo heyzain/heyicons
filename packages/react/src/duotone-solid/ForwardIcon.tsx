@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ForwardIcon = /* @__PURE__ */ createIcon('ForwardIcon', (
   <>
-    <path d="M14 8 C7 8 3 11 3 19 Q7 14 14 14 Z" fill="currentColor" opacity=".4"/>
+    <path d="M14 8 C7 8 3 11 3 19 Q7 14 14 14 Z" fill="currentColor" opacity=".4" strokeLinecap="butt"/>
     <path d="M14 8 V17 Q14 18.75 15.45 17.55 Q18.5 15 20.5 12 Q21.2 11 20.5 10 Q18.5 7 15.45 4.45 Q14 3.25 14 5 Z" fill="currentColor"/>
   </>
 ))

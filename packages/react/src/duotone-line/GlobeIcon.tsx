@@ -5,6 +5,6 @@ export const GlobeIcon = /* @__PURE__ */ createIcon('GlobeIcon', (
   <>
     <circle cx="12" cy="12" r="9" fill="currentColor" fillOpacity=".4"/>
     <path d="M3 12 H21"/>
-    <ellipse cx="12" cy="12" rx="4" ry="9"/>
+    <ellipse cx="12" cy="12" rx="4.65" ry="9"/>
   </>
 ))

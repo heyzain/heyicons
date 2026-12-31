@@ -3,9 +3,9 @@ import { createIcon } from '../createIcon.js'
 
 export const GiftIcon = /* @__PURE__ */ createIcon('GiftIcon', (
   <>
-    <path d="M4.3 8.3 H19.7 a2 2 0 0 1 2 2 V11.200000000000001 a2 2 0 0 1 -2 2 H4.3 a2 2 0 0 1 -2 -2 V10.3 a2 2 0 0 1 2 -2 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
-    <path d="M4.3 14.85h15.4v2.85q0 3.55-3.55 3.55h-8.3q-3.55 0-3.55-3.55Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M11.1 14.85h1.8v6.4h-1.8Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
-    <path d="M12 8.5H9a2.75 2.75 0 1 1 2.2-4.4c1.15 1.2.8 3.45.8 4.4Zm0 0h3a2.75 2.75 0 1 0-2.2-4.4c-1.15 1.2-.8 3.45-.8 4.4Z" strokeWidth="1.85"/>
+    <path d="M4.75 7.75 H19.25 A2.5 2.5 0 0 1 21.75 10.25 V11.25 A2.5 2.5 0 0 1 19.25 13.75 H4.75 A2.5 2.5 0 0 1 2.25 11.25 V10.25 A2.5 2.5 0 0 1 4.75 7.75 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M4.05 15.25 H19.95 V17.85 Q19.95 21.3 16.5 21.3 H7.5 Q4.05 21.3 4.05 17.85 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
+    <path d="M12 7.75 H9.2 C7.79 7.75 7 6.75 7 5.55 C7 4.35 7.95 3.4 9.15 3.4 C10.78 3.4 12 5.19 12 7.75 H14.8 C16.21 7.75 17 6.75 17 5.55 C17 4.35 16.05 3.4 14.85 3.4 C13.22 3.4 12 5.19 12 7.75" strokeLinecap="butt"/>
+    <path d="M11.25 7.75 H12.75 V13.75 H11.25 Z M11.25 15.25 H12.75 V21.3 H11.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const VideoIcon = /* @__PURE__ */ createIcon('VideoIcon', (
   <>
     <path d="M3 10 Q3 5 8 5 H11 Q16 5 16 10 V14 Q16 19 11 19 H8 Q3 19 3 14 Z" opacity=".4"/>
-    <path d="M16 10 L19.3 7.6 Q21 6.4 21 8.6 V15.4 Q21 17.6 19.3 16.4 L16 14"/>
+    <path d="M16.69 8.9 L18.86 6.99 Q21.75 4.947 21.75 8.6 V15.4 Q21.75 19.053 18.86 17.01 L16.69 15.1 Q16.75 14.55 16.75 14 V10 Q16.75 9.45 16.69 8.9 Z M16.75 10.38 L19.74 8.21 Q19.99 8.03 20.25 8.05 V15.95 Q19.99 15.97 19.74 15.79 L16.75 13.62 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

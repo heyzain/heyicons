@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CloseIcon = /* @__PURE__ */ createIcon('CloseIcon', (
   <>
-    <path d="M5.75 5.75 L18.25 18.25" strokeWidth="3" opacity=".4"/>
-    <path d="M18.25 5.75 L5.75 18.25" strokeWidth="3"/>
+    <path d="M6.125 6.125 L17.875 17.875" strokeWidth="2.25" opacity=".4"/>
+    <path d="M17.875 6.125 L6.125 17.875" strokeWidth="2.25"/>
   </>
 ))

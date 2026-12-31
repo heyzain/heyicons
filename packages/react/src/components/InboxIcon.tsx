@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const InboxIcon = /* @__PURE__ */ createIcon('InboxIcon', (
   <>
-    <path d="M3 13 L4.9 7.7 Q6 4.5 9.5 4.5 H14.5 Q18 4.5 19.1 7.7 L21 13 V15 Q21 20 16 20 H8 Q3 20 3 15 Z"/>
+    <path d="M3 13.6 Q3 13.05 3.2 12.5 L4.9 7.7 Q6 4.5 9.5 4.5 H14.5 Q18 4.5 19.1 7.7 L20.8 12.5 Q21 13.05 21 13.6 V15 Q21 20 16 20 H8 Q3 20 3 15 Z"/>
     <path d="M3 13 H7.6 Q8.6 13 9 14 Q9.7 15.8 12 15.8 Q14.3 15.8 15 14 Q15.4 13 16.4 13 H21"/>
   </>
 ))

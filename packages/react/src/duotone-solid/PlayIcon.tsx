@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const PlayIcon = /* @__PURE__ */ createIcon('PlayIcon', (
   <>
-    <path d="M5 7 C5 3.5 6.8 2.5 10 4 Q14.6 6.2 18.6 9.1 Q22.5 12 18.6 14.9 Q14.6 17.8 10 20 C6.8 21.5 5 20.5 5 17 Z" fill="currentColor"/>
+    <path d="M12.2625 4.3 Q11.29 3.79 10.32 3.32 C6.55 1.56 4.25 3 4.25 7 V17 C4.25 21 6.55 22.44 10.32 20.68 Q11.29 20.21 12.2625 19.7 Z" stroke="none" fill="currentColor" opacity=".4"/>
+    <path d="M12.2625 4.3 Q15.78 6.125 19.045 8.496 Q23.76 12 19.045 15.504 Q15.78 17.875 12.2625 19.7 Z" stroke="none" fill="currentColor"/>
   </>
 ))

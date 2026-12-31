@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const SunIcon = /* @__PURE__ */ createIcon('SunIcon', (
   <>
     <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
-    <path d="M12 3 V4.5 M12 19.5 V21 M3 12 H4.5 M19.5 12 H21 M5.6 5.6 L6.7 6.7 M17.3 17.3 L18.4 18.4 M18.4 5.6 L17.3 6.7 M6.7 17.3 L5.6 18.4" strokeWidth="2"/>
+    <path d="M12 3.375 V4.5 M12 19.5 V20.625 M3.375 12 H4.5 M19.5 12 H20.625 M5.6 5.6 L6.7 6.7 M17.3 17.3 L18.4 18.4 M18.4 5.6 L17.3 6.7 M6.7 17.3 L5.6 18.4" strokeWidth="2.25"/>
   </>
 ))

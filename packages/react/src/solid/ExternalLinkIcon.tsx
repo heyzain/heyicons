@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ExternalLinkIcon = /* @__PURE__ */ createIcon('ExternalLinkIcon', (
   <>
-    <path d="M9 5 H8 Q4 5 4 10 V15 Q4 20 9 20 H14 Q19 20 19 15 M10.5 13.5 L19.5 4.5 M14 4 H18.5 Q20 4 20 5.5 V10" strokeWidth="2.75"/>
+    <path d="M9.625 4.375 H9 C4.375 4.375 3.375 5.375 3.375 10 V15 C3.375 19.625 4.375 20.625 9 20.625 H14 C18.625 20.625 19.625 19.625 19.625 15 V14.375" strokeWidth="2.25"/>
+    <path d="M10.875 13.125 L19.55 4.45 M14.375 3.625 H18.625 Q20.375 3.625 20.375 5.375 V9.625" strokeWidth="2.25"/>
   </>
 ))

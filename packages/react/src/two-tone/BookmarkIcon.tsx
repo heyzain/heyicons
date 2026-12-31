@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const BookmarkIcon = /* @__PURE__ */ createIcon('BookmarkIcon', (
   <>
-    <path d="M12 2.9 C5.5 2.9 4.75 3.65 4.75 9 V17.5 C4.75 24.5 9.5 18 12 18" opacity=".4"/>
-    <path d="M12 18 C14.5 18 19.25 24.5 19.25 17.5 V9 C19.25 3.65 18.5 2.9 12 2.9"/>
+    <path d="M12 2.9 C5.5 2.9 4.75 3.65 4.75 9 V17.5 C4.75 24.5 9.5 18 12 18 C14.5 18 19.25 24.5 19.25 17.5 V9 C19.25 3.65 18.5 2.9 12 2.9 Z" opacity=".4"/>
+    <path d="M9.3 7.5 H14.7"/>
   </>
 ))

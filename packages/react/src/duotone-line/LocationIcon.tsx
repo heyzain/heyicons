@@ -5,6 +5,6 @@ export const LocationIcon = /* @__PURE__ */ createIcon('LocationIcon', (
   <>
     <circle cx="12" cy="12" r="6.9" fill="currentColor" fillOpacity=".4"/>
     <circle cx="12" cy="12" r="2.5"/>
-    <path d="M12 3 V5.1 M12 18.9 V21 M3 12 H5.1 M18.9 12 H21"/>
+    <path d="M11.25 3 A.75 .75 0 0 1 12.75 3 L12.75 4.4049 A7.65 7.65 0 0 0 11.25 4.4049 Z M21 11.25 A.75 .75 0 0 1 21 12.75 L19.5951 12.75 A7.65 7.65 0 0 0 19.5951 11.25 Z M12.75 21 A.75 .75 0 0 1 11.25 21 L11.25 19.5951 A7.65 7.65 0 0 0 12.75 19.5951 Z M3 12.75 A.75 .75 0 0 1 3 11.25 L4.4049 11.25 A7.65 7.65 0 0 0 4.4049 12.75 Z" fill="currentColor" stroke="none"/>
   </>
 ))

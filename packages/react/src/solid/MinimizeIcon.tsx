@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const MinimizeIcon = /* @__PURE__ */ createIcon('MinimizeIcon', (
   <>
-    <path d="M3.5 9 H5.5 Q9 9 9 5.5 V3.5 M20.5 15 H18.5 Q15 15 15 18.5 V20.5" strokeWidth="2.75"/>
-    <path d="M15 3.5 V5.5 Q15 9 18.5 9 H20.5 M9 20.5 V18.5 Q9 15 5.5 15 H3.5" strokeWidth="2.75"/>
+    <path d="M15.375 3.875 V5.5 Q15.375 8.625 18.5 8.625 H20.125 M8.625 20.125 V18.5 Q8.625 15.375 5.5 15.375 H3.875" strokeWidth="2.25"/>
+    <path d="M3.875 8.625 H5.5 Q8.625 8.625 8.625 5.5 V3.875 M20.125 15.375 H18.5 Q15.375 15.375 15.375 18.5 V20.125" strokeWidth="2.25"/>
   </>
 ))

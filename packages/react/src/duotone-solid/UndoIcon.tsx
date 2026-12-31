@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const UndoIcon = /* @__PURE__ */ createIcon('UndoIcon', (
   <>
-    <path d="M5 9 H15 C21.7 9 21.7 19 15 19 H10" strokeWidth="2.75" opacity=".4"/>
-    <path d="M8.5 4.5 Q6.3 6.3 4.5 8.3 Q3.9 9 4.5 9.7 Q6.3 11.7 8.5 13.5" strokeWidth="2.75"/>
+    <path d="M3.95 9 H15.5 C22.3 9 22.3 19.125 15.5 19.125 H10.375" strokeWidth="2.25" opacity=".4"/>
+    <path d="M8 4.375 Q5.7 6.25 3.975 8.3 Q3.375 9 3.975 9.7 Q5.7 11.75 8 13.625" strokeWidth="2.25"/>
   </>
 ))

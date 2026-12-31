@@ -3,7 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const InfoIcon = /* @__PURE__ */ createIcon('InfoIcon', (
   <>
-    <path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M11 7.8 a1 1 0 1 1 2 0 a1 1 0 1 1 -2 0 Z M11 10.5 H12 Q13 10.5 13 11.5 V15 H13.4 A.9 .9 0 0 1 13.4 16.8 H12 Q11 16.8 11 15.8 V12.3 A.9 .9 0 0 1 11 10.5 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
-    <path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z"/>
+    <path d="M2.25 12 a9.75 9.75 0 1 0 19.5 0 a9.75 9.75 0 1 0 -19.5 0 Z M11.25 8 a.75 .75 0 0 1 1.5 0 V8.15 a.75 .75 0 0 1 -1.5 0 Z M11 10.75 H11.5 C12.25 10.75 12.75 11.25 12.75 12 V15.25 H13.25 a.75 .75 0 0 1 0 1.5 H12.5 C11.75 16.75 11.25 16.25 11.25 15.5 V12.25 H11 a.75 .75 0 0 1 0 -1.5 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

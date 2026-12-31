@@ -3,8 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const HeadphonesIcon = /* @__PURE__ */ createIcon('HeadphonesIcon', (
   <>
-    <path d="M3.35 13a8.65 8.65 0 0 1 17.3 0" strokeWidth="2.55"/>
-    <path d="M5.4 11 H5.5 a3 3 0 0 1 3 3 V17.1 a3 3 0 0 1 -3 3 H5.4 a3 3 0 0 1 -3 -3 V14 a3 3 0 0 1 3 -3 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
-    <path d="M18.5 11 H18.6 a3 3 0 0 1 3 3 V17.1 a3 3 0 0 1 -3 3 H18.5 a3 3 0 0 1 -3 -3 V14 a3 3 0 0 1 3 -3 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.655 13.02 C2.76 7.73 6.87 3.5 12 3.5 C17.13 3.5 21.24 7.73 21.345 13.02 Q20.83 11.91 19.77 11.39 C19.07 7.71 15.72 5 12 5 C8.28 5 4.93 7.71 4.23 11.39 Q3.17 11.91 2.655 13.02 Z" fill="currentColor" stroke="none"/>
+    <rect x="2.5" y="11.05" width="6.05" height="9.2" rx="2.9" fill="currentColor" stroke="none"/>
+    <rect x="15.45" y="11.05" width="6.05" height="9.2" rx="2.9" fill="currentColor" stroke="none"/>
   </>
 ))

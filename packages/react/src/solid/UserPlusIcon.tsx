@@ -5,6 +5,6 @@ export const UserPlusIcon = /* @__PURE__ */ createIcon('UserPlusIcon', (
   <>
     <circle cx="9.5" cy="7" r="3.85" fill="currentColor"/>
     <path d="M9.5 13.7 C5.9 13.7 3 16 3 18.1 C3 20.2 5.5 20.7 9.5 20.7 C13.5 20.7 16 20.2 16 18.1 C16 16 13.1 13.7 9.5 13.7 Z" fill="currentColor"/>
-    <path d="M16 9 H20.8 M18.4 6.6 V11.4" strokeWidth="2.2"/>
+    <path d="M16.175 11.75 H20.225 M18.2 9.725 V13.775" strokeWidth="2.25"/>
   </>
 ))

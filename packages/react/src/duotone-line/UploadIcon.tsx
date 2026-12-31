@@ -3,7 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const UploadIcon = /* @__PURE__ */ createIcon('UploadIcon', (
   <>
-    <path d="M12 15 V3 M7.5 7.2 Q9.4 4.9 11.4 3.4 Q12 2.9 12.6 3.4 Q14.6 4.9 16.5 7.2"/>
-    <path d="M3 17 V17.5 Q3 21 7 21 H17 Q21 21 21 17.5 V17" fill="currentColor" fillOpacity=".4"/>
+    <path d="M12 15 V3 M7.5 7 Q9.4 4.7 11.4 3.2 Q12 2.7 12.6 3.2 Q14.6 4.7 16.5 7"/>
+    <path d="M3 17 H21 Q20.5 21 16 21 H8 Q3.5 21 3 17 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M3 15 V16 Q3 21 8 21 H16 Q21 21 21 16 V15"/>
   </>
 ))

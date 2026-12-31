@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const LogInIcon = /* @__PURE__ */ createIcon('LogInIcon', (
   <>
-    <path d="M10 6.8 Q10 3.5 15 3.5 H16 Q20.5 3.5 20.5 9 V15 Q20.5 20.5 16 20.5 H15 Q10 20.5 10 17.2" strokeWidth="2.6"/>
-    <path d="M3.5 12 H16.5 M13.2 8.7 L16.1 11.4 Q16.8 12 16.1 12.6 L13.2 15.3" strokeWidth="2.5"/>
+    <path d="M10.375 6.625 Q10.375 3.375 15 3.375 H16 Q20.625 3.375 20.625 9 V15 Q20.625 20.625 16 20.625 H15 Q10.375 20.625 10.375 17.375" strokeWidth="2.25"/>
+    <path d="M3.375 12 H16.125 M12.8 8.75 L15.68 11.34 Q16.35 12 15.68 12.66 L12.8 15.25" strokeWidth="2.25"/>
   </>
 ))

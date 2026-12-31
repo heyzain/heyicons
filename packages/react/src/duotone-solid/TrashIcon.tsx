@@ -3,8 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const TrashIcon = /* @__PURE__ */ createIcon('TrashIcon', (
   <>
-    <path d="M3.5 5.5 H20.5 M8.5 5.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 5.5" strokeWidth="2"/>
-    <path d="M4.7 8 H19.3 L18.6 17 Q18.3 21.5 14 21.5 H10 Q5.7 21.5 5.4 17 Z" fill="currentColor" stroke="none" opacity=".4"/>
-    <path d="M10 11 V16.5 M14 11 V16.5"/>
+    <path d="M3 6.5 H21 M8.5 6.5 Q8.5 3 11 3 H13 Q15.5 3 15.5 6.5"/>
+    <path d="M4.33 7.25 H19.67 L19.047 17.056 Q18.69 21.75 14 21.75 H10 Q5.31 21.75 4.953 17.056 Z" fill="currentColor" stroke="none" opacity=".4"/>
   </>
 ))

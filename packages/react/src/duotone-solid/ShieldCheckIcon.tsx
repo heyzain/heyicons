@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const ShieldCheckIcon = /* @__PURE__ */ createIcon('ShieldCheckIcon', (
   <>
     <path d="M9.7 2.85 Q12 1.65 14.3 2.85 L18.35 4.55 C20.3 5.4 20.75 6.35 20.75 8.5 C20.75 14.7 18.1 18.75 14 21.15 Q12 22.35 10 21.15 C5.9 18.75 3.25 14.7 3.25 8.5 C3.25 6.35 3.7 5.4 5.65 4.55 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M8.05 12.5 A1 1 0 0 1 9.45 11.1 L11 12.65 L14.55 9.1 A1 1 0 0 1 15.95 10.5 L11.9 14.55 Q11 15.45 10.1 14.55 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M8.22 12.33 A.75 .75 0 0 1 9.28 11.27 L11 12.99 L14.72 9.27 A.75 .75 0 0 1 15.78 10.33 L12.03 14.08 Q11 15.11 9.97 14.08 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

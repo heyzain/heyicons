@@ -3,7 +3,8 @@ import { createIcon } from '../createIcon.js'
 
 export const ShoppingCartIcon = /* @__PURE__ */ createIcon('ShoppingCartIcon', (
   <>
-    <path d="M3 3.5 H4 Q5.6 3.5 6 5.5 L7.5 13 Q8 15.5 11 15.5 H16 Q19 15.5 19.6 13 L20.8 8.9 Q21.4 6.8 19 6.8 H6.3" opacity=".4"/>
+    <path d="M3 2.75 H4 C5.54 2.75 6.39 3.625 6.7354 5.3529 L6.875 6.05 H5.345 L5.2646 5.6471 C5.077 4.71 4.752 4.25 4 4.25 H3 A.75 .75 0 0 1 3 2.75 Z" stroke="none" fill="currentColor"/>
+    <path d="M5.345 6.05 H19 Q22.395 6.05 21.521 9.106 L20.326 13.19 Q19.58 16.25 16 16.25 H11 Q7.385 16.25 6.765 13.147 Z M7.175 7.55 H19 Q20.405 7.55 20.079 8.694 L18.874 12.81 Q18.42 14.75 16 14.75 H11 Q8.615 14.75 8.235 12.853 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
     <circle cx="10" cy="19.75" r="1.35"/>
     <circle cx="17.5" cy="19.75" r="1.35"/>
   </>

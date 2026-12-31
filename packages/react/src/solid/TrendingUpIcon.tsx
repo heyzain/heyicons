@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const TrendingUpIcon = /* @__PURE__ */ createIcon('TrendingUpIcon', (
   <>
-    <path d="M3.5 17 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L20.35 7.6" strokeWidth="2.8"/>
-    <path d="M14.8 7 H18.7 Q20.5 7 20.5 8.8 V12.7" strokeWidth="2.8"/>
+    <path d="M3.375 16.625 L8.5 11.5 Q9.5 10.5 10.5 11.5 L13 14 Q14 15 15 14 L19.95 7.85" strokeWidth="2.25"/>
+    <path d="M15.375 7.375 H18.625 Q20.625 7.375 20.625 9.375 V12.625" strokeWidth="2.25"/>
   </>
 ))

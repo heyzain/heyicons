@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const TerminalIcon = /* @__PURE__ */ createIcon('TerminalIcon', (
   <>
-    <path d="M6.9 4.3 H17.1 a4.55 4.55 0 0 1 4.55 4.55 V15.149999999999999 a4.55 4.55 0 0 1 -4.55 4.55 H6.9 a4.55 4.55 0 0 1 -4.55 -4.55 V8.85 a4.55 4.55 0 0 1 4.55 -4.55 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M6.5 9.9 A.9 .9 0 0 1 7.7 8.56 L10.65 11.2 Q11.55 12 10.65 12.8 L7.7 15.44 A.9 .9 0 0 1 6.5 14.1 L8.85 12 Z M13.200000000000001 13.65 H17 a0.9 0.9 0 0 1 0.9 0.9 V14.55 a0.9 0.9 0 0 1 -0.9 0.9 H13.200000000000001 a0.9 0.9 0 0 1 -0.9 -0.9 V14.55 a0.9 0.9 0 0 1 0.9 -0.9 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M6.9 3.75 H17.1 A4.75 4.75 0 0 1 21.85 8.5 V15.5 A4.75 4.75 0 0 1 17.1 20.25 H6.9 A4.75 4.75 0 0 1 2.15 15.5 V8.5 A4.75 4.75 0 0 1 6.9 3.75 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M7 9.45 9.4 11.6q.45.4 0 .8L7 14.55m6.2 0h3.8"/>
   </>
 ))

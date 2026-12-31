@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const ReceiptIcon = /* @__PURE__ */ createIcon('ReceiptIcon', (
   <>
     <path d="M5 8 Q5 3 10 3 H14 Q19 3 19 8 V19.5 Q19 21.6 17.3 20.4 L15.5 19 L13 20.7 Q12 21.4 11 20.7 L8.5 19 L6.7 20.4 Q5 21.6 5 19.5 Z" fill="currentColor" opacity=".4"/>
-    <path d=" M9 7.1 h6 a.9 .9 0 0 1 0 1.8 h-6 a.9 .9 0 0 1 0 -1.8 Z M9 11.1 h6 a.9 .9 0 0 1 0 1.8 h-6 a.9 .9 0 0 1 0 -1.8 Z M9 14.6 h3 a.9 .9 0 0 1 0 1.8 h-3 a.9 .9 0 0 1 0 -1.8 Z" fill="currentColor" stroke="none"/>
+    <path d="M9 7.25 H15 A.75 .75 0 0 1 15 8.75 H9 A.75 .75 0 0 1 9 7.25 Z M9 11.25 H15 A.75 .75 0 0 1 15 12.75 H9 A.75 .75 0 0 1 9 11.25 Z M9 14.75 H12 A.75 .75 0 0 1 12 16.25 H9 A.75 .75 0 0 1 9 14.75 Z" fill="currentColor" stroke="none"/>
   </>
 ))

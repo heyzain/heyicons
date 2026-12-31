@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const MenuIcon = /* @__PURE__ */ createIcon('MenuIcon', (
   <>
-    <path d="M3.5 6 H20.5 M3.5 18 H20.5" opacity=".4" strokeWidth="3"/>
-    <path d="M3.5 12 H20.5" strokeWidth="3"/>
+    <path d="M3.875 6 H20.125 M3.875 18 H20.125" opacity=".4" strokeWidth="2.25"/>
+    <path d="M3.875 12 H20.125" strokeWidth="2.25"/>
   </>
 ))

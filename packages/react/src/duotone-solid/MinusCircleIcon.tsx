@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const MinusCircleIcon = /* @__PURE__ */ createIcon('MinusCircleIcon', (
   <>
     <path d="M2.25 12 a9.75 9.75 0 1 0 19.5 0 a9.75 9.75 0 1 0 -19.5 0 Z" fill="currentColor" stroke="none" fillRule="evenodd" opacity=".4"/>
-    <path d="M8 11 H16 a1 1 0 0 1 1 1 V12 a1 1 0 0 1 -1 1 H8 a1 1 0 0 1 -1 -1 V12 a1 1 0 0 1 1 -1 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M8 11.25 H16 A.75 .75 0 0 1 16 12.75 H8 A.75 .75 0 0 1 8 11.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

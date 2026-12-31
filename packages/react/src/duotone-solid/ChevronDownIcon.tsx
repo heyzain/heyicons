@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ChevronDownIcon = /* @__PURE__ */ createIcon('ChevronDownIcon', (
   <>
-    <path d="M5 9 Q8.5 12.9 11.2 15 Q12 15.65 12.8 15 Q15.5 12.9 19 9" strokeWidth="3"/>
+    <path d="M12 14.95 Q11.51 14.95 11.2 14.625 Q8.5 12.75 5.375 9.375 Q8.5 12.75 11.2 14.625" strokeLinecap="butt" strokeWidth="2.25" opacity=".4"/>
+    <path d="M12 14.95 Q12.49 14.95 12.8 14.625 Q15.5 12.75 18.625 9.375 Q15.5 12.75 12.8 14.625" strokeLinecap="butt" strokeWidth="2.25"/>
   </>
 ))

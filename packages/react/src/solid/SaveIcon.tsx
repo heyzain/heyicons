@@ -3,6 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const SaveIcon = /* @__PURE__ */ createIcon('SaveIcon', (
   <>
-    <path d="M2.25 9 Q2.25 2.25 9 2.25 H14 Q16.1 2.25 17.53 3.67 L20.33 6.47 Q21.75 7.9 21.75 10 V15 Q21.75 21.75 15 21.75 H9 Q2.25 21.75 2.25 15 Z M8 5 H16 V6 Q16 8.5 13.5 8.5 H10.5 Q8 8.5 8 6 Z M7 19 V16 Q7 13 10 13 H14 Q17 13 17 16 V19 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.25 9 Q2.25 2.25 9 2.25 H14 Q16.1 2.25 17.53 3.67 L20.33 6.47 Q21.75 7.9 21.75 10 V15 Q21.75 21.75 15 21.75 H9 Q2.25 21.75 2.25 15 Z M7.25 4.25 Q8.1 4.15 9 4.15 H14 Q15.64 4.15 16.75 5.27 V6 Q16.75 8.75 14 8.75 H10 Q7.25 8.75 7.25 6 Z M6.25 19.95 V16 Q6.25 12.25 10 12.25 H14 Q17.75 12.25 17.75 16 V19.95 Q16.58 20.25 15 20.25 H9 Q7.42 20.25 6.25 19.95 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

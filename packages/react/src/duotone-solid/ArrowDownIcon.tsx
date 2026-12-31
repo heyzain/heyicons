@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ArrowDownIcon = /* @__PURE__ */ createIcon('ArrowDownIcon', (
   <>
-    <path d="M12 4 V18.25" strokeWidth="3" opacity=".4"/>
-    <path d="M5 13.25 Q8.1 17.1 11.05 19.55 Q12 20.35 12.95 19.55 Q15.9 17.1 19 13.25" strokeWidth="3"/>
+    <path d="M12 3.375 L12 20.625" strokeWidth="2.25" opacity=".4"/>
+    <path d="M5.175 13.875 Q8.7 18.25 11.3 20.325 Q12 20.925 12.7 20.325 Q15.3 18.25 18.825 13.875" strokeWidth="2.25"/>
   </>
 ))

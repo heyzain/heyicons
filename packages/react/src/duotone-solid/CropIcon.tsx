@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CropIcon = /* @__PURE__ */ createIcon('CropIcon', (
   <>
-    <path d="M7 3.4v11.5q0 2.1 2.1 2.1h11.5" strokeWidth="2.55" opacity=".4"/>
-    <path d="M3.4 7h11.5q2.1 0 2.1 2.1v11.5" strokeWidth="2.55"/>
+    <path d="M5.625 3.375 A1.125 1.125 0 0 1 7.875 3.375 V5.625 H5.625 Z M5.625 7.875 V15.1 A3.275 3.275 0 0 0 8.9 18.375 H16.125 V16.125 H8.9 A1.025 1.025 0 0 1 7.875 15.1 V7.875 Z M18.375 16.125 H20.625 A1.125 1.125 0 0 1 20.625 18.375 H18.375 Z" fill="currentColor" stroke="none" opacity=".4"/>
+    <path d="M3.375 6.75H15.1q2.15 0 2.15 2.15V20.625" strokeWidth="2.25"/>
   </>
 ))

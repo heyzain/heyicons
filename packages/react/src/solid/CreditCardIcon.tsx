@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const CreditCardIcon = /* @__PURE__ */ createIcon('CreditCardIcon', (
   <>
-    <path d="M2.5 8.8 Q2.9 4 9 4 H15 Q21.1 4 21.5 8.8 Z M2.5 10.8 H21.5 V14 Q21.5 20 15 20 H9 Q2.5 20 2.5 14 Z M7 14.6 h3.5 a.9 .9 0 0 1 0 1.8 h-3.5 a.9 .9 0 0 1 0 -1.8 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.276 9.25 Q2.668 3.75 9 3.75 H15 Q21.332 3.75 21.724 9.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
+    <path d="M2.25 10.75 H21.75 V14 Q21.75 20.25 15 20.25 H9 Q2.25 20.25 2.25 14 Z M7 14.25 H10.5 A.75 .75 0 0 1 10.5 15.75 H7 A.75 .75 0 0 1 7 14.25 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

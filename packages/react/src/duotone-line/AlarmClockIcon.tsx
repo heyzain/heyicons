@@ -3,8 +3,9 @@ import { createIcon } from '../createIcon.js'
 
 export const AlarmClockIcon = /* @__PURE__ */ createIcon('AlarmClockIcon', (
   <>
-    <circle cx="12" cy="12.6" r="7.75" fill="currentColor" fillOpacity=".4"/>
-    <path d="M12 8.5 V12 Q12 12.6 12.55 12.95 L15 14.4"/>
-    <path d="M3 6 Q4.2 4 6.3 3 M21 6 Q19.8 4 17.7 3 M7 18.55 L5.25 21 M17 18.55 L18.75 21"/>
+    <path d="M5.94 17.968 L4.416 20.449 A.75 .75 0 0 0 5.694 21.234 L7.124 18.921 A8.15 8.15 0 0 1 5.94 17.968 Z M18.06 17.968 L19.584 20.449 A.75 .75 0 0 1 18.306 21.234 L16.876 18.921 A8.15 8.15 0 0 0 18.06 17.968 Z" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="12.5" r="7.4" fill="currentColor" fillOpacity=".4"/>
+    <path d="M3.15 5.5 Q4.3 3.68 6.15 2.95 M20.85 5.5 Q19.7 3.68 17.85 2.95"/>
+    <path d="M12 8.15 V12 Q12 12.5 12.45 12.8 L15.2 14.55"/>
   </>
 ))

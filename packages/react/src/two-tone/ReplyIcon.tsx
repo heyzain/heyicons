@@ -3,6 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const ReplyIcon = /* @__PURE__ */ createIcon('ReplyIcon', (
   <>
-    <path d="M10 8 C17 8 21 11 21 19 Q17 14 10 14 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 Z"/>
+    <path d="M10.74 8 C17 8 21 11 21 19 Q17 14 10.74 14" opacity=".4" strokeLinecap="butt"/>
+    <path d="M10 13.25 V17 Q10 18.75 8.55 17.55 Q5.5 15 3.5 12 Q2.8 11 3.5 10 Q5.5 7 8.55 4.45 Q10 3.25 10 5 V8.75" strokeLinecap="butt"/>
   </>
 ))

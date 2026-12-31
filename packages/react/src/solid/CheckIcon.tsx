@@ -3,6 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const CheckIcon = /* @__PURE__ */ createIcon('CheckIcon', (
   <>
-    <path d="M4 12.5 L8.3 16.8 Q8.775 17.275 9.25 17.275 M9.25 17.275 Q9.725 17.275 10.2 16.8 L20 7" strokeWidth="3"/>
+    <path d="M4.375 12.5 L8.3 16.425 Q8.775 16.9 9.25 16.9 M9.25 16.9 Q9.725 16.9 10.2 16.425 L19.625 7.375" strokeWidth="2.25"/>
   </>
 ))

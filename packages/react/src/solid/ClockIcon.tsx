@@ -3,7 +3,6 @@ import { createIcon } from '../createIcon.js'
 
 export const ClockIcon = /* @__PURE__ */ createIcon('ClockIcon', (
   <>
-    <path d="M12 2.8 A9.2 9.2 0 1 1 12 21.2 A9.2 9.2 0 1 1 12 2.8 Z M11.1 6.8 A.9 .9 0 0 1 12.9 6.8 V11.5 L16 13.65 A.9 .9 0 0 1 15 15.15 L11.6 12.8 Q11.1 12.45 11.1 11.8 Z" fillRule="evenodd" fill="currentColor" stroke="none"/>
-    <path d="M12 2.8 A9.2 9.2 0 1 1 12 21.2 A9.2 9.2 0 1 1 12 2.8 Z"/>
+    <path d="M2.05 12 A9.95 9.95 0 1 1 21.95 12 A9.95 9.95 0 1 1 2.05 12 Z M11.25 6.8 A.75 .75 0 0 1 12.75 6.8 V11.3 Q12.75 11.6 13.016 11.776 L15.926 13.783 A.75 .75 0 0 1 15.074 15.017 L12.174 13.017 Q11.25 12.41 11.25 11.3 Z" fill="currentColor" stroke="none" fillRule="evenodd"/>
   </>
 ))

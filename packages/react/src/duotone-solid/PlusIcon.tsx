@@ -3,7 +3,7 @@ import { createIcon } from '../createIcon.js'
 
 export const PlusIcon = /* @__PURE__ */ createIcon('PlusIcon', (
   <>
-    <path d="M12 4 V20" opacity=".4" strokeWidth="3"/>
-    <path d="M4 12 H20" strokeWidth="3"/>
+    <path d="M4.375 12 H19.625" opacity=".4" strokeWidth="2.25"/>
+    <path d="M12 4.375 V19.625" strokeWidth="2.25"/>
   </>
 ))

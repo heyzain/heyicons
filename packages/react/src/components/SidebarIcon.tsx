@@ -4,6 +4,6 @@ import { createIcon } from '../createIcon.js'
 export const SidebarIcon = /* @__PURE__ */ createIcon('SidebarIcon', (
   <>
     <rect x="3" y="4" width="18" height="16" rx="4"/>
-    <path d="M9.5 4 V20 M6.25 9 V13"/>
+    <path d="M9.5 4 V20 M5.875 10 V14"/>
   </>
 ))
