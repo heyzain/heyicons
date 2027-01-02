@@ -1,5 +1,5 @@
 import { families, label } from '../../families'
-import { Snippet } from '../../Copy'
+import { DocsCode } from '../DocsExamples'
 import { pageMetadata } from '../../seo'
 export const metadata = pageMetadata('/docs/styles')
 export default function Styles() {
@@ -15,7 +15,10 @@ export default function Styles() {
           <h2>
             <HomeIcon size={29} /> {label(style)}
           </h2>
-          <Snippet text={"import { HomeIcon } from '@heyicons/react/" + style + "'"} />
+          <DocsCode
+            label={label(style) + ' import'}
+            code={"import { HomeIcon } from '@heyicons/react/" + style + "'"}
+          />
         </div>
       ))}
     </>

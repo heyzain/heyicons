@@ -1,4 +1,5 @@
-import { SkillInstall, Snippet } from '../../Copy'
+import { skillCommand } from '../../Copy'
+import { DocsCode } from '../DocsExamples'
 import { pageMetadata } from '../../seo'
 
 export const metadata = pageMetadata('/docs/agents')
@@ -15,7 +16,8 @@ export default function Agents() {
       <p>
         One command sets up both Codex and Claude Code for this project.
       </p>
-      <SkillInstall />
+      <DocsCode label="Skill install command" code={skillCommand} plain />
+      <p>Run in your project root. Install <code>@heyicons/react</code> separately.</p>
       <p>
         This copies the skill into both project folders and writes <code>skills-lock.json</code>. Review
         any local edits before running the command again to update. Start a new session after
@@ -40,10 +42,11 @@ export default function Agents() {
         </li>
       </ul>
       <h2>Try a prompt in Codex</h2>
-      <Snippet text="$heyicons Add a Home link. Check the installed exports first. Show Line when inactive and Solid when active. Run the project typecheck." />
+      <DocsCode label="Codex prompt" plain code="$heyicons Add a Home link. Check the installed exports first. Show Line when inactive and Solid when active. Run the project typecheck." />
       <p>Both styles should use the same exported name. An alias lets you render them together.</p>
-      <Snippet
-        text={`import { HomeIcon } from '@heyicons/react'
+      <DocsCode
+        label="Line and Solid imports"
+        code={`import { HomeIcon } from '@heyicons/react'
 import { HomeIcon as ActiveHomeIcon } from '@heyicons/react/solid'`}
       />
       <h2>Check an import</h2>
@@ -51,8 +54,10 @@ import { HomeIcon as ActiveHomeIcon } from '@heyicons/react/solid'`}
         Run this in your React app to see matching exports. Change the package path to check another
         style.
       </p>
-      <Snippet
-        text={`node --input-type=module -e "import * as icons from '@heyicons/react'; console.log(Object.keys(icons).filter(name => name.includes('Home')))"`}
+      <DocsCode
+        label="Check exports command"
+        plain
+        code={`node --input-type=module -e "import * as icons from '@heyicons/react'; console.log(Object.keys(icons).filter(name => name.includes('Home')))"`}
       />
       <h2>Catalog and reference</h2>
       <p>

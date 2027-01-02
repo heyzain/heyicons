@@ -1,0 +1,95 @@
+/* Editorial scroll motion. No pre-reveal opacity: fast scrolling, deep links,
+   missing observer support and reduced motion always retain usable content. */
+:root {
+  --reveal-duration: 540ms;
+  --reveal-distance: 24px;
+  --reveal-ease: var(--ease-smooth-out);
+}
+
+@keyframes hey-reveal-rise {
+  from { opacity: .5; translate: 0 var(--reveal-distance); scale: .98; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+@keyframes hey-reveal-split {
+  from { opacity: .55; translate: var(--reveal-x, 0px) 20px; scale: .985; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+@keyframes hey-reveal-mask {
+  from { translate: 0 108%; opacity: .4; }
+  to { translate: 0 0; opacity: 1; }
+}
+[data-scroll-reveal][data-reveal-active] {
+  animation: hey-reveal-rise var(--reveal-duration) var(--reveal-ease) var(--reveal-delay, 0ms) backwards;
+}
+[data-scroll-reveal="stagger"][data-reveal-active] {
+  --reveal-distance: 20px;
+  --reveal-duration: 480ms;
+}
+[data-scroll-reveal="split"][data-reveal-active] {
+  --reveal-duration: 580ms;
+  animation-name: hey-reveal-split;
+}
+[data-reveal-side="left"] { --reveal-x: -22px; }
+[data-reveal-side="right"] { --reveal-x: 22px; }
+[data-reveal-quiet] { --reveal-distance: 10px; --reveal-duration: 450ms; }
+
+/* Word masks keep the original inline flow and the heading's accessible text. */
+.hey-reveal-mask-word {
+  display: inline-block;
+  clip-path: inset(-.12em -.08em -.12em);
+}
+.hey-reveal-mask-word > span {
+  display: inline-block;
+  animation: hey-reveal-mask 600ms var(--reveal-ease) var(--reveal-delay, 0ms) backwards;
+}
+.hey-reveal-mask-word:nth-child(2) { --reveal-delay: 52ms; }
+.hey-reveal-mask-word:nth-child(3) { --reveal-delay: 96ms; }
+.hey-reveal-mask-word:nth-child(4) { --reveal-delay: 132ms; }
+.hey-reveal-mask-word:nth-child(5) { --reveal-delay: 160ms; }
+
+/* Stagger by responsive row, not by the index of a long list. Delays taper,
+   with a bounded 160ms wave even on the widest five-column layout. */
+[data-reveal-grid] > [data-scroll-reveal="stagger"] { --reveal-delay: 0ms; }
+@media (width < 40rem) {
+  [data-reveal-grid="categories"] > :nth-child(2n+2), .style-specimens > :nth-child(2n+2) { --reveal-delay: 52ms; }
+}
+@media (40rem <= width < 64rem) {
+  [data-reveal-grid="categories"] > :nth-child(3n+2) { --reveal-delay: 52ms; }
+  [data-reveal-grid="categories"] > :nth-child(3n+3) { --reveal-delay: 96ms; }
+}
+@media (40rem <= width < 48rem) {
+  .style-specimens > :nth-child(2n+2) { --reveal-delay: 52ms; }
+}
+@media (48rem <= width < 64rem) {
+  .style-specimens > :nth-child(3n+2) { --reveal-delay: 52ms; }
+  .style-specimens > :nth-child(3n+3) { --reveal-delay: 96ms; }
+}
+@media (64rem <= width < 80rem) {
+  [data-reveal-grid="categories"] > :nth-child(4n+2) { --reveal-delay: 52ms; }
+  [data-reveal-grid="categories"] > :nth-child(4n+3) { --reveal-delay: 96ms; }
+  [data-reveal-grid="categories"] > :nth-child(4n+4) { --reveal-delay: 132ms; }
+}
+@media (width >= 64rem) {
+  .style-specimens > :nth-child(2) { --reveal-delay: 52ms; }
+  .style-specimens > :nth-child(3) { --reveal-delay: 96ms; }
+  .style-specimens > :nth-child(4) { --reveal-delay: 132ms; }
+  .style-specimens > :nth-child(5) { --reveal-delay: 160ms; }
+}
+@media (width >= 80rem) {
+  [data-reveal-grid="categories"] > :nth-child(5n+2) { --reveal-delay: 52ms; }
+  [data-reveal-grid="categories"] > :nth-child(5n+3) { --reveal-delay: 96ms; }
+  [data-reveal-grid="categories"] > :nth-child(5n+4) { --reveal-delay: 132ms; }
+  [data-reveal-grid="categories"] > :nth-child(5n+5) { --reveal-delay: 160ms; }
+}
+@media (width < 64rem) {
+  [data-reveal-side] { --reveal-x: 0px; }
+  [data-scroll-reveal] { --reveal-distance: 16px; }
+}
+[data-scroll-reveal][data-reveal-active]:focus-within {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal][data-reveal-active], .hey-reveal-mask-word > span {
+    animation: none !important;
+  }
+}
