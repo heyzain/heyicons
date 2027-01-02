@@ -1,0 +1,172 @@
+/* Heyicons design system — the interface layer, not the exported icon artwork. */
+@theme {
+  /* 4px spacing grid; 2px half-steps for compact controls. */
+  --spacing: 0.25rem;
+  --default-transition-duration: var(--duration-quick);
+  --default-transition-timing-function: ease;
+  --radius-inner: 0.5rem;
+  --radius-control: 0.75rem;
+  --radius-card: 1rem;
+  --radius-panel: 1.25rem;
+  --radius-dialog: 1.5rem;
+
+  --text-meta: 0.6875rem;
+  --text-meta--line-height: 1.4;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.6;
+  --text-card-title: 1.125rem;
+  --text-card-title--line-height: 1.35;
+
+  /* Code is an intentionally dark precision surface, in either theme. */
+  --color-editor-canvas: #131210;
+  --color-editor-surface: #191714;
+  --color-editor-preview: #171512;
+  --color-editor-inset: #11100E;
+  --color-editor-control: #1B1916;
+  --color-editor-border: #2B2823;
+  --color-editor-line: #26231F;
+  --color-editor-ink: #ECE7DF;
+  --color-editor-muted: #A6A096;
+  --color-editor-meta: #958F85;
+  --color-editor-accent: #F26444;
+  --color-editor-accent-soft: #2A1612;
+}
+
+@theme inline {
+  --shadow-card: var(--elevation-card);
+  --shadow-raised: var(--elevation-raised);
+  --shadow-overlay: var(--elevation-overlay);
+  --shadow-dialog: var(--elevation-dialog);
+  --shadow-micro: var(--elevation-micro);
+  --ease-interface: var(--ease-smooth-out);
+  --ease-interaction: var(--ease-out);
+}
+
+:root {
+  /* Shared shell, typography, and rhythm. */
+  --layout-max: 72rem;
+  --layout-gutter: clamp(1rem, 2.5vw, 2rem);
+  --layout-section-space: clamp(3rem, 5.25vw, 4.75rem);
+  --layout-content-gap: clamp(1.5rem, 2.5vw, 2rem);
+  --type-display: clamp(2.65rem, 5.4vw, 4.5rem);
+  --type-page: clamp(2rem, 3.6vw, 3rem);
+  --type-section: clamp(1.85rem, 3.1vw, 2.65rem);
+  --type-lead: clamp(.875rem, 1.15vw, 1rem);
+
+  --control-xs: 1.75rem;
+  --control-sm: 2rem;
+  --control-md: 2.25rem;
+  --control-lg: 2.5rem;
+  --control-xl: 2.75rem;
+
+  /* Flat by default. Elevation is reserved for lifted/interactive surfaces. */
+  --elevation-micro: 0 1px 3px rgba(20, 19, 18, .10);
+  --elevation-card: 0 12px 32px -24px rgba(20, 19, 18, .24);
+  --elevation-raised: 0 8px 24px -8px rgba(20, 19, 18, .12);
+  --elevation-overlay: 0 14px 38px -10px rgba(20, 19, 18, .22), 0 2px 8px rgba(20, 19, 18, .06);
+  --elevation-dialog: 0 24px 80px rgba(20, 19, 18, .22);
+}
+.dark {
+  --elevation-micro: 0 1px 3px rgba(0, 0, 0, .32);
+  --elevation-card: 0 12px 32px -24px rgba(0, 0, 0, .6);
+  --elevation-raised: 0 8px 24px -8px rgba(0, 0, 0, .46);
+  --elevation-overlay: 0 16px 44px -10px rgba(0, 0, 0, .62), 0 2px 8px rgba(0, 0, 0, .20);
+  --elevation-dialog: 0 24px 80px rgba(0, 0, 0, .6);
+}
+
+@layer components {
+  .ds-shell {
+    width: 100%;
+    max-width: var(--layout-max);
+    margin-inline: auto;
+    padding-inline: var(--layout-gutter);
+  }
+
+  .ds-display-title,
+  .ds-page-title {
+    color: var(--text-ink);
+    font-weight: 600;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+  }
+  .ds-display-title {
+    font-size: var(--type-display);
+    line-height: 1.03;
+    letter-spacing: -.04em;
+  }
+  .ds-page-title {
+    font-size: var(--type-page);
+    line-height: 1.06;
+  }
+
+  /* Native buttons and links share one visual hierarchy; use modifiers
+     without changing accessible semantics or their existing handlers. */
+  .ds-button {
+    display: inline-flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    gap: .375rem;
+    min-width: 0;
+    min-height: var(--control-md);
+    padding: 0 .875rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    font-size: .75rem;
+    line-height: 1.25;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--duration-quick) ease,
+      color var(--duration-quick) ease,
+      border-color var(--duration-quick) ease,
+      transform var(--duration-quick) var(--ease-out);
+  }
+  .ds-button--primary {
+    background: var(--text-ink);
+    color: var(--bg-surface);
+    border-color: var(--text-ink);
+  }
+  .ds-button--secondary {
+    background: var(--bg-surface);
+    color: var(--text-ink);
+    border-color: var(--border-line);
+  }
+  .ds-button--quiet {
+    color: var(--text-muted);
+    background: transparent;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .ds-button--primary:hover:not(:disabled) {
+      background: color-mix(in srgb, var(--text-ink) 88%, var(--bg-surface));
+      border-color: color-mix(in srgb, var(--text-ink) 88%, var(--bg-surface));
+    }
+    .ds-button--secondary:hover:not(:disabled) {
+      background: var(--bg-subtle);
+      border-color: var(--border-strong);
+    }
+    .ds-button--quiet:hover:not(:disabled) {
+      color: var(--text-ink);
+      background: var(--bg-subtle);
+    }
+  }
+  .ds-button:active:not(:disabled) {
+    transform: scale(var(--scale-small));
+  }
+  .ds-button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+  }
+  .ds-button--xs { min-height: var(--control-xs); border-radius: var(--radius-inner); padding-inline: .5rem; font-size: var(--text-meta); }
+  .ds-button--sm { min-height: var(--control-sm); padding-inline: .625rem; }
+  .ds-button--md { min-height: var(--control-md); }
+  .ds-button--lg { min-height: var(--control-lg); padding-inline: 1rem; }
+  .ds-button--xl { min-height: var(--control-xl); padding-inline: 1.25rem; gap: .5rem; font-size: .875rem; }
+  .ds-button--icon { aspect-ratio: 1; padding: 0; flex-shrink: 0; }
+  .ds-button--icon > svg, .ds-button > svg { flex-shrink: 0; }
+  .ds-button--quiet.ds-button--icon { border-radius: var(--radius-inner); }
+  @media (max-width: 47.99rem), (pointer: coarse) {
+    .ds-button--lg, .ds-button--xl { min-height: var(--control-xl); }
+    .ds-button--icon:not(.ds-button--xs) { min-width: 40px; min-height: 40px; }
+  }
+}

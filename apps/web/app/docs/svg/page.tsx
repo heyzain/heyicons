@@ -19,8 +19,8 @@ export default function Svg() {
       </ol>
       <h2>Download multiple SVGs</h2>
       <p>
-        Choose Select multiple and pick icons. Download ZIP exports your selection in the current style.
-        Changing styles clears your selection.
+        Add icons to your collection, then choose Download ZIP in the collection tray. The export uses
+        the current style and export settings.
       </p>
       <h2>License</h2>
       <p>

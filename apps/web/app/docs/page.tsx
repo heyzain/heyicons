@@ -1,5 +1,5 @@
 import Link from '../SiteLink'
-import { Install, Snippet } from '../Copy'
+import { DocsCode, DocsInstall } from './DocsExamples'
 import { pageMetadata } from '../seo'
 export const metadata = pageMetadata('/docs')
 export default function Docs() {
@@ -12,10 +12,11 @@ export default function Docs() {
       </p>
       <h2>Install the package</h2>
       <p>Run this in your React project directory.</p>
-      <Install />
+      <DocsInstall />
       <h2>Render your first icon</h2>
-      <Snippet
-        text={`import { HomeIcon } from '@heyicons/react'
+      <DocsCode
+        label="HomeLink.tsx"
+        code={`import { HomeIcon } from '@heyicons/react'
 
 export function HomeLink() {
   return <a href="/"><HomeIcon size={20} /> Home</a>

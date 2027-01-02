@@ -1,4 +1,4 @@
-import { Snippet } from '../../Copy'
+import { DocsCode } from '../DocsExamples'
 import { pageMetadata } from '../../seo'
 export const metadata = pageMetadata('/docs/customization')
 export default function Props() {
@@ -32,8 +32,9 @@ export default function Props() {
         Decorative icons are hidden from screen readers. Label the button for an icon-only action. Label
         the icon itself when it conveys meaning on its own.
       </p>
-      <Snippet
-        text={`import { SearchIcon, WarningIcon } from '@heyicons/react'
+      <DocsCode
+        label="Accessible labels example"
+        code={`import { SearchIcon, WarningIcon } from '@heyicons/react'
 
 <button aria-label="Search">
   <SearchIcon size={18} />
